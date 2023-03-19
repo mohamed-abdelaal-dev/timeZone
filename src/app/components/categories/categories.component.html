@@ -1,0 +1,26 @@
+<section>
+  <div class="container">
+    <div class="row">
+
+      <div class="col-12 text-center my-5"
+      data-aos="fade-down" data-aos-duration="1000">
+        <div class="bigTitle text-center w-100 py-4">
+          <span class="px-2">Categories</span>
+        </div>
+      </div>
+
+            <!-- card  -->
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12"
+            data-aos="fade-down" data-aos-duration="1000"
+            *ngFor="let item of categories">
+            <div class="card my-2">
+              <img [src]="item.image" alt="" class="" style="max-height: 500px" />
+              <div class="body-card">
+                <button class="btn-category" routerLink="products">{{ item.btn }}</button>
+              </div>
+            </div>
+          </div>
+
+    </div>
+  </div>
+</section>

@@ -1,0 +1,159 @@
+<section class="mt-5">
+  <div class="container">
+    <div class="row">
+      <div
+        class="col-6 text-center my-5"
+        data-aos="fade-down"
+        data-aos-duration="800"
+      >
+        <div class="order-previous d-flex justify-content-end">
+          <button class="btn-order" id="previous" (click)="previousShow()">
+            {{ "myOrder.previous" | translate }}
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-6 text-center my-5"
+        data-aos="fade-down"
+        data-aos-duration="800">
+        <div class="order-previous d-flex justify-content-start">
+          <button class="btn-order" id="current" (click)="currentShow()">
+            {{ "myOrder.current" | translate }}
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-12 my-4">
+        <div class="row">
+          <div class="col-12">
+            <!-- div current -->
+            <div class="col-12 mb-5"
+              *ngIf="current"
+              id="current"
+              data-aos="fade-down"
+              data-aos-duration="1000">
+
+              <div class="orders m-0">
+                <div class="row">
+                  <!-- <h1 class="text-center font-weight-bold">Current orders</h1> -->
+
+                  <!-- Cart -->
+                  <div class="col-12" data-aos="fade-down" data-aos-duration="1000"
+                    style="max-height: 445px; overflow: auto;">
+                      <table class="table table-hover table-inverse table-responsive">
+                      <thead class="thead-inverse">
+                        <tr>
+                          <!-- <th>#</th> -->
+                          <th>{{ "myOrder.orderNum" | translate }}</th>
+                          <th>{{ "myOrder.order-date" | translate }}</th>
+                          <th>{{ "myOrder.order-price" | translate }}</th>
+                          <th>{{ "myOrder.status" | translate }}</th>
+                          <th>{{ "myOrder.details" | translate }}</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr *ngFor="let current of currentOrders">
+                          <td
+                            scope="row"
+                            class="fw-semibold"
+                            style="color: var(--main-color)"
+                          >
+                            #{{ current.id }}
+                          </td>
+                          <td>{{ current.dateTime }}</td>
+                          <td>
+                            {{ "myOrder.egp" | translate }}{{ current.price }}
+                          </td>
+                          <td
+                            >
+                            <span class="badge bg-light"
+                            [ngStyle]="{
+                            color: current.status === 'Done' ? 'var(--main-success)' : 'var(--main-color)'}">
+                              {{ current.status }}
+                            </span>
+                          </td>
+                          <td>
+                            <button class="btn btn-outline-success" routerLink="/order-details">
+                              <i class="bx bxs-detail"></i>
+                            </button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- div previous -->
+            <div class="col-12 mb-5"
+              *ngIf="!current"
+              id="previous"
+              data-aos="fade-down"
+              data-aos-duration="1000">
+
+              <div class="orders m-0">
+                <div class="row">
+                  <!-- <h1 class="text-center font-weight-bold">Current orders</h1> -->
+
+                  <!-- Cart -->
+                  <div class="col-12"
+                    data-aos="fade-down" data-aos-duration="1000"
+                    style="max-height: 445px; overflow: auto;">
+                      <table class="table table-hover table-inverse table-responsive">
+                      <thead class="thead-inverse">
+                        <tr>
+                          <!-- <th>#</th> -->
+                          <th>{{ "myOrder.orderNum" | translate }}</th>
+                          <th>{{ "myOrder.order-date" | translate }}</th>
+                          <th>{{ "myOrder.order-price" | translate }}</th>
+                          <th>{{ "myOrder.status" | translate }}</th>
+                          <th>{{ "myOrder.details" | translate }}</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr *ngFor="let current of previousOrders">
+                          <td
+                            scope="row"
+                            class="fw-semibold"
+                            style="color: var(--main-color)"
+                          >
+                            #{{ current.id }}
+                          </td>
+                          <td>{{ current.dateTime }}</td>
+                          <td>
+                            {{ "myOrder.egp" | translate }}{{ current.price }}
+                          </td>
+                          <td
+                            [ngStyle]="{
+                              color:
+                                current.status === 'Done'
+                                  ? 'var(--main-success)'
+                                  : 'var(--main-color)'
+                            }"
+                          >
+                            {{ current.status }}
+                          </td>
+                          <td>
+                            <button class="btn btn-outline-success" routerLink="/order-details">
+                              <i class="bx bxs-detail"></i>
+                            </button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

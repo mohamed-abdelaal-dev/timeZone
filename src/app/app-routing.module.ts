@@ -1,10 +1,49 @@
+import { ErrorComponent } from './components/error/error.component';
+import { OrderDetailsComponent } from './components/orders/order-details/order-details.component';
+import { ProdDetailsComponent } from './components/prod-details/prod-details.component';
+import { ShopComponent } from './components/shop/shop.component';
+import { ConfirmPassComponent } from './components/auth/confirm-pass/confirm-pass.component';
+import { ChangePassComponent } from './components/auth/change-pass/change-pass.component';
+import { OrdersComponent } from './components/orders/orders.component';
+import { ProfileComponent } from './components/profile/profile.component';
+import { SearchComponent } from './components/search/search.component';
+import { FavoriteComponent } from './components/favorite/favorite.component';
+import { LoginComponent } from './components/auth/login/login.component';
+import { RegisterComponent } from './components/auth/register/register.component';
+import { ProductsComponent } from './components/products/products.component';
+import { CategoriesComponent } from './components/categories/categories.component';
+import { ShoppingCartComponent } from './components/shopping-cart/shopping-cart.component';
+import { HomeComponent } from './components/home/home.component';
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
+import { ForgotPassComponent } from './components/auth/forgot-pass/forgot-pass.component';
 
-const routes: Routes = [];
+const routes: Routes = [
+  // {path: '', redirectTo: 'home', pathMatch: 'full'},
+  { path: '', component: HomeComponent },
+  { path: 'orders', component: OrdersComponent },
+  { path: 'order-details', component: OrderDetailsComponent },
+  { path: 'profile', component: ProfileComponent },
+  { path: 'search', component: SearchComponent },
+  { path: 'favorite', component: FavoriteComponent },
+  { path: 'shop', component: ShopComponent },
+  { path: 'shopping', component: ShoppingCartComponent },
+  { path: 'categories', component: CategoriesComponent },
+  { path: 'product-details', component: ProdDetailsComponent },
+  { path: 'products', component: ProductsComponent },
+  // Auth
+  { path: 'login', component: LoginComponent },
+  { path: 'register', component: RegisterComponent },
+  { path: 'forgot-pass', component: ForgotPassComponent },
+  { path: 'change-pass', component: ChangePassComponent },
+  { path: 'confirm-pass', component: ConfirmPassComponent },
+
+  { path: 'error', component: ErrorComponent },
+  { path: '**', redirectTo: '/', pathMatch: 'full' },
+];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule]
+  exports: [RouterModule],
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}

@@ -1,0 +1,211 @@
+{
+  "header":
+  {
+      "saleDiscount": "Winter discount discount off",
+      "location": "Location",
+      "ElDomiaty": "El Domiaty",
+      "welcome": "Welcome to ElDomiaty Sweets",
+      "search": "Search",
+      "profile": "Profile",
+      "quick-view": "Quick View",
+      "shopping": "Shopping",
+      "egp":"EGP",
+      "logout": "LogOut",
+      "lang": "Lang",
+      "en": "English",
+      "ar": "Arabic"
+  },
+  "profile":
+  {
+    "profile": "Profile",
+    "information": "Personal Information",
+    "email": "Email",
+    "address": "Address",
+    "count": " Count",
+    "orderCount": "Order Count",
+    "myOrders": "My Orders",
+    "edit-profile": "Update Profile",
+    "changePassword": "Change password",
+    "edit": "Update personal information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "close": "Close",
+    "save": "Save"
+  },
+  "setting":
+  {
+    "settings": "Settings",
+    "language": "Language",
+    "terms-and-conditions":"Terms And Conditions",
+    "about-us": "About Us",
+    "contact-us": "Contact Us",
+    "profile": "Profile",
+    "change-password": "Change password"
+  },
+  "order-details":
+  {
+    "order-details": "Order Details",
+    "orderNum": "Order Num",
+    "order-date": "Order Date",
+    "order-price": "Order price",
+    "item-details": "Item Details",
+    "egp": "EGP",
+    "quantity": "Quantity",
+    "price": "Price",
+    "total-price": "subtotal",
+    "order-summary": "Order summary",
+    "discount": "Discount",
+    "delivery": "Delivery",
+    "total": "Total"
+  },
+  "myOrder":
+  {
+    "my-order": "My Orders",
+    "current": "CURRENT ORDERS",
+    "previous": "PREVIOUS ORDERS",
+    "orderNum": "OrderNum",
+    "order-date": "Date",
+    "order-price": "price",
+    "status": "Status",
+    "details": "Details",
+    "egp": "EGP"
+  },
+  "cart":
+  {
+    "shopping-cart": "Shopping Cart",
+    "delete-cart": "Delete Cart",
+    "details": "Product",
+    "quantity": "Quantity",
+    "price": "Price",
+    "actions": "Actions",
+    "delete": "Delete",
+    "payment-method": "Payment Method",
+    "cash-payment": "Cash Payment",
+    "egp": "EGP",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "delivery": "Delivery",
+    "total": "Total",
+    "another-phone": "Another phone",
+    "another-address": "Another address",
+    "if": "if you have promotion code, please enter it here:",
+    "coupon-code": "Please enter promo code",
+    "confirm": "Confirm Discount",
+    "I-agree": "I agree with the terms and conditions.",
+    "checkout": "Checkout"
+  },
+  "productDetails":
+  {
+    "product-details": "Product Details",
+    "home": "Home",
+    "productDetails": "ProductDetails",
+    "egp": "EGP",
+    "add-to-cart": "Add To Cart"
+  },
+  "home":
+  {
+    "explore-now": "Explore Now",
+    "egp": "EGP",
+    "TRENDING": "----- TRENDING -----",
+    "quick-view": "Quick View",
+    "shopping": "Shopping",
+    "view-more": "View More"
+  },
+  "allCategories":
+  {
+    "allCategories": "Categories",
+    "load-more": "Load More"
+  },
+  "login":
+  {
+    "login": "Login",
+    "email-is-required": "Email is Required",
+    "password-is-required": "Password is required",
+    "guest-mood": "Guest Mood",
+    "remember-me": "Remember me",
+    "remember-is-required": "Remember is required",
+    "forgot-your-password": "Forgot your password?",
+    "sign-in-now": "Sign in now",
+    "I-am-not-a-member": "I am not a member?",
+    "create-account": "Create account"
+  },
+  "change-pass":
+  {
+    "change-pass": "Change Password",
+    "passwords-required": "Old passwords are required",
+    "passwords-must": "Passwords must be at least six characters long, at least one letter (A-b-@)",
+    "confirm-the": "Confirm the password is different from the password",
+    "newPasswordConfirm": "newPasswordConfirm is required",
+    "activate-password": "Activate Password",
+    "forget-password": "Forget Password?",
+    "sign-in-now": "Sign in now"
+  },
+  "confirm-pass":
+  {
+    "confirm-pass": "Confirm Password",
+    "passwords-must": "Passwords must be at least six characters long, at least one letter (A-b-@)",
+    "confirm-the": "Confirm the password is different from the password",
+    "newPasswordConfirm": "newPasswordConfirm is required",
+    "activate-password": "Activate Password",
+    "not-a-member": "Not a member?",
+    "sign-in-now": "Sign in now"
+  },
+  "forgot-pass":
+  {
+    "forgot-pass": "Forgot Password",
+    "send": "Send",
+    "email-required": "Email is required",
+    "otp-required": "OTP is required",
+    "reset-password": "RESET PASSWORD",
+    "not-a-member": "Not a member?",
+    "sign-in-now": "Sign in now"
+  },
+  "register":
+  {
+    "register": "Register New",
+    "fullName": "Full Name is required",
+    "email": "Email is required",
+    "phone": "Phone Number is required",
+    "address": "Address is required",
+    "passwords-must": "Passwords must be at least six characters long, at least one letter (A-b-@)",
+    "confirm-the": "Confirm the password is different from the password",
+    "register-now": "Register Now",
+    "i-a-member": "I`m a member",
+    "sign-in-now": "Sign in now"
+  },
+  "verification":
+  {
+    "verification": "Verification",
+    "otp": "OTP is Required",
+    "please": "Please enter a valid verification code that was sent to your email",
+    "resend": "Resend",
+    "send":"Check the verificationer code",
+    "i-a-member": "I`m a member",
+    "sign-in-now": "Sign in now"
+  },
+  "terms":
+  {
+    "terms":"Terms And Conditions",
+    "home":"Home"
+  },
+  "policy":
+  {
+    "policy":"Privacy Policy",
+    "home":"Home"
+  },
+  "about":
+  {
+    "about":"About us",
+    "home":"Home"
+  },
+  "contact":
+  {
+    "contact":"Contact Us",
+    "name":"Full Name",
+    "phone":"Phone Number",
+    "message":"Message",
+    "textarea":"Enter your message.....",
+    "send":"Send"
+  }
+}

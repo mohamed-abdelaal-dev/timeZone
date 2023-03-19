@@ -1,0 +1,193 @@
+{
+  "header": {
+    "saleDiscount": "خصومات الشتاء",
+    "location": "الموقع",
+    "ElDomiaty": "الدمياطي",
+    "welcome": "اهلا بكم في حلويات الدمياطى",
+    "search": "بحث",
+    "quick-view": "نظرة سريعة",
+    "shopping": "تسوق الان ",
+    "egp": "جنية مصري",
+    "profile": "الملف الشخصي",
+    "logout": "تسجيل خروج",
+    "lang": "اللغة",
+    "en": "انجليزي",
+    "ar": "ع"
+  },
+  "profile": {
+    "profile": "الملف الشخصي",
+    "information": "معلومات شخصية",
+    "email": "البريد الالكتروني",
+    "address": "الموقع",
+    "count": " العدد",
+    "orderCount": "عدد الطلبات",
+    "myOrders": "طلباتي",
+    "edit-profile": "تعديل",
+    "changePassword": "تغيير كلمة السر",
+    "edit": "تحديث المعلومات الشخصية",
+    "firstName": "الإسم الأول",
+    "lastName": "الإسم الأخير",
+    "phone": "رقم الهاتف",
+    "close": "اغلق",
+    "save": "حفظ"
+  },
+  "setting": {
+    "settings": "الاعدادات",
+    "language": "اللغة",
+    "terms-and-conditions": "الأحكام والشروط",
+    "about-us": "ملعومات عنا",
+    "contact-us": "تواصل معنا",
+    "profile": "الملف الشخصي",
+    "change-password": "تغيير كلمة السر"
+  },
+  "order-details": {
+    "order-details": "تفاصيل الطلب",
+    "orderNum": "رقم الطلب",
+    "order-date": "تاريخ الطلب",
+    "order-price": "سعر الطلب",
+    "item-details": "تفاصيل المشروع",
+    "egp": "جنيه",
+    "quantity": "الكمية",
+    "price": "السعر",
+    "total-price": "السعر الكلي",
+    "order-summary": "ملخص الطلب",
+    "delivery": "توصيل",
+    "discount": "الخصم",
+    "total": "المجموع"
+  },
+  "myOrder": {
+    "my-order": "طلباتي",
+    "current": "الطلبات الحالية",
+    "previous": "الطلبات السابقة",
+    "orderNum": "رقم الطلب",
+    "order-date": "تاريخ الطلب",
+    "order-price": "سعر الطلب",
+    "status": "الحالة",
+    "details": "تفاصيل",
+    "egp": "جنيه"
+  },
+  "cart": {
+    "shopping-cart": "عربة التسوق",
+    "delete-cart": "حذف العربة",
+    "details": "المنتج",
+    "quantity": "الكمية",
+    "price": "السعر",
+    "actions": "اجراءات",
+    "delete": "حذف",
+    "payment-method": "طريقة الدفع",
+    "cash-payment": "دفع نقدا",
+    "egp": "جنيه",
+    "subtotal": "المجموع الفرعي",
+    "discount": "الخصم",
+    "delivery": "التوصيل",
+    "total": "المجموع",
+    "another-phone": "هاتف آخر",
+    "another-address": "عنوان آخر",
+    "if": "إذا كان لديك رمز الخصم ، يرجى إدخاله هنا:",
+    "coupon-code": "رمز الكوبون",
+    "confirm": "تأكيد الخصم",
+    "I-agree": "اوافق على الشروط والظروف.",
+    "checkout": "الدفع"
+  },
+  "productDetails": {
+    "product-details": "تفاصيل المنتج",
+    "home": "الصفحة الرئسية",
+    "productDetails": "تفاصيل المنتج",
+    "egp": "جنية",
+    "add-to-cart": "أضف إلى السلة"
+  },
+  "home": {
+    "explore-now": "استكشف الآن",
+    "egp": "جنية",
+    "TRENDING": "الشائع",
+    "quick-view": "نظرة سريعة",
+    "shopping": "تسوق الان ",
+    "view-more": "عرض المزيد"
+  },
+  "allCategories": {
+    "allCategories": "جميع الفئات",
+    "load-more": "تحميل المزيد"
+  },
+  "login": {
+    "login": "تسجيل الدخول",
+    "email-is-required": "البريد الالكتروني مطلوب",
+    "password-is-required": "كلمة المرور مطلوبة",
+    "guest-mood": "دخول كـ زائر",
+    "remember-me": "تذكرني",
+    "remember-is-required": "تذكرني مطلوب",
+    "forgot-your-password": "نسيت رقمك السري؟",
+    "sign-in-now": "تسجيل دخول",
+    "I-am-not-a-member": "انا لست عضوا؟",
+    "create-account": "إنشاء حساب"
+  },
+  "change-pass": {
+    "change-pass": "تغير كلمة السر",
+    "passwords-required": "كلمات المرور القديمة مطلوبة",
+    "passwords-must": "يجب ألا تقل كلمات المرور عن ستة أحرف ، على الأقل حرف واحد (A-b-@)",
+    "confirm-the": "تأكيد كلمة المرور مختلفة عن كلمة المرور",
+    "newPasswordConfirm": "مطلوب تأكيد كلمة المرور الجديدة",
+    "activate-password": "تفعيل كلمة السر",
+    "forget-password": "هل نسيت كلمة السر؟",
+    "sign-in-now": "تسجيل الدخول"
+  },
+  "confirm-pass": {
+    "confirm-pass": "تغير كلمة السر",
+    "passwords-must": "يجب ألا تقل كلمات المرور عن ستة أحرف ، على الأقل حرف واحد (A-b-@)",
+    "confirm-the": "تأكيد كلمة المرور مختلفة عن كلمة المرور",
+    "newPasswordConfirm": "مطلوب تأكيد كلمة المرور الجديدة",
+    "activate-password": "تفعيل كلمة السر",
+    "not-a-member": "لست عضوا؟",
+    "sign-in-now": "تسجيل الدخول"
+  },
+  "forgot-pass": {
+    "forgot-pass": "لقد نسيت كلمة المرور",
+    "send": "ارسال",
+    "email-required": "البريد الالكتروني مطلوب",
+    "otp-required": "الرمز مطلوب",
+    "reset-password": "إعادة التعيين",
+    "not-a-member": "لست عضوا؟",
+    "sign-in-now": "تسجيل الدخول"
+  },
+  "register": {
+    "register": "مستخدم جديد",
+    "firstName": "الإسم الأول مطلوب",
+    "lastName": "الإسم الأخير مطلوب",
+    "email": "البريد الالكتروني مطلوب",
+    "phone": "رقم الهاتف مطلوب",
+    "address": "العنوان مطلوب",
+    "passwords-must": "يجب أن تتكون كلمات المرور من ستة أحرف على الأقل ، وحرف واحد على الأقل (A-b- @)",
+    "confirm-the": "تأكيد كلمة المرور مختلفة عن كلمة المرور",
+    "register-now": "سجل الان",
+    "i-a-member": "أنا عضو",
+    "sign-in-now": "تسجيل الدخول"
+  },
+  "verification": {
+    "verification": "التَحَقّق",
+    "otp": "الرمز مطلوب",
+    "please": "أدخل رمز تحقق صالح تم إرساله إلى بريدك الإلكتروني",
+    "resend": "اعادة الارسال",
+    "send": "التحقق من رمز المتحقق",
+    "i-a-member": "أنا عضو",
+    "sign-in-now": "تسجيل الدخول"
+  },
+  "terms": {
+    "terms": "الأحكام والشروط",
+    "home": "الصفحه الرئيسية"
+  },
+  "policy": {
+    "policy": "سياسة الخصوصية",
+    "home": "الصفحه الرئيسية"
+  },
+  "about": {
+    "about": "معلومات عنا",
+    "home": "الصفحه الرئيسية"
+  },
+  "contact": {
+    "contact": "تواصل معنا",
+    "name": "الاسم",
+    "phone": "رقم الهاتف",
+    "message": "رساله",
+    "textarea": "ادخل رسالتك.....",
+    "send": "ارسال"
+  }
+}

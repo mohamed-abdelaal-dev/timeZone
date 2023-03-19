@@ -1,0 +1,51 @@
+<div class="login">
+  <div class="container" data-aos="fade-down" data-aos-duration="800">
+    <div class="form">
+      <div class="title d-flex justify-content-center" data-aos="fade-down" data-aos-duration="800">{{'change-pass.change-pass' | translate}}</div>
+      <form action="#" class="ltr" [formGroup]="confirmPass" (ngSubmit)="restPassword()">
+        <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
+          <input [type]=" showPassword ? 'text' : 'password' " class="password" formControlName="password" id=""
+            placeholder="Password" required>
+            <i class='bx bx-lock-alt icon' ></i>
+            <i class="bx bx-happy-beaming showHidePw" (click)="showPassword = true" *ngIf="showPassword === false"></i>
+            <i class='bx bx-meh-alt showHidePw' (click)="showPassword = false" *ngIf="showPassword === true"></i>
+          <span class="text-danger ml-2 mt-1" *ngIf="password && password.invalid && password.touched ">*
+            {{'change-pass.passwords-required' | translate}}</span>
+        </div>
+        <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
+          <input [type]=" showPassword ? 'text' : 'password' " class="password" formControlName="newPassword" id=""
+            placeholder="new Password" required>
+            <i class='bx bx-lock-alt icon' ></i>
+            <i class="bx bx-happy-beaming showHidePw" (click)="showPassword = true" *ngIf="showPassword === false"></i>
+            <i class='bx bx-meh-alt showHidePw' (click)="showPassword = false" *ngIf="showPassword === true"></i>
+          <span class="text-danger ml-2 mt-1"
+            *ngIf="newPassword && newPassword.invalid && newPassword.touched ">*
+            {{'change-pass.passwords-must' | translate}}</span>
+        </div>
+        <div class="form-group" data-aos="fade-down" data-aos-duration="1100">
+          <input [type]=" showPassword ? 'text' : 'password' " class="password" formControlName="newPasswordConfirm"
+            id="" placeholder="New Confirm password" required>
+            <i class='bx bx-lock-alt icon' ></i>
+            <i class="bx bx-happy-beaming showHidePw" (click)="showPassword = true" *ngIf="showPassword === false"></i>
+            <i class='bx bx-meh-alt showHidePw' (click)="showPassword = false" *ngIf="showPassword === true"></i>
+          <span class="text-danger ml-2 mt-1" *ngIf="newPasswordConfirm?.value !== newPassword?.value">*
+            {{'change-pass.confirm-the' | translate}}</span>
+          <span class="text-danger ml-2 mt-1"
+            *ngIf="newPasswordConfirm && newPasswordConfirm.invalid && newPasswordConfirm.touched ">*
+            {{'change-pass.newPasswordConfirm' | translate}}</span>
+        </div>
+        <div class="form-group button text-center" data-aos="fade-down" data-aos-duration="1200">
+          <button type="button" [disabled]="confirmPass.invalid" (click)="restPassword()"
+            class="btn btn-success w-100 py-3">{{'change-pass.activate-password' | translate}}</button>
+        </div>
+      </form>
+      <!-- <div class="login-signup" data-aos="fade-down" data-aos-duration="1300">
+        <span class="text">{{'change-pass.forget-password' | translate}}
+          <a routerLink="/forgetPassword" class="text signup-text"
+          style="color: var(--main-color-hover);"
+          >{{'change-pass.sign-in-now' | translate}}</a>
+        </span>
+      </div> -->
+    </div>
+  </div>
+</div>

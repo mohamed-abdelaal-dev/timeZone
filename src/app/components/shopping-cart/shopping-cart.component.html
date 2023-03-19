@@ -1,0 +1,124 @@
+<section class="mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-12" data-aos="fade-down" data-aos-duration="1000">
+        <div dir="rtl">
+          <button class="btn btn-danger mr-4 mb-3">{{'cart.delete-cart' | translate}}</button>
+          <!-- <button *ngIf="btn_hide" class="btn btn-danger mr-4 mb-3" (click)="deleteSwal()">{{'cart.delete-cart' | translate}}</button> -->
+        </div>
+      </div>
+      <!-- Start Table -->
+      <div class="col-12" style="min-height: 290px; max-height: 480px; overflow: auto;"
+        data-aos="fade-down" data-aos-duration="1000">
+        <table class="table table-hover text-center mb-3">
+          <thead  data-aos="fade-down" data-aos-duration="600">
+            <tr>
+              <th rowspan="3" scope="col">{{'cart.details' | translate}}</th>
+              <th scope="col">{{'cart.quantity' | translate}}</th>
+              <th scope="col">{{'cart.price' | translate}}</th>
+              <th scope="col">{{'cart.subtotal' | translate}}</th>
+              <th scope="col">{{'cart.actions' | translate}}</th>
+            </tr>
+          </thead>
+          <tbody>
+
+            <tr *ngFor="let product of cartShopping" data-aos="fade-down" data-aos-duration="600">
+              <td>
+                <a [routerLink]="'../productDetails/'+product.id"
+                class="d-flex align-items-center text-decoration-none"
+                style="color: var(--main-color);">
+                  <img [src]="product.imageUrl" class="rounded m-2" alt="" style="height: 80px;max-height: 80px" />
+                  <h5 class="title">{{product.name}}</h5>
+                </a>
+              </td>
+              <td>
+                <div class="count">
+                  <span class="plus bg-dark text-white px-3 py-1" (click)="plus()">+</span>
+                  <p class="m-0 px-3 py-1">{{count}}</p>
+                  <span class="minus bg-dark text-white px-3 py-1" (click)="minus()">-</span>
+                </div>
+              </td>
+              <td><h5>{{'cart.egp' | translate}} {{product.price}}</h5></td>
+              <td><h5>{{'cart.egp' | translate}} {{product.priceTotal}}</h5></td>
+              <td>
+                <button class="btn btn-danger">{{'cart.delete' | translate}}</button>
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+      <!-- End Table -->
+      <!-- Start boxs -->
+      <div class="col-12 my-3">
+        <div class="boxs mt-3">
+          <div class="row">
+            <!-- box -->
+            <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 my-2"
+               data-aos="fade-down" data-aos-duration="1000">
+              <div class="box d-flex justify-content-between align-item-center px-2 py-4 shadow-sm border border-secondary border-opacity-25 rounded">
+                <h4>{{'cart.discount' | translate}}:</h4>
+                <h4>{{'cart.egp' | translate}} 50</h4>
+              </div>
+            </div>
+
+            <!-- box -->
+            <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 my-2"
+               data-aos="fade-down" data-aos-duration="1000">
+              <div class="box d-flex justify-content-between align-item-center px-2 py-4 shadow-sm border border-secondary border-opacity-25 rounded">
+                <h4>{{'cart.delivery' | translate}}:</h4>
+                <h4>{{'cart.egp' | translate}} 100</h4>
+              </div>
+            </div>
+
+            <!-- box -->
+            <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 my-2"
+               data-aos="fade-down" data-aos-duration="1000">
+              <div class="box d-flex justify-content-between align-item-center px-2 py-4 shadow-sm border border-secondary border-opacity-25 rounded">
+                <h4>{{'cart.subtotal' | translate}}:</h4>
+                <h4>{{'cart.egp' | translate}} 1000</h4>
+              </div>
+            </div>
+
+            <!-- box -->
+            <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6 my-2"
+               data-aos="fade-down" data-aos-duration="1000">
+              <div class="box d-flex justify-content-between align-item-center px-2 py-4 shadow-sm border border-secondary border-opacity-25 rounded">
+                <h4>{{'cart.total' | translate}}:</h4>
+                <h4>{{'cart.egp' | translate}} 850</h4>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <!-- End Boxs -->
+      <!-- start footer cart -->
+      <div class="col-12">
+        <div class="row">
+
+          <div class="col-12 mt-2" data-aos="fade-down" data-aos-duration="1000">
+            <p class="text-muted px-2">{{'cart.if' | translate}}</p>
+          </div>
+          <div class="col-xl-8 col-lg-8 col-md-8 col-sm-12" data-aos="fade-down" data-aos-duration="1000">
+            <form class="input-promo d-flex" [formGroup]="formPromo">
+              <input type="text" formControlName="promo" placeholder="{{'cart.coupon-code' | translate}}">
+              <button class="btn btn-dark w-25" (click)="addPromo()" [disabled]="formPromo.invalid">{{'cart.confirm' | translate}}</button>
+            </form>
+          </div>
+
+          <div class="col-xl-4 col-lg-4 col-md-4 col-sm-12" data-aos="fade-down" data-aos-duration="1000">
+            <div class="checkout d-flex justify-content-center">
+              <button class="btn btn-dark w-25">{{'cart.checkout' | translate}}</button>
+              <a class="gift mx-1 text-white bg-dark rounded">
+                <i class='bx bx-gift'></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <!-- end footer cart -->
+    </div>
+  </div>
+</section>

@@ -1,1 +1,47 @@
+@import 'ngx-owl-carousel-o/lib/styles/scss/owl.carousel';
+@import 'ngx-owl-carousel-o/lib/styles/scss/owl.theme.default';
+
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --main-color: #FE2122;
+  --main-color-hover: #ff2020;
+  --main-icon: #198754;
+  --main-success: #198754;
+  --main-color-offers: #ff003c;
+  // --main-color-offers: #ff4e00;
+  --main-transition: all 0.4s ease;
+  --main-padding-top: 50px;
+  --main-padding-bottom: 50px;
+  --main-color-rating: #fdcc0d;
+  --section-background: #ececec;
+  --main-color-border: #7bbde5;
+  --main-shadow: 1px 1px 5px 5px #eee;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px #eee;
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: var(--main-color);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  // background: var(--main-color-hover);
+  background: #d01a1a;
+}

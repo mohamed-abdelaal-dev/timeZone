@@ -1,0 +1,61 @@
+<section class="">
+
+  <div class="login">
+    <div class="container" data-aos="fade-down" data-aos-duration="800">
+      <div class="form">
+        <div class="title text-center" data-aos="fade-down" data-aos-duration="800">
+          {{ "login.login" | translate }}
+        </div>
+        <form action="#" [formGroup]="loginForm" (ngSubmit)="loginUser()">
+          <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
+            <input type="text" formControlName="email" class="ltr" id="" placeholder="Email" required />
+            <i class='bx bx-envelope icon'></i>
+            <span class="text-danger ml-2 mt-1" *ngIf="email && email.invalid && email.touched">
+              *{{ "login.email-is-required" | translate }}</span>
+          </div>
+          <div class="form-group" data-aos="fade-down" data-aos-duration="1100">
+            <input [type]="showPassword ? 'text' : 'password'" class="ltr" formControlName="password" id=""
+              placeholder="password" required />
+            <i class="bx bx-happy-beaming showHidePw" (click)="showPassword = true" *ngIf="showPassword === false"></i>
+            <i class='bx bx-meh-alt showHidePw' (click)="showPassword = false" *ngIf="showPassword === true"></i>
+            <i class='bx bx-lock-alt icon' ></i>
+            <!-- <i class="fa-solid fa-lock i icon"></i> -->
+            <span class="text-danger ml-2 mt-1" *ngIf="password && password.invalid && password.touched">* {{
+              "login.password-is-required" | translate }}</span>
+          </div>
+          <div class="checkbox-text">
+            <div class="checkbox-content" data-aos="fade-down" data-aos-duration="1200">
+              <input type="checkbox" formControlName="checkbox" id="logCheck" />
+              <label for="logCheck" class="text">{{ "login.remember-me" | translate }}</label>
+              <div class="text-danger ml-2 mt-1" *ngIf="checkbox && checkbox.invalid && checkbox.touched">
+                * {{ "login.remember-is-required" | translate }}
+              </div>
+            </div>
+            <!-- <a routerLink="/home" style="color: var(--main-icon) !important" data-aos="fade-down"
+              data-aos-duration="1000">
+              {{ "login.guest-mood" | translate }}</a> -->
+            <a routerLink="/forgot-pass" style="color: var(--main-icon) !important" data-aos="fade-down"
+              data-aos-duration="1000">
+              {{ "login.forgot-your-password" | translate }}</a>
+          </div>
+          <div class="form-group button text-center" data-aos="fade-down" data-aos-duration="1400">
+            <button type="submit" [disabled]="loginForm.invalid" class="btn btn-success w-100 py-3">
+              {{ "login.sign-in-now" | translate }}
+            </button>
+          </div>
+          <!-- <div class="form-group button text-center" data-aos="fade-down" data-aos-duration="1400">
+            <button type="submit" [disabled]="loginForm.invalid" routerLink="/home"class="btn btn-success w-100 py-3">تسجيل الدخول الآن</button>
+          </div> -->
+        </form>
+
+        <div class="login-signup" data-aos="fade-down" data-aos-duration="1500">
+          <span class="text">{{ "login.I-am-not-a-member" | translate }}
+            <a routerLink="/register" style="color: var(--main-icon)">{{
+              "login.create-account" | translate
+              }}</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,17 @@
+section {
+  .size {
+    h4 {
+      padding: 7px 15px;
+      background: #000;
+      color: #fff;
+      border-radius: 50%;
+      margin: 0 5px;
+      cursor: pointer;
+      transition: var(--main-transition);
+      &:hover {
+        transform: scale(1.2);
+
+      }
+    }
+  }
+}

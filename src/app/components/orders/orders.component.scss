@@ -1,0 +1,116 @@
+
+.btnDetails {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: space-around;
+}
+
+.big-title .link a:hover{
+  color: var(--main-color-hover);
+}
+
+.order-previous {
+  position: relative;
+
+  button {
+    padding: 0.8em 1.8em;
+    border: 2px solid #fff;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 10px;
+    transition: var(--main-transition);
+    z-index: 1;
+    font-family: inherit;
+    color: #000;
+  }
+
+  button::before {
+    content: "";
+    width: 0;
+    height: 400%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+    background: #000;
+    transition: var(--main-transition);
+    display: block;
+    z-index: -1;
+  }
+
+  button:hover::before {
+    width: 105%;
+  }
+
+  button:hover {
+    color: #fff;
+    border-radius: 0 20px;
+  }
+}
+
+.active {
+  color: #fff !important;
+  border-radius: 0 20px !important;
+  background: #000 !important;
+}
+
+.active:hover::before {
+  width: 105%;
+}
+
+.order-current {
+  position: relative;
+
+  button {
+    padding: 0.8em 1.8em;
+    border: 2px solid #fff;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 10px;
+    transition: var(--main-transition);
+    z-index: 1;
+    font-family: inherit;
+    color: #000;
+  }
+
+  button::before {
+    content: "";
+    width: 0;
+    height: 400%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+    background: #000;
+    transition: var(--main-transition);
+    display: block;
+    z-index: -1;
+  }
+
+  button:hover::before {
+    width: 105%;
+  }
+
+  button:hover {
+    color: #fff;
+    border-radius: 0 20px;
+  }
+}
+
+table {
+  td {
+    font-size: 22px;
+  }
+}

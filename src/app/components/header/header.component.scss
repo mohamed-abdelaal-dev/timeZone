@@ -1,0 +1,39 @@
+nav {
+  font-size: 18px;
+  font-weight: 500;
+  .navbar-brand {
+    font-size: 26px;
+    font-weight: 700;
+    .logo {
+      color: var(--main-color);
+    }
+  }
+  .nav-link {
+    padding: .5rem 1.5rem;
+    transition: var(--main-transition);
+    cursor: pointer;
+    &:hover, &:active {
+      color: var(--main-color-hover);
+      transform: scale(1.1);
+      // font-size: 20px;
+    }
+
+  }
+  .icons {
+    display: flex;
+    .nav-link {
+      padding: .5rem;
+      &:hover {
+        transform: scale(1.2);
+      }
+    }
+  }
+}
+.active {
+  color: var(--main-color-hover);
+  transform: scale(1.1);
+}
+.active.nav-link {
+  color: var(--main-color-hover);
+  transform: scale(1.1);
+}

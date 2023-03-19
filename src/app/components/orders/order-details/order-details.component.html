@@ -1,0 +1,91 @@
+<section class="mt-5">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-12" data-aos="fade-down" data-aos-duration="900">
+        <h1 class="font-weight-bold">
+          {{'order-details.orderNum' | translate}}:
+          <span style="color: var(--main-color-hover)">#554901</span>
+        </h1>
+      </div>
+
+      <div class="col-xl-8 col-lg-8 col-md-12 col-sm-12"
+      data-aos="fade-right" data-aos-duration="1000">
+      <!-- Start Table -->
+      <div class="col-12 shadow rounded-3" style="min-height: 290px; max-height: 380px; overflow: auto;">
+      <table class="table table-hover text-center mb-3">
+        <thead>
+          <tr>
+            <th rowspan="2" scope="col">{{'cart.details' | translate}}</th>
+            <th scope="col">{{'cart.quantity' | translate}}</th>
+            <th scope="col">{{'cart.price' | translate}}</th>
+            <th scope="col">{{'cart.subtotal' | translate}}</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <tr *ngFor="let product of orderDetails" data-aos="fade-down" data-aos-duration="800">
+            <td>
+              <a [routerLink]="'../productDetails/'+product.id"
+              class="d-flex align-items-center text-decoration-none"
+              style="color: var(--main-color);">
+                <img [src]="product.imageUrl" class="rounded m-2" alt="" style="height: 70px;max-height: 70px" />
+                <h5 class="title">{{product.name}}</h5>
+              </a>
+            </td>
+            <td>
+              <h5 class="heading">
+                <span class="badge bg-secondary">x{{product.count}}</span>
+              </h5>
+            </td>
+            <td><h5>{{'cart.egp' | translate}} {{product.price}}</h5></td>
+            <td><h5>{{'cart.egp' | translate}} {{product.priceTotal}}</h5></td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+    <!-- End Table -->
+      </div>
+
+      <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12"
+      data-aos="fade-left" data-aos-duration="1000">
+        <div class="box shadow rounded-3 py-3 px-4">
+
+          <div class="col-12 p-0 py-2 d-flex justify-content-between">
+            <h2 class="font-weight-normal">{{'order-details.order-summary' | translate}}</h2>
+            <h3 class="px-2 py-1 bg-light"
+              style="color: var(--main-color-hover); border-radius: 5px;"
+              [ngStyle]="{ color: orderSummary.status === 'Done' ? 'var(--main-success)' : 'var(--main-color)'}">
+              {{orderSummary.status}}
+            </h3>
+          </div>
+
+          <div class="col-12 p-0 py-2 d-flex justify-content-between">
+            <h2 class="font-weight-normal">{{'order-details.order-date' | translate}}</h2>
+            <marquee behavior="" direction="" style="max-width: 165px;">
+              <h3>{{orderSummary.orderDate}}</h3>
+            </marquee>
+          </div>
+
+          <div class="col-12 p-0 py-2 d-flex justify-content-between">
+            <h2 class="font-weight-normal">{{'order-details.delivery' | translate}}</h2>
+            <h3>{{'order-details.egp' | translate}} {{orderSummary.delivary}}.00</h3>
+          </div>
+
+          <div class="col-12 p-0 py-2 d-flex justify-content-between">
+            <h2 class="font-weight-normal">{{'order-details.discount' | translate}}</h2>
+            <h3>{{'order-details.egp' | translate}} {{orderSummary.discount}}.00</h3>
+          </div>
+
+          <div class="col-12 p-0 py-2 d-flex justify-content-between">
+            <h2 class="font-weight-bold">{{'order-details.total' | translate}}</h2>
+            <h3 class="font-weight-bold">{{'order-details.egp' | translate}} {{orderSummary.totalPrice}}.00</h3>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

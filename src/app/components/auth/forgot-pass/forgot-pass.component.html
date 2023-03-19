@@ -1,0 +1,41 @@
+<section class="">
+
+  <div class="login">
+    <div class="container" data-aos="fade-down" data-aos-duration="800">
+      <div class="form">
+        <div class="title text-center" data-aos="fade-down" data-aos-duration="800">
+          {{ "forgot-pass.forgot-pass" | translate }}
+        </div>
+        <form [formGroup]="recoverForm" (ngSubmit)="recoverPassword()">
+          <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
+            <input type="text" class="ltr" formControlName="email" id="" placeholder="Enter Your Email" required>
+            <i class="bx bx-envelope icon"></i>
+            <button class="btn btn-success send-otp position-absolute" [disabled]="recoverForm.invalid"
+            tabindex="0" data-bs-toggle="popover" data-bs-trigger="hover focus"  >{{'forgot-pass.send' | translate}}</button>
+            <span class="text-danger ml-2 mt-1" *ngIf="email && email.invalid && email.touched ">*
+              {{'forgot-pass.email-required' | translate}}</span>
+          </div>
+        </form>
+
+        <form [formGroup]="otpForm" (ngSubmit)="sendOtp" *ngIf="otpCode">
+          <div class="form-group" data-aos="fade-down" data-aos-duration="1200">
+            <input type="text" class="ltr" formControlName="otp" id="" placeholder="Enter Your OTP" maxlength="6" required>
+            <i class='bx bx-check-shield icon' ></i>
+            <span class="text-danger ml-2 mt-1" *ngIf="otp && otp.invalid && otp.touched ">*{{'forgot-pass.otp-required' | translate}}</span>
+          </div>
+          <div class="form-group button text-center" data-aos="fade-down" data-aos-duration="1400">
+            <button type="button" [disabled]="otpForm.invalid" routerLink="/confirm-pass"
+              class="btn btn-success w-100 py-3">{{'forgot-pass.reset-password' | translate}}</button>
+          </div>
+        </form>
+
+        <div class="login-signup" data-aos="fade-down" data-aos-duration="1600">
+          <span class="text">{{'forgot-pass.not-a-member' | translate}}
+            <a routerLink="/login" class="text signup-text">{{'forgot-pass.sign-in-now' | translate}}</a>
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

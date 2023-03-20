@@ -64,11 +64,10 @@ import { MatSortModule } from '@angular/material/sort';
 import { MatTableModule } from '@angular/material/table';
 
 // Carousel Home
-import { CarouselModule } from 'ngx-owl-carousel-o';
 // import {IvyCarouselModule} from 'angular-responsive-carousel';
 
 // star rating
-import { NgxStarRatingModule } from 'ngx-star-rating';
+// import { NgxStarRatingModule } from 'ngx-star-rating';
 
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { LoginComponent } from './components/auth/login/login.component';
@@ -116,11 +115,9 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
     HttpClientModule,
     ReactiveFormsModule,
     FormsModule,
-    // AccordionModule,
-    // material angular
-    CarouselModule,
-    // IvyCarouselModule,
-    NgxStarRatingModule,
+
+    
+
     MatAutocompleteModule,
     MatCheckboxModule,
     MatDatepickerModule,

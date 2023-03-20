@@ -9,7 +9,7 @@ export class AuthService {
   constructor(private cookie:CookieService) { }
 
   isUserLogin(){
-    if(this.cookie.get('email')) {
+    if(this.cookie.get('token')) {
       return true;
     } else {
       return false;

@@ -1,17 +1,79 @@
 section {
+  .gallery {
+    min-height: 600px;
+  }
+  .details {
+    font-size: 18px;
+  }
+  h3 {
+    span {
+      color: var(--main-color);
+    }
+  }
   .size {
-    h4 {
-      padding: 7px 15px;
-      background: #000;
-      color: #fff;
-      border-radius: 50%;
-      margin: 0 5px;
-      cursor: pointer;
-      transition: var(--main-transition);
-      &:hover {
-        transform: scale(1.2);
+    .sizeBtn {
+      margin: 10px;
+      button {
+        position: relative;
+        // padding: 0 15px;
+        background: #000;
+        color: #fff;
+        font-size: 25px;
+        font-weight: 500;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        margin: 0 5px;
+        outline: none;
+        border: none;
+        border: 1px solid #eee;
+        cursor: pointer;
+        transition: var(--main-transition);
+        &:hover::after {
+          border: 2px solid #000;
+        }
+        &::after {
+          content: '';
+          position: absolute;
+          width: 120%;
+          height: 120%;
+          top: -5px;
+          right: -5px;
+          border-radius: 50%;
+          transition: var(--main-transition);
+          border: 2px solid #eee;
+        }
 
       }
     }
   }
+  .count {
+    display: flex;
+    // justify-content: center;
+    // align-items: center;
+    // padding: 24px 0;
+    span {
+      border: 1px solid #eee;
+      font-size: 23px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: var(--main-transition);
+      &:hover {
+        background-color: #424649 !important;
+      }
+    }
+    p {
+      font-size: 23px;
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+    }
+  }
+}
+
+.active {
+  border: 2px solid #000;
+}
+
+.active button::after {
+  border: 2px solid #000;
 }

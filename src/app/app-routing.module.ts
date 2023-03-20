@@ -30,7 +30,7 @@ const routes: Routes = [
   { path: 'shop', component: ShopComponent },
   { path: 'shopping', canActivate: [AuthGuard], component: ShoppingCartComponent },
   { path: 'categories', component: CategoriesComponent },
-  { path: 'product-details, canActivate: [AuthGuard]', component: ProdDetailsComponent },
+  { path: 'product-details', canActivate: [AuthGuard], component: ProdDetailsComponent },
   { path: 'products', component: ProductsComponent },
   // Auth
   { path: 'login', component: LoginComponent },

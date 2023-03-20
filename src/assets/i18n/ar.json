@@ -98,8 +98,12 @@
     "product-details": "تفاصيل المنتج",
     "home": "الصفحة الرئسية",
     "productDetails": "تفاصيل المنتج",
+    "reviews": "مراجعات",
+    "price": "السعر",
+    "size": "الحجم",
     "egp": "جنية",
-    "add-to-cart": "أضف إلى السلة"
+    "add-to-cart": "أضف إلى السلة",
+    "shopping-cart": "عربة التسوق"
   },
   "home": {
     "egp": "جنية",

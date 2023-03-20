@@ -69,6 +69,9 @@ import {IvyCarouselModule} from 'angular-responsive-carousel';
 // star rating
 import { NgxStarRatingModule } from 'ngx-star-rating';
 
+//  Gallery prod-details
+import { NgxGalleryModule } from '@kolkov/ngx-gallery';
+
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { LoginComponent } from './components/auth/login/login.component';
 import { RegisterComponent } from './components/auth/register/register.component';
@@ -118,6 +121,7 @@ import { VerificationComponent } from './components/auth/verification/verificati
     ReactiveFormsModule,
     FormsModule,
 
+    NgxGalleryModule,
     IvyCarouselModule,
     NgxStarRatingModule,
 

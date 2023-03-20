@@ -13,13 +13,13 @@
         data-aos="fade-down" data-aos-duration="1000"
         *ngFor="let item of shop">
         <div class="product">
-          <div class="product-img">
+          <div class="product-img" routerLink="/product-details">
             <img
               [src]="item.image"
               class="h-100 w-100"
             />
           </div>
-          <div class="product-details mt-3">
+          <div class="product-details mt-3" routerLink="/product-details">
             <h2 class="text-black my-1 px-2">{{item.name}}</h2>
             <div class="size px-3">
               <p>{{item.desc}}</p>

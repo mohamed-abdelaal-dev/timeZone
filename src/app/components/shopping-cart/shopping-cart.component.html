@@ -24,7 +24,7 @@
 
             <tr *ngFor="let product of cartShopping" data-aos="fade-down" data-aos-duration="600">
               <td>
-                <a [routerLink]="'../productDetails/'+product.id"
+                <a routerLink="/product-details"
                 class="d-flex align-items-center text-decoration-none"
                 style="color: var(--main-color);">
                   <img [src]="product.imageUrl" class="rounded m-2" alt="" style="height: 80px;max-height: 80px" />

@@ -105,8 +105,12 @@
     "product-details": "Product Details",
     "home": "Home",
     "productDetails": "ProductDetails",
+    "reviews": "Reviews",
+    "price": "Price",
+    "size": "Size",
     "egp": "EGP",
-    "add-to-cart": "Add To Cart"
+    "add-to-cart": "Add To Cart",
+    "shopping-cart": "Shop Cart"
   },
   "home":
   {

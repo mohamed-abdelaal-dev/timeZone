@@ -2,7 +2,11 @@
   "header": {
     "saleDiscount": "خصومات الشتاء",
     "location": "الموقع",
-    "ElDomiaty": "الدمياطي",
+    "time": "تـايـم ",
+    "zone": "زون",
+    "home": "الصفحة الرئسية",
+    "categories": "الفئات",
+    "shop": "التسوق",
     "welcome": "اهلا بكم في حلويات الدمياطى",
     "search": "بحث",
     "quick-view": "نظرة سريعة",
@@ -17,6 +21,7 @@
   "profile": {
     "profile": "الملف الشخصي",
     "information": "معلومات شخصية",
+    "full-name": "الاسم كامل",
     "email": "البريد الالكتروني",
     "address": "الموقع",
     "count": " العدد",
@@ -97,20 +102,35 @@
     "add-to-cart": "أضف إلى السلة"
   },
   "home": {
-    "explore-now": "استكشف الآن",
     "egp": "جنية",
-    "TRENDING": "الشائع",
-    "quick-view": "نظرة سريعة",
-    "shopping": "تسوق الان ",
-    "view-more": "عرض المزيد"
+    "trending": "الشائع",
+    "view": "عرض",
+    "view-more": "عرض المزيد",
+    "buy-new": "شراء الان"
   },
-  "allCategories": {
-    "allCategories": "جميع الفئات",
-    "load-more": "تحميل المزيد"
+  "categories": {
+    "categories": "جميع الفئات",
+    "view": "عرض"
+  },
+  "shop": {
+    "shop": "التسوق",
+    "buy-new": "شراء الان"
+  },
+  "favorite": {
+    "favorite": "المفضلة",
+    "buy-new": "شراء الان"
+  },
+  "search":
+  {
+    "search": "بحث",
+    "no-result": "لم يتم العثور على نتائج بحث",
+    "buy-new": "شراء الان"
   },
   "login": {
     "login": "تسجيل الدخول",
+    "email": "البريد الالكتروني",
     "email-is-required": "البريد الالكتروني مطلوب",
+    "password": "كلمة المرور",
     "password-is-required": "كلمة المرور مطلوبة",
     "guest-mood": "دخول كـ زائر",
     "remember-me": "تذكرني",
@@ -122,6 +142,9 @@
   },
   "change-pass": {
     "change-pass": "تغير كلمة السر",
+    "old-password": "كلمات المرور القديمة مطلوبة",
+    "new-password": "كلمة المرور الجديدة",
+    "new-password-confirm": "تأكيد كلمة المرور الجديدة",
     "passwords-required": "كلمات المرور القديمة مطلوبة",
     "passwords-must": "يجب ألا تقل كلمات المرور عن ستة أحرف ، على الأقل حرف واحد (A-b-@)",
     "confirm-the": "تأكيد كلمة المرور مختلفة عن كلمة المرور",
@@ -133,7 +156,9 @@
   "confirm-pass": {
     "confirm-pass": "تغير كلمة السر",
     "passwords-must": "يجب ألا تقل كلمات المرور عن ستة أحرف ، على الأقل حرف واحد (A-b-@)",
-    "confirm-the": "تأكيد كلمة المرور مختلفة عن كلمة المرور",
+    "confirm-the": "تأكيد كلمة المرور مختلفة",
+    "new-password": "كلمة المرور الجديدة",
+    "new-password-confirm": "تأكيد كلمة المرور الجديدة",
     "newPasswordConfirm": "مطلوب تأكيد كلمة المرور الجديدة",
     "activate-password": "تفعيل كلمة السر",
     "not-a-member": "لست عضوا؟",
@@ -142,28 +167,35 @@
   "forgot-pass": {
     "forgot-pass": "لقد نسيت كلمة المرور",
     "send": "ارسال",
+    "email": "البريد الالكتروني",
     "email-required": "البريد الالكتروني مطلوب",
-    "otp-required": "الرمز مطلوب",
+    "otp": "رمز التأكيد",
+    "otp-required": "رمز مطلوب",
     "reset-password": "إعادة التعيين",
-    "not-a-member": "لست عضوا؟",
+    "i-a-member": "أنا عضو",
     "sign-in-now": "تسجيل الدخول"
   },
   "register": {
     "register": "مستخدم جديد",
-    "firstName": "الإسم الأول مطلوب",
-    "lastName": "الإسم الأخير مطلوب",
-    "email": "البريد الالكتروني مطلوب",
-    "phone": "رقم الهاتف مطلوب",
+    "fullName": "الإسم مطلوب",
+    "fullName-required": "الإسم مطلوب",
+    "email": "البريد الالكتروني",
+    "email-required": "البريد الالكتروني مطلوب",
+    "phone": "رقم الهاتف",
+    "phone-required": "رقم الهاتف مطلوب",
     "address": "العنوان مطلوب",
-    "passwords-must": "يجب أن تتكون كلمات المرور من ستة أحرف على الأقل ، وحرف واحد على الأقل (A-b- @)",
-    "confirm-the": "تأكيد كلمة المرور مختلفة عن كلمة المرور",
+    "password": "كلمة المرور",
+    "password-confirm": "تأكيد كلمة المرور",
+    "password-must": "يجب أن تتكون كلمات المرور من 6 أحرف على الأقل (A-b- @)",
+    "confirm-the": "تأكيد كلمة المرور مختلفة",
     "register-now": "سجل الان",
     "i-a-member": "أنا عضو",
     "sign-in-now": "تسجيل الدخول"
   },
   "verification": {
     "verification": "التَحَقّق",
-    "otp": "الرمز مطلوب",
+    "otp": "رمز التأكيد",
+    "otp-required": "رمز التأكيد مطلوب",
     "please": "أدخل رمز تحقق صالح تم إرساله إلى بريدك الإلكتروني",
     "resend": "اعادة الارسال",
     "send": "التحقق من رمز المتحقق",

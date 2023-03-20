@@ -1,0 +1,32 @@
+<section class="verification">
+  <div class="container" data-aos="fade-down" data-aos-duration="500">
+    <div class="form">
+      <div class="title text-center mb-2" data-aos="fade-down" data-aos-duration="800">
+        {{'verification.verification' | translate}}
+      </div>
+      <p class="text-center my-3 text-secondary" data-aos="fade-down" data-aos-duration="800">{{'verification.please' | translate}}</p>
+      <form action="#" [formGroup]="verificationForm">
+        <div class="form-group m-0" data-aos="fade-down" data-aos-duration="1000">
+          <input type="text" formControlName="otp" class="ltr" [placeholder]="'verification.otp' | translate" maxlength="6" required />
+          <i class="bx bx-check-shield icon"></i>
+          <span class="text-danger ml-2 mt-1" *ngIf="otp && otp.invalid && otp.touched">*
+            {{'verification.otp-required' | translate}}</span>
+          <button class="btn btn-success send-otp position-absolute" (click)="resendCode()">
+            {{'verification.resend' | translate}}
+          </button>
+        </div>
+        <div class="form-group button text-center" data-aos="fade-down" data-aos-duration="1400">
+          <button type="button" [disabled]="!verificationForm.valid" (click)="verificationCode()"
+            class="btn btn-success w-100 py-3">
+            {{'verification.send' | translate}}
+          </button>
+        </div>
+      </form>
+      <div class="login-signup" data-aos="fade-down" data-aos-duration="1000">
+        <span class="text">{{'verification.i-a-member' | translate}}
+          <a routerLink="/login" class="text signup-text">{{'verification.sign-in-now' | translate}}</a>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>

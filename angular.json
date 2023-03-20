@@ -36,14 +36,14 @@
               // "node_modules/primeng/resources/primeng.min.css",
               "node_modules/bootstrap/scss/bootstrap.scss",
               "node_modules/boxicons/css/boxicons.min.css",
-              // "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
               "src/styles.scss"
             ],
             "scripts": [
               "node_modules/bootstrap/dist/js/bootstrap.min.js",
               // "node_modules/bootstrap/js/dist/tooltip.js",
               "node_modules/boxicons/dist/boxicons.js",
-              // "node_modules/@fortawesome/fontawesome-free/js/all.min.js",
+              "node_modules/@fortawesome/fontawesome-free/js/all.min.js",
               "node_modules/jquery/dist/jquery.min.js"
             ]
           },

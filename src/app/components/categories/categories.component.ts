@@ -13,35 +13,27 @@ export class CategoriesComponent implements OnInit {
     categories: any[] = [
       {
         image: "../../../assets/images/categories/10.webp",
-        btn: 'View'
       },
       {
         image: "../../../assets/images/categories/11.webp",
-        btn: 'View'
       },
       {
         image: "../../../assets/images/categories/19.avif",
-        btn: 'View'
       },
       {
         image: "../../../assets/images/categories/25_off_Sep_2022_540x.webp",
-        btn: 'View'
       },
       {
         image: "../../../assets/images/categories/10.webp",
-        btn: 'View'
       },
       {
         image: "../../../assets/images/categories/11.webp",
-        btn: 'View'
       },
       {
         image: "../../../assets/images/categories/19.avif",
-        btn: 'View'
       },
       {
         image: "../../../assets/images/categories/25_off_Sep_2022_540x.webp",
-        btn: 'View'
       }
     ]
 

@@ -1,43 +1,43 @@
 <section class="">
 
   <div class="login">
-    <div class="container" data-aos="fade-down" data-aos-duration="800">
+    <div class="container" data-aos="fade-down" data-aos-duration="900">
       <div class="form">
-        <div class="title text-center" data-aos="fade-down" data-aos-duration="800">
+        <div class="title text-center" data-aos="fade-down" data-aos-duration="900">
           {{ "register.register" | translate }}
         </div>
         <form action="#" [formGroup]="registerForm" (ngSubmit)="addUser()">
           <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
-            <input type="text" formControlName="fullName" class="ltr" id="" placeholder="Full Name" required />
+            <input type="text" formControlName="fullName" class="ltr" id="" [placeholder]="'register.fullName' | translate" required />
             <i class='bx bx-user icon'></i>
             <span class="text-danger ml-2 mt-1" *ngIf="fullName && fullName.invalid && fullName.touched">
-              *{{ "register.fullName" | translate }}</span>
+              *{{ "register.fullName-required" | translate }}</span>
           </div>
           <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
-            <input type="text" formControlName="email" class="ltr" id="" placeholder="Email" required />
+            <input type="text" formControlName="email" class="ltr" id="" [placeholder]="'register.email' | translate" required />
             <i class='bx bx-envelope icon'></i>
             <span class="text-danger ml-2 mt-1" *ngIf="email && email.invalid && email.touched">
-              *{{ "register.email" | translate }}</span>
+              *{{ "register.email-required" | translate }}</span>
           </div>
-          <div class="form-group" data-aos="fade-down" data-aos-duration="1100">
-            <input type="tel" formControlName="tel" id="tel" placeholder="01012345678" required />
+          <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
+            <input type="tel" formControlName="tel" class="ltr" id="tel" [placeholder]="'register.phone' | translate" minlength="9" maxlength="11" required />
             <i class="bx bx-phone icon"></i>
             <span class="text-danger ml-2 mt-1" *ngIf="tel && tel.invalid && tel.touched">*
-              {{'register.phone' | translate}}</span>
+              {{'register.phone-required' | translate}}</span>
           </div>
           <div class="pass d-flex">
-            <div class="form-group" data-aos="fade-down" data-aos-duration="1100">
+            <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
               <input [type]="showPassword ? 'text' : 'password'" class="ltr" formControlName="password" id=""
-                placeholder="password" required />
+              [placeholder]="'register.password' | translate" required />
               <i class="bx bx-happy-beaming showHidePw" (click)="showPassword = true" *ngIf="showPassword === false"></i>
               <i class='bx bx-meh-alt showHidePw' (click)="showPassword = false" *ngIf="showPassword === true"></i>
               <i class='bx bx-lock-alt icon' ></i>
               <span class="text-danger ml-2 mt-1" *ngIf="password && password.invalid && password.touched">* {{
-                "login.password-is-required" | translate }}</span>
+                "register.password-must" | translate }}</span>
               </div>
-              <div class="form-group" data-aos="fade-down" data-aos-duration="1300">
+              <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
                 <input [type]="showPassword ? 'text' : 'password'" class="password" formControlName="confirmPassword" id=""
-                placeholder="Confirm Password" required />
+                [placeholder]="'register.password-confirm' | translate" required />
               <i class="bx bx-happy-beaming showHidePw" (click)="showPassword = true" *ngIf="showPassword === false"></i>
               <i class='bx bx-meh-alt showHidePw' (click)="showPassword = false" *ngIf="showPassword === true"></i>
               <i class='bx bx-lock-alt icon' ></i>
@@ -50,8 +50,8 @@
                 ">*{{'register.confirm-the' | translate}}</span>
             </div>
           </div>
-          <div class="input-field button text-center" data-aos="fade-down" data-aos-duration="1400">
-            <button type="submit" [disabled]="!registerForm.valid" class="btn btn-success w-100 py-3">
+          <div class="input-field button text-center" data-aos="fade-down" data-aos-duration="1000">
+            <button type="submit" [disabled]="!registerForm.valid" routerLink="/verification" class="btn btn-success w-100 py-3">
               {{'register.register-now' | translate}}
             </button>
           </div>

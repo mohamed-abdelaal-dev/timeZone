@@ -71,28 +71,60 @@ section {
 }
 
 .bigTitle {
-  position: relative;
-  color: #000;
-  span {
-    text-transform: uppercase;
-    font-size: 3em;
-    font-weight: 600;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%,-50%);
-    background-image: linear-gradient(var(--main-color), gold);
-    background-size: 100% 10px;
-    background-repeat: no-repeat;
-    background-position: 100% 0%;
-    transition: background-size .7s, background-position .5s ease-in-out;
-  }
-
-  span:hover {
-    background-size: 100% 100%;
-    background-position: 0% 100%;
-    transition: background-position .7s, background-size .5s ease-in-out;
+  text-transform: uppercase;
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    animation: logo 3s infinite ease-in-out;
+    letter-spacing: 1rem;
   }
 }
 
+
+@keyframes logo {
+  0% {
+    transform: rotateX(0deg);
+    color: var(--main-color);
+  }
+
+  50% {
+    transform: rotateX(150deg);
+    color: var(--main-icon);
+  }
+
+  100% {
+    transform: rotateX(0deg);
+    color: var(--main-color);
+  }
+}
+
+// @keyframes logo {
+//   0% {
+//     transform: rotate(20deg);
+//   }
+
+
+//   50% {
+//     transform: rotate(-20deg);
+//   }
+
+
+//   100% {
+//     transform: rotate(20deg);
+//   }
+// }
+
+// @keyframes logo {
+//   0% {
+//     transform: translateY(20px);
+//   }
+
+//   50% {
+//     transform: translateY(-20px);
+//   }
+
+//   100% {
+//     transform: translateY(20px);
+//   }
+// }
 

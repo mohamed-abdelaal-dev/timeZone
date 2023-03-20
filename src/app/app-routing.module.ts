@@ -1,3 +1,4 @@
+import { VerificationComponent } from './components/auth/verification/verification.component';
 import { ErrorComponent } from './components/error/error.component';
 import { OrderDetailsComponent } from './components/orders/order-details/order-details.component';
 import { ProdDetailsComponent } from './components/prod-details/prod-details.component';
@@ -34,6 +35,7 @@ const routes: Routes = [
   // Auth
   { path: 'login', component: LoginComponent },
   { path: 'register', component: RegisterComponent },
+  { path: 'verification', component: VerificationComponent },
   { path: 'forgot-pass', component: ForgotPassComponent },
   { path: 'change-pass', component: ChangePassComponent },
   { path: 'confirm-pass', component: ConfirmPassComponent },

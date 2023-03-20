@@ -1,6 +1,7 @@
 .carousel-container img {
   object-fit: contain !important;
 }
+
 h2 {
   width: 100%;
   min-height: 50px;
@@ -11,6 +12,7 @@ h2 {
 .categories {
   .card {
     position: relative;
+
     .body-card {
       position: absolute;
       left: 50%;
@@ -68,10 +70,12 @@ h2 {
         color: #fff;
       }
     }
+
     &:hover .body-card .btn {
       color: white;
       border: none;
     }
+
     &:hover .body-card .btn::before {
       border-radius: 10px;
       height: 100%;
@@ -82,6 +86,7 @@ h2 {
 .view-more {
   display: flex;
   justify-content: center;
+  direction: ltr;
 
   button {
     position: relative;
@@ -172,30 +177,13 @@ h2 {
   }
 }
 
-// products
-
 .bigTitle {
-  position: relative;
-  color: #000;
-  span {
-    text-transform: uppercase;
-    font-size: 3em;
-    font-weight: 600;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%,-50%);
-    background-image: linear-gradient(var(--main-color), gold);
-    background-size: 100% 10px;
-    background-repeat: no-repeat;
-    background-position: 100% 0%;
-    transition: background-size .7s, background-position .5s ease-in-out;
-  }
-
-  span:hover {
-    background-size: 100% 100%;
-    background-position: 0% 100%;
-    transition: background-position .7s, background-size .5s ease-in-out;
+  text-transform: uppercase;
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    animation: logo 3s infinite ease-in-out;
+    letter-spacing: 1rem;
   }
 }
 
@@ -212,6 +200,7 @@ h2 {
   transition: var(--main-transition);
   cursor: pointer;
   box-shadow: 1px 1px 5px #e3e3e3;
+
   &:hover {
     box-shadow: var(--main-shadow);
   }
@@ -222,15 +211,18 @@ h2 {
     min-height: 250px;
     overflow: hidden;
   }
+
   .size {
     color: #000;
     margin: 0;
     max-height: 50px;
     overflow: hidden;
+
     p {
       margin: 0;
     }
   }
+
   .product-offers {
     position: absolute;
     top: 2%;
@@ -244,6 +236,7 @@ h2 {
     border-radius: 50%;
     width: 50px;
     height: 50px;
+
     h4 {
       margin: 0;
     }
@@ -256,6 +249,7 @@ h2 {
     margin: 0 auto;
     // padding: 10px 0;
     overflow: hidden;
+
     .stars {
       width: 325px;
     }
@@ -267,31 +261,81 @@ h2 {
     right: -15%;
     color: #000;
     transition: var(--main-transition);
+
     i {
       font-size: 28px;
     }
   }
+
   &:hover .favorite {
     top: 2%;
     right: 2%;
   }
+
   .btns {
     // display: none;
     opacity: 0;
     transition: var(--main-transition);
+
     .btn {
       border-radius: 0;
     }
   }
+
   &:hover .btns {
     // display: block;
     opacity: 1;
   }
+
   &:hover {
-    transform: translate(0,-10px);
+    transform: translate(0, -10px);
   }
 }
 
 
+@keyframes logo {
+  0% {
+    transform: rotateX(0deg);
+    color: var(--main-color);
+  }
+
+  50% {
+    transform: rotateX(150deg);
+    color: var(--main-icon);
+  }
+
+  100% {
+    transform: rotateX(0deg);
+    color: var(--main-color);
+  }
+}
+
+// @keyframes logo {
+//   0% {
+//     transform: rotate(20deg);
+//   }
 
 
+//   50% {
+//     transform: rotate(-20deg);
+//   }
+
+
+//   100% {
+//     transform: rotate(20deg);
+//   }
+// }
+
+// @keyframes logo {
+//   0% {
+//     transform: translateY(20px);
+//   }
+
+//   50% {
+//     transform: translateY(-20px);
+//   }
+
+//   100% {
+//     transform: translateY(20px);
+//   }
+// }

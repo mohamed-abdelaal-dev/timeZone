@@ -54,11 +54,11 @@
           }
 
           &.ng-invalid.ng-touched {
-            border-bottom: 2px solid #dc3545 !important;
+            border-bottom: 2px solid var(--main-color) !important;
           }
 
           &.ng-invalid.ng-touched~i {
-            color: #dc3545;
+            color: var(--main-color);
           }
 
           &:is(:focus, :valid)~i {
@@ -130,7 +130,6 @@
           font-weight: 500;
           letter-spacing: 1px;
           border-radius: 6px;
-          background-color: var(--main-icon);
         }
       }
 

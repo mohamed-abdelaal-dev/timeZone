@@ -3,7 +3,11 @@
   {
       "saleDiscount": "Winter discount discount off",
       "location": "Location",
-      "ElDomiaty": "El Domiaty",
+      "time": "time",
+      "zone": "Zone",
+      "home": "Home",
+      "categories": "Categories",
+      "shop": "shop",
       "welcome": "Welcome to ElDomiaty Sweets",
       "search": "Search",
       "profile": "Profile",
@@ -19,6 +23,7 @@
   {
     "profile": "Profile",
     "information": "Personal Information",
+    "full-name": "Full Name",
     "email": "Email",
     "address": "Address",
     "count": " Count",
@@ -105,22 +110,38 @@
   },
   "home":
   {
-    "explore-now": "Explore Now",
     "egp": "EGP",
-    "TRENDING": "----- TRENDING -----",
-    "quick-view": "Quick View",
-    "shopping": "Shopping",
-    "view-more": "View More"
+    "trending": "TRENDING",
+    "view": "View",
+    "view-more": "View More",
+    "buy-new": "Buy New"
   },
-  "allCategories":
+  "categories":
   {
-    "allCategories": "Categories",
-    "load-more": "Load More"
+    "categories": "Categories",
+    "view": "View"
+  },
+  "shop":
+  {
+    "shop": "Shop",
+    "buy-new": "Buy New"
+  },
+  "favorite": {
+    "favorite": "Favorite",
+    "buy-new": "شراء الان"
+  },
+  "search":
+  {
+    "search": "Search",
+    "no-search": "No search results found",
+    "buy-new": "Buy New"
   },
   "login":
   {
     "login": "Login",
+    "email": "Email",
     "email-is-required": "Email is Required",
+    "password": "Password",
     "password-is-required": "Password is required",
     "guest-mood": "Guest Mood",
     "remember-me": "Remember me",
@@ -133,6 +154,9 @@
   "change-pass":
   {
     "change-pass": "Change Password",
+    "old-password": "Old password",
+    "new-password": "New Password",
+    "new-password-confirm": "New Password Confirm",
     "passwords-required": "Old passwords are required",
     "passwords-must": "Passwords must be at least six characters long, at least one letter (A-b-@)",
     "confirm-the": "Confirm the password is different from the password",
@@ -146,6 +170,8 @@
     "confirm-pass": "Confirm Password",
     "passwords-must": "Passwords must be at least six characters long, at least one letter (A-b-@)",
     "confirm-the": "Confirm the password is different from the password",
+    "new-password": "New Password",
+    "new-password-confirm": "New Password Confirm",
     "newPasswordConfirm": "newPasswordConfirm is required",
     "activate-password": "Activate Password",
     "not-a-member": "Not a member?",
@@ -155,6 +181,7 @@
   {
     "forgot-pass": "Forgot Password",
     "send": "Send",
+    "email": "Email",
     "email-required": "Email is required",
     "otp-required": "OTP is required",
     "reset-password": "RESET PASSWORD",
@@ -164,11 +191,16 @@
   "register":
   {
     "register": "Register New",
-    "fullName": "Full Name is required",
-    "email": "Email is required",
-    "phone": "Phone Number is required",
+    "fullName": "Full Name",
+    "fullName-required": "Full Name is required",
+    "email": "Email",
+    "email-required": "Email is required",
+    "phone": "Phone Number",
+    "phone-required": "Phone Number is required",
     "address": "Address is required",
-    "passwords-must": "Passwords must be at least six characters long, at least one letter (A-b-@)",
+    "password-must": "Passwords must be at least 6 characters long (A-b- @)",
+    "password": "Password",
+    "password-confirm": "Password Confirm",
     "confirm-the": "Confirm the password is different from the password",
     "register-now": "Register Now",
     "i-a-member": "I`m a member",
@@ -177,7 +209,8 @@
   "verification":
   {
     "verification": "Verification",
-    "otp": "OTP is Required",
+    "otp": "OTP",
+    "otp-required": "OTP is Required",
     "please": "Please enter a valid verification code that was sent to your email",
     "resend": "Resend",
     "send":"Check the verificationer code",

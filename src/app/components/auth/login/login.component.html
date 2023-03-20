@@ -11,14 +11,14 @@
         </div>
         <form action="#" [formGroup]="loginForm" (ngSubmit)="loginUser()">
           <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
-            <input type="text" formControlName="email" class="ltr" id="" placeholder="Email" required />
+            <input type="text" formControlName="email" class="ltr" id="" [placeholder]="'login.email' | translate" required />
             <i class='bx bx-envelope icon'></i>
             <span class="text-danger ml-2 mt-1" *ngIf="email && email.invalid && email.touched">
               *{{ "login.email-is-required" | translate }}</span>
           </div>
           <div class="form-group" data-aos="fade-down" data-aos-duration="1100">
             <input [type]="showPassword ? 'text' : 'password'" class="ltr" formControlName="password" id=""
-              placeholder="password" required />
+              [placeholder]="'login.password' | translate" required />
             <i class="bx bx-happy-beaming showHidePw" (click)="showPassword = true" *ngIf="showPassword === false"></i>
             <i class='bx bx-meh-alt showHidePw' (click)="showPassword = false" *ngIf="showPassword === true"></i>
             <i class='bx bx-lock-alt icon' ></i>

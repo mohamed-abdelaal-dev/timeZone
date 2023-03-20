@@ -64,10 +64,10 @@ import { MatSortModule } from '@angular/material/sort';
 import { MatTableModule } from '@angular/material/table';
 
 // Carousel Home
-// import {IvyCarouselModule} from 'angular-responsive-carousel';
+import {IvyCarouselModule} from 'angular-responsive-carousel';
 
 // star rating
-// import { NgxStarRatingModule } from 'ngx-star-rating';
+import { NgxStarRatingModule } from 'ngx-star-rating';
 
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { LoginComponent } from './components/auth/login/login.component';
@@ -85,6 +85,7 @@ import { OrderDetailsComponent } from './components/orders/order-details/order-d
 
 import { CookieService } from 'ngx-cookie-service';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { VerificationComponent } from './components/auth/verification/verification.component';
 
 @NgModule({
   declarations: [
@@ -107,7 +108,8 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
     ConfirmPassComponent,
     ShopComponent,
     ProdDetailsComponent,
-    OrderDetailsComponent
+    OrderDetailsComponent,
+    VerificationComponent
   ],
   imports: [
     BrowserModule,
@@ -116,7 +118,8 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
     ReactiveFormsModule,
     FormsModule,
 
-    
+    IvyCarouselModule,
+    NgxStarRatingModule,
 
     MatAutocompleteModule,
     MatCheckboxModule,

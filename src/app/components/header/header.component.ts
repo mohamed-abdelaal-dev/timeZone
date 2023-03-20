@@ -20,24 +20,12 @@ export class HeaderComponent implements OnInit {
 
     const browserLang = translate.getBrowserLang();
     translate.use(browserLang?.match(/en|ar/) ? browserLang : 'en');
-  }
-  changeLanguage(lang: string) {
-    localStorage.setItem('curentLang', lang)
-    this.translate.use(lang);
-    if (lang == "en") {
-      this.document.getElementsByTagName('html')[0].lang = 'en';
-      this.document.getElementsByTagName('html')[0].dir = 'ltr';
-      this.document.getElementById('Appcontainer')?.classList.remove('is-rtl');
-      this.btnLang = false;
-      // $('#lang').modal('hide');
 
-    }
-    else if (lang == "ar") {
+    if (!localStorage.getItem('curentLang')) {
+      localStorage.setItem('curentLang', 'en');
       this.document.getElementsByTagName('html')[0].lang = 'ar';
       this.document.getElementsByTagName('html')[0].dir = 'rtl';
       this.document.getElementById('Appcontainer')?.classList.add('is-rtl');
-      this.btnLang = true;
-      // $('#lang').modal('hide');
     }
   }
 

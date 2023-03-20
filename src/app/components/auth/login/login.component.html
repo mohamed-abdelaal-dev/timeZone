@@ -42,7 +42,7 @@
               {{ "login.forgot-your-password" | translate }}</a>
           </div>
           <div class="form-group button text-center" data-aos="fade-down" data-aos-duration="1400">
-            <button type="submit" [disabled]="loginForm.invalid" class="btn btn-success w-100 py-3">
+            <button type="submit" [disabled]="loginForm.invalid" (click)="loginUser()" class="btn btn-success w-100 py-3">
               {{ "login.sign-in-now" | translate }}
             </button>
           </div>

@@ -18,19 +18,19 @@ import { HomeComponent } from './components/home/home.component';
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { ForgotPassComponent } from './components/auth/forgot-pass/forgot-pass.component';
+import { AuthGuard } from './components/auth/auth.guard';
 
 const routes: Routes = [
-  // {path: '', redirectTo: 'home', pathMatch: 'full'},
   { path: '', component: HomeComponent },
-  { path: 'orders', component: OrdersComponent },
-  { path: 'order-details', component: OrderDetailsComponent },
-  { path: 'profile', component: ProfileComponent },
+  { path: 'orders', canActivate: [AuthGuard], component: OrdersComponent },
+  { path: 'order-details', canActivate: [AuthGuard], component: OrderDetailsComponent },
+  { path: 'profile', canActivate: [AuthGuard], component: ProfileComponent },
   { path: 'search', component: SearchComponent },
-  { path: 'favorite', component: FavoriteComponent },
+  { path: 'favorite', canActivate: [AuthGuard], component: FavoriteComponent },
   { path: 'shop', component: ShopComponent },
-  { path: 'shopping', component: ShoppingCartComponent },
+  { path: 'shopping', canActivate: [AuthGuard], component: ShoppingCartComponent },
   { path: 'categories', component: CategoriesComponent },
-  { path: 'product-details', component: ProdDetailsComponent },
+  { path: 'product-details, canActivate: [AuthGuard]', component: ProdDetailsComponent },
   { path: 'products', component: ProductsComponent },
   // Auth
   { path: 'login', component: LoginComponent },

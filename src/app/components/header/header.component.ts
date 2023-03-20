@@ -1,3 +1,4 @@
+import { Router } from '@angular/router';
 import { CookieService } from 'ngx-cookie-service';
 import { DOCUMENT } from '@angular/common';
 import { Component, OnInit, ViewChild, ElementRef, Inject, HostListener } from '@angular/core';
@@ -14,7 +15,7 @@ export class HeaderComponent implements OnInit {
   btnLang = false;
   isSticky: boolean = false;
 
-  constructor(@Inject(DOCUMENT) private document: Document, public translate: TranslateService, private cookie:CookieService) {
+  constructor(@Inject(DOCUMENT) private document: Document, public translate: TranslateService, private cookie:CookieService,private router:Router) {
     translate.addLangs(['en', 'ar']);
     translate.setDefaultLang('en');
 
@@ -30,11 +31,16 @@ export class HeaderComponent implements OnInit {
   }
 
   ckeckLogin() {
-    if(this.cookie.get('token') == '') {
-      this.btnLogin = false;
-    }else {
+    if(this.cookie.get('token')) {
       this.btnLogin = true;
+    }else {
+      this.btnLogin = false;
     }
+  }
+
+  logout() {
+    this.cookie.delete('token');
+    location.href = 'login';
   }
 
   ngOnInit(): void {

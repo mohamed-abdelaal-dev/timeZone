@@ -18,11 +18,11 @@ export class ProfileComponent implements OnInit {
     public translate: TranslateService,
     private cookie: CookieService
   ) {
-    translate.addLangs(['en', 'ar']);
-    translate.setDefaultLang('en');
+    // translate.addLangs(['en', 'ar']);
+    // translate.setDefaultLang('en');
 
-    const browserLang = translate.getBrowserLang();
-    translate.use(browserLang?.match(/en|ar/) ? browserLang : 'en');
+    // const browserLang = translate.getBrowserLang();
+    // translate.use(browserLang?.match(/en|ar/) ? browserLang : 'en');
 
     if (localStorage.getItem('curentLang') == 'en') {
       this.btnLang = false;

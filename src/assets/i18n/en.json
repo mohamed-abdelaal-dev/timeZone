@@ -142,6 +142,8 @@
   },
   "login":
   {
+    "time": "time",
+    "zone": "Zone",
     "login": "Login",
     "email": "Email",
     "email-is-required": "Email is Required",

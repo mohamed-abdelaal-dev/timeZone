@@ -16,17 +16,17 @@ export class HeaderComponent implements OnInit {
   isSticky: boolean = false;
 
   constructor(@Inject(DOCUMENT) private document: Document, public translate: TranslateService, private cookie:CookieService,private router:Router) {
-    translate.addLangs(['en', 'ar']);
-    translate.setDefaultLang('en');
+    // translate.addLangs(['en', 'ar']);
+    // translate.setDefaultLang('en');
 
-    const browserLang = translate.getBrowserLang();
-    translate.use(browserLang?.match(/en|ar/) ? browserLang : 'en');
+    // const browserLang = translate.getBrowserLang();
+    // translate.use(browserLang?.match(/en|ar/) ? browserLang : 'en');
 
     if (!localStorage.getItem('curentLang')) {
       localStorage.setItem('curentLang', 'en');
-      this.document.getElementsByTagName('html')[0].lang = 'ar';
-      this.document.getElementsByTagName('html')[0].dir = 'rtl';
-      this.document.getElementById('Appcontainer')?.classList.add('is-rtl');
+      this.document.getElementsByTagName('html')[0].lang = 'en';
+      this.document.getElementsByTagName('html')[0].dir = 'ltr';
+      this.document.getElementById('Appcontainer')?.classList.add('is-ltr');
     }
   }
 

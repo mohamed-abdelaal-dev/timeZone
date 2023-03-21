@@ -187,9 +187,10 @@
     "send": "Send",
     "email": "Email",
     "email-required": "Email is required",
+    "otp": "OTP",
     "otp-required": "OTP is required",
     "reset-password": "RESET PASSWORD",
-    "not-a-member": "Not a member?",
+    "i-a-member": "I`m a member",
     "sign-in-now": "Sign in now"
   },
   "register":

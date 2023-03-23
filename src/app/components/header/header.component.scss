@@ -18,6 +18,24 @@ nav {
       // font-size: 20px;
     }
 
+
+  }
+  form {
+    // overflow: hidden;
+    .input-search {
+      width: 250px;
+      // height: 40px;
+      outline: none;
+      border: none;
+      background: #eee;
+      padding: 5px 10px;
+      border-radius: 30px;
+      caret-color: var(--main-color-hover);
+      transition: var(--main-transition);
+      &:focus {
+        padding: 5px 20px;
+      }
+    }
   }
   .icons {
     display: flex;

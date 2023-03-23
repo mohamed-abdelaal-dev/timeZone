@@ -7,20 +7,19 @@
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <a class="nav-link" [routerLink]="['home']" [routerLinkActive]="['active']">{{'header.home' | translate}}</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" [routerLink]="['shop']" [routerLinkActive]="['active']">{{'header.shop' | translate}}</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" [routerLink]="['categories']" [routerLinkActive]="['active']">{{'header.categories' | translate}}</a>
+          <div class="search-box text-center">
+            <form class="position-relative w-25">
+              <input type="text" class="input-search" #search (keyup)="send(search.value)" [placeholder]="'search.search' | translate">
+              <!-- <i class="bx bx-search-alt"></i> -->
+            </form>
+          </div>
         </li>
       </ul>
       <div class="icons">
 
-        <a class="nav-link" [routerLink]="['search']" [routerLinkActive]="['active']">
+        <!-- <a class="nav-link" [routerLink]="['search']" [routerLinkActive]="['active']">
           <i class='bx bx-search-alt' ></i>
-        </a>
+        </a> -->
 
         <a class="nav-link" [routerLink]="['favorite']" [routerLinkActive]="['active']" *ngIf="btnLogin">
           <i class='bx bxs-heart' ></i>

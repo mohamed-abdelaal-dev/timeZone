@@ -43,6 +43,11 @@ export class HeaderComponent implements OnInit {
     location.href = 'login';
   }
 
+  send(data: any) {
+    console.log(data);
+
+  }
+
   ngOnInit(): void {
     this.ckeckLogin();
   }

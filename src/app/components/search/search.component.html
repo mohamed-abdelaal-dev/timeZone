@@ -7,7 +7,6 @@
           <div class="search-box text-center py-4">
             <form class="position-relative w-25"
               style="direction: ltr;">
-              <input type="text" class="input-search" #search (keyup)="send(search.value)" [placeholder]="'search.search' | translate">
               <i class="bx bx-search-alt"></i>
             </form>
           </div>
@@ -19,12 +18,12 @@
       <div class="row my-4 shadow-sm">
 
         <div class="col-12 text-center py-4" data-aos="fade-down" data-aos-duration="1000"
-        *ngIf="!result">
+        *ngIf="resultSearch.length == 0">
           <h1>{{'search.no-result' | translate}}</h1>
         </div>
 
         <div class="col-12" data-aos="fade-down" data-aos-duration="1000"
-        *ngIf="result">
+        *ngIf="resultSearch.length">
           <div class="row">
 
             <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12"

@@ -137,7 +137,7 @@
   "search":
   {
     "search": "Search",
-    "no-search": "No search results found",
+    "no-result": "No search results found",
     "buy-new": "Buy New"
   },
   "login":

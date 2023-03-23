@@ -1,3 +1,4 @@
+import { FormGroup, FormControl, Validators } from '@angular/forms';
 import { CookieService } from 'ngx-cookie-service';
 import { TranslateService } from '@ngx-translate/core';
 import { DOCUMENT } from '@angular/common';
@@ -18,11 +19,6 @@ export class ProfileComponent implements OnInit {
     public translate: TranslateService,
     private cookie: CookieService
   ) {
-    // translate.addLangs(['en', 'ar']);
-    // translate.setDefaultLang('en');
-
-    // const browserLang = translate.getBrowserLang();
-    // translate.use(browserLang?.match(/en|ar/) ? browserLang : 'en');
 
     if (localStorage.getItem('curentLang') == 'en') {
       this.btnLang = false;
@@ -47,6 +43,47 @@ export class ProfileComponent implements OnInit {
       this.document.getElementById('Appcontainer')?.classList.add('is-rtl');
       this.btnLang = true;
     }
+  }
+
+  profile = {
+    image:'../../../assets/profile.png',
+    name:'Mohamed Abdo',
+    email: 'mohamed.abdo@mail.com',
+    phone: '01012345678',
+    address: 'Lorem ipsum dolor sit amet consectetur adipisicing elit'
+  }
+
+  imageUrl = this.profile.image;
+  showPreview(e: any) {
+    if (e.target.files) {
+      let reader = new FileReader();
+      reader.readAsDataURL(e.target.files[0]);
+      reader.onload = (event: any) => {
+        this.imageUrl = event.target.result;
+        console.log(this.imageUrl);
+      };
+    }
+  }
+
+  profileForm = new FormGroup({
+    name: new FormControl('', Validators.required),
+    image: new FormControl('', Validators.required),
+    email: new FormControl(''),
+    phone: new FormControl('', Validators.required),
+    address: new FormControl('', Validators.required),
+  });
+
+
+  updateProfile() {
+    let model = {
+      name: this.profileForm.controls.name.value,
+      image: this.imageUrl,
+      email: this.profileForm.controls.email.value,
+      phone: this.profileForm.controls.phone.value,
+      address: this.profileForm.controls.address.value,
+    };
+
+    console.log(model);
   }
 
   ngOnInit(): void {}

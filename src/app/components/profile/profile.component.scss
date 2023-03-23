@@ -6,6 +6,18 @@ section {
   }
 }
 
-// @media screen {
 
-// }
+.modal {
+  .modal-body {
+    form {
+      .form-group {
+        .image {
+          span {
+            top: 8px;
+            left: 8px;
+          }
+        }
+      }
+    }
+  }
+}

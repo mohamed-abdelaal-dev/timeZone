@@ -23,7 +23,7 @@ nav {
   form {
     // overflow: hidden;
     .input-search {
-      width: 250px;
+      width: 300px;
       // height: 40px;
       outline: none;
       border: none;
@@ -33,7 +33,7 @@ nav {
       caret-color: var(--main-color-hover);
       transition: var(--main-transition);
       &:focus {
-        padding: 5px 20px;
+        padding: 5px 15px;
       }
     }
   }

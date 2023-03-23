@@ -44,7 +44,9 @@ export class HeaderComponent implements OnInit {
   }
 
   send(data: any) {
-    this.router.navigate(['search']);
+    if(data != '') {
+      this.router.navigate(['search']);
+    }
     console.log(data);
 
   }

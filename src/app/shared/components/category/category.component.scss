@@ -1,0 +1,68 @@
+.card {
+  position: relative;
+  .body-card {
+    position: absolute;
+    left: 50%;
+    bottom: 10%;
+    transform: translateX(-50%);
+
+    .btn-category {
+      min-width: 100px;
+      position: absolute;
+      bottom: 5%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 20px;
+      font-weight: 500;
+      padding: 15px;
+      color: var(--main-color-hover);
+      background-color: #fff;
+      line-height: 25px;
+    }
+
+    button {
+      padding: 0.8em 1.8em;
+      border: 2px solid #fff;
+      position: relative;
+      overflow: hidden;
+      background-color: transparent;
+      text-align: center;
+      text-transform: uppercase;
+      font-size: 16px;
+      transition: 0.3s;
+      z-index: 1;
+      font-family: inherit;
+      color: #fff;
+    }
+
+    button::before {
+      content: "";
+      width: 0;
+      height: 300%;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(45deg);
+      background: var(--main-color-hover);
+      transition: 0.5s ease;
+      display: block;
+      z-index: -1;
+    }
+
+    button:hover::before {
+      width: 105%;
+    }
+
+    button:hover {
+      color: #fff;
+    }
+  }
+  &:hover .body-card .btn {
+    color: white;
+    border: none;
+  }
+  &:hover .body-card .btn::before {
+    border-radius: 10px;
+    height: 100%;
+  }
+}

@@ -96,7 +96,7 @@
     "another-address": "Another address",
     "if": "if you have promotion code, please enter it here:",
     "coupon-code": "Please enter promo code",
-    "confirm": "Confirm Discount",
+    "confirm": "Confirm",
     "I-agree": "I agree with the terms and conditions.",
     "checkout": "Checkout"
   },
@@ -111,6 +111,9 @@
     "egp": "EGP",
     "add-to-cart": "Add To Cart",
     "shopping-cart": "Shop Cart"
+  },
+  "products": {
+    "products": "Products"
   },
   "home":
   {

@@ -1,12 +1,12 @@
-import { ErrorComponent } from './components/error/error.component';
-import { FooterComponent } from './components/footer/footer.component';
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { HomeComponent } from './components/home/home.component';
-import { HeaderComponent } from './components/header/header.component';
+import { HeaderComponent } from './shared/components/header/header.component';
+import { FooterComponent } from './shared/components/footer/footer.component';
+import { ErrorComponent } from './shared/components/error/error.component';
 import { ShoppingCartComponent } from './components/shopping-cart/shopping-cart.component';
 import { CategoriesComponent } from './components/categories/categories.component';
 import { ProductsComponent } from './components/products/products.component';
@@ -66,11 +66,18 @@ import { MatTableModule } from '@angular/material/table';
 // Carousel Home
 import {IvyCarouselModule} from 'angular-responsive-carousel';
 
+// Carousel Home
+import { NgxUsefulSwiperModule } from 'ngx-useful-swiper';
+
 // star rating
 import { NgxStarRatingModule } from 'ngx-star-rating';
 
 //  Gallery prod-details
 import { NgxGalleryModule } from '@kolkov/ngx-gallery';
+
+// Toastr
+import { ToastrModule } from 'ngx-toastr';
+import { SweetAlert2Module } from '@sweetalert2/ngx-sweetalert2';
 
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { LoginComponent } from './components/auth/login/login.component';
@@ -89,6 +96,9 @@ import { OrderDetailsComponent } from './components/orders/order-details/order-d
 import { CookieService } from 'ngx-cookie-service';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { VerificationComponent } from './components/auth/verification/verification.component';
+import { ProductComponent } from './shared/components/product/product.component';
+import { BigTitleComponent } from './shared/components/big-title/big-title.component';
+import { CategoryComponent } from './shared/components/category/category.component';
 
 @NgModule({
   declarations: [
@@ -112,7 +122,10 @@ import { VerificationComponent } from './components/auth/verification/verificati
     ShopComponent,
     ProdDetailsComponent,
     OrderDetailsComponent,
-    VerificationComponent
+    VerificationComponent,
+    ProductComponent,
+    BigTitleComponent,
+    CategoryComponent
   ],
   imports: [
     BrowserModule,
@@ -123,7 +136,11 @@ import { VerificationComponent } from './components/auth/verification/verificati
 
     NgxGalleryModule,
     IvyCarouselModule,
+    NgxUsefulSwiperModule,
     NgxStarRatingModule,
+
+    ToastrModule.forRoot(),
+    SweetAlert2Module.forRoot(),
 
     MatAutocompleteModule,
     MatCheckboxModule,

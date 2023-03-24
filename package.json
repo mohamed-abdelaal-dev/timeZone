@@ -24,6 +24,7 @@
     "@kolkov/ngx-gallery": "^2.0.1",
     "@ngx-translate/core": "^14.0.0",
     "@ngx-translate/http-loader": "^7.0.0",
+    "@sweetalert2/ngx-sweetalert2": "^12.1.0",
     "angular-responsive-carousel": "^2.1.2",
     "aos": "^2.3.4",
     "bootstrap": "^5.2.3",
@@ -31,7 +32,10 @@
     "jquery": "^3.6.4",
     "ngx-cookie-service": "^15.0.0",
     "ngx-star-rating": "^2.1.0",
+    "ngx-toastr": "^16.1.0",
+    "ngx-useful-swiper": "^10.0.1",
     "rxjs": "~7.8.0",
+    "sweetalert2": "^11.7.3",
     "tslib": "^2.3.0",
     "zone.js": "~0.12.0"
   },

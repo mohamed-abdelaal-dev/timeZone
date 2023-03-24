@@ -2,24 +2,15 @@
   <div class="container">
     <div class="row">
 
-      <div class="col-12 text-center my-5"
-      data-aos="fade-down" data-aos-duration="1000">
-      <div class="bigTitle text-center" data-aos="fade-down" data-aos-duration="800">
-        <h1 class="m-0">{{'categories.categories' | translate}}</h1>
-        </div>
+      <div class="col-12 text-center my-5" data-aos="fade-down" data-aos-duration="1000">
+        <big-title [title]="'categories.categories' | translate"></big-title>
       </div>
 
-            <!-- card  -->
-            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12"
-            data-aos="fade-down" data-aos-duration="1000"
-            *ngFor="let item of categories">
-            <div class="card my-2">
-              <img [src]="item.image" alt="" class="" style="max-height: 500px" />
-              <div class="body-card">
-                <button class="btn-category" routerLink="/products">{{ 'categories.view' | translate }}</button>
-              </div>
-            </div>
-          </div>
+      <!-- card  -->
+      <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12" data-aos="fade-down" data-aos-duration="1000"
+        *ngFor="let item of categories">
+      <category [category]="item"></category>
+      </div>
 
     </div>
   </div>

@@ -1,5 +1,5 @@
 import { VerificationComponent } from './components/auth/verification/verification.component';
-import { ErrorComponent } from './components/error/error.component';
+import { ErrorComponent } from './shared/components/error/error.component';
 import { OrderDetailsComponent } from './components/orders/order-details/order-details.component';
 import { ProdDetailsComponent } from './components/prod-details/prod-details.component';
 import { ShopComponent } from './components/shop/shop.component';

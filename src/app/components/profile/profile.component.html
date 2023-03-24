@@ -77,8 +77,11 @@
             <input type="text" id="categories" class="form-control" [(ngModel)]="profile.email" formControlName="email" [disabled]="true"  placeholder="mohamed.abdo@mail.com">
           </div>
           <div class="form-group">
-            <label for="categories">{{'profile.phone' | translate}}</label>
-            <input type="text" id="categories" class="form-control" [(ngModel)]="profile.phone" formControlName="phone"  placeholder="phone">
+            <label for="categories" class="form-label">{{'profile.phone' | translate}}</label>
+            <div class="input-group">
+              <div class="input-group-text">+20</div>
+              <input type="text" id="categories" class="form-control" [(ngModel)]="profile.phone" formControlName="phone"  placeholder="phone">
+            </div>
           </div>
           <div class="form-group">
             <label for="categories">{{'profile.address' | translate}}</label>
@@ -88,7 +91,7 @@
       </div>
       <div class="modal-footer justify-content-around">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-        <button type="button" class="btn btn-primary" (click)="updateProfile()" [disabled]="profileForm.invalid" >{{'profile.update-profile' | translate}}</button>
+        <button type="button" class="btn btn-primary" (click)="updateProfile()" [disabled]="profileForm.invalid" data-bs-dismiss="modal">{{'profile.update-profile' | translate}}</button>
       </div>
     </div>
   </div>

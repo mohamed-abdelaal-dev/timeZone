@@ -21,6 +21,7 @@ section {
         align-items: center;
         padding: 24px 0;
         span {
+          padding: .25rem 1rem;
           border: 1px solid #eee;
           font-size: 23px;
           font-weight: bold;
@@ -32,6 +33,7 @@ section {
         }
         p {
           font-size: 23px;
+          padding: .25rem 1rem;
           border-top: 1px solid #eee;
           border-bottom: 1px solid #eee;
         }
@@ -45,6 +47,21 @@ section {
       transition: var(--main-transition);
       &:hover {
         transform: translate(0 ,-10px);
+      }
+    }
+  }
+
+  @media (max-width: 400px) {
+    .count {
+      padding: 38px 0 !important;
+      span {
+        font-size: 18px !important;
+        padding: 0 .50rem !important;
+      }
+      p {
+        font-size: 18px !important;
+        padding: 0 .50rem !important;
+
       }
     }
   }

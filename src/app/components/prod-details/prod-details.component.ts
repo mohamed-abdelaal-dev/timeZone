@@ -1,9 +1,12 @@
+import { FormGroup, FormControl, Validators } from '@angular/forms';
 import { Component, OnInit } from '@angular/core';
 import {
   NgxGalleryAnimation,
   NgxGalleryImage,
   NgxGalleryOptions,
 } from '@kolkov/ngx-gallery';
+// star rating
+import { RatingModule } from 'ngx-rating';
 
 @Component({
   selector: 'app-prod-details',
@@ -19,6 +22,23 @@ export class ProdDetailsComponent implements OnInit {
   _priceValue = 100;
 
   constructor() {}
+
+  reviewForm = new FormGroup({
+    // rate: new FormControl('', Validators.required),
+    desc: new FormControl('', Validators.required),
+  });
+
+  rate!: number;
+
+  addReview(){
+    let model = {
+      rate: this.rate,
+      desc: this.reviewForm.controls.desc.value,
+    }
+
+    console.log(model);
+
+  }
 
   size = [
     {
@@ -36,9 +56,9 @@ export class ProdDetailsComponent implements OnInit {
   ];
 
   prodDetails = {
-    title: "Best Birthday Cake",
-    reviews: 4.1,
-    rating: 4,
+    title: 'Best Birthday Cake',
+    reviews: 15,
+    rating: 4.5,
     details:
       'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptates ipsam minima inventore exercitationem vel ab obcaecati perspiciatis, iusto quaerat porro!',
   };
@@ -65,11 +85,70 @@ export class ProdDetailsComponent implements OnInit {
     let modal = {
       id: 1,
       size: this._sizeValue,
-      count: this.count
-    }
+      count: this.count,
+    };
     console.log(modal);
-
   }
+
+  images: any = [
+    { path: '../../../assets/images/products/cake-birthday.jpg' },
+    { path: '../../../assets/images/products/cake-birthday1.jpg' },
+    { path: '../../../assets/images/products/cake-birthday2.jpg' },
+    { path: '../../../assets/images/products/cake-birthday3.jpg' },
+    { path: '../../../assets/images/products/cake-birthday.png' },
+    // { path: '../../../assets/images/soon.webp' },
+  ];
+
+  rating: any = [
+    {
+      name: 'Mohamed Abdo',
+      image: '../../../assets/profile.jpeg',
+      rate: 4.5,
+      desc: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus, sit.',
+    },
+    {
+      name: 'Mohamed Abdo',
+      image: '../../../assets/profile.jpg',
+      rate: 3.5,
+      desc: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus, sit.',
+    },
+    {
+      name: 'Mohamed Abdo',
+      image: '../../../assets/profile.png',
+      rate: 5,
+      desc: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus, sit.',
+    },
+  ];
+
+  related: any = [
+    {
+      id: 4,
+      name: 'Cake',
+      desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
+      image: '../../../assets/images/products/cake-birthday1.jpg',
+      price: 100,
+      fav: false,
+      rating: 2,
+    },
+    {
+      id: 5,
+      name: 'Cake',
+      desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
+      image: '../../../assets/images/products/cake-birthday2.jpg',
+      price: 100,
+      fav: true,
+      rating: 3,
+    },
+    {
+      id: 6,
+      name: 'Cake',
+      desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
+      image: '../../../assets/images/products/cake-birthday3.jpg',
+      price: 100,
+      fav: false,
+      rating: 2,
+    },
+  ];
 
   ngOnInit(): void {
     this.galleryOptions = [

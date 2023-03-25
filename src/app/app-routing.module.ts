@@ -1,3 +1,4 @@
+import { ReviewsComponent } from './components/reviews/reviews.component';
 import { VerificationComponent } from './components/auth/verification/verification.component';
 import { ErrorComponent } from './shared/components/error/error.component';
 import { OrderDetailsComponent } from './components/orders/order-details/order-details.component';
@@ -23,6 +24,7 @@ import { AuthGuard } from './components/auth/auth.guard';
 const routes: Routes = [
   { path: '', component: HomeComponent },
   { path: 'orders', canActivate: [AuthGuard], component: OrdersComponent },
+  { path: 'reviews', canActivate: [AuthGuard], component: ReviewsComponent },
   { path: 'order-details', canActivate: [AuthGuard], component: OrderDetailsComponent },
   { path: 'profile', canActivate: [AuthGuard], component: ProfileComponent },
   { path: 'search', component: SearchComponent },

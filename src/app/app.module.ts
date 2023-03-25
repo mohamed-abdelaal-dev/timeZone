@@ -72,6 +72,9 @@ import { NgxUsefulSwiperModule } from 'ngx-useful-swiper';
 // star rating
 import { NgxStarRatingModule } from 'ngx-star-rating';
 
+// star rating
+import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
+
 //  Gallery prod-details
 import { NgxGalleryModule } from '@kolkov/ngx-gallery';
 
@@ -99,6 +102,9 @@ import { VerificationComponent } from './components/auth/verification/verificati
 import { ProductComponent } from './shared/components/product/product.component';
 import { BigTitleComponent } from './shared/components/big-title/big-title.component';
 import { CategoryComponent } from './shared/components/category/category.component';
+import { RatingComponent } from './shared/components/rating/rating.component';
+import { ReviewsComponent } from './components/reviews/reviews.component';
+import { ReviewComponent } from './shared/components/review/review.component';
 
 @NgModule({
   declarations: [
@@ -125,7 +131,10 @@ import { CategoryComponent } from './shared/components/category/category.compone
     VerificationComponent,
     ProductComponent,
     BigTitleComponent,
-    CategoryComponent
+    CategoryComponent,
+    RatingComponent,
+    ReviewsComponent,
+    ReviewComponent
   ],
   imports: [
     BrowserModule,
@@ -138,6 +147,7 @@ import { CategoryComponent } from './shared/components/category/category.compone
     IvyCarouselModule,
     NgxUsefulSwiperModule,
     NgxStarRatingModule,
+    NgbModule,
 
     ToastrModule.forRoot(),
     SweetAlert2Module.forRoot(),

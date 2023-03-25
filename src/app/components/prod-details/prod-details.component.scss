@@ -2,17 +2,21 @@ section {
   .gallery {
     min-height: 600px;
   }
+
   .details {
     font-size: 18px;
   }
+
   h3 {
     span {
       color: var(--main-color);
     }
   }
+
   .size {
     .sizeBtn {
       margin: 10px;
+
       button {
         position: relative;
         // padding: 0 15px;
@@ -29,9 +33,11 @@ section {
         border: 1px solid #eee;
         cursor: pointer;
         transition: var(--main-transition);
+
         &:hover::after {
           border: 2px solid #000;
         }
+
         &::after {
           content: '';
           position: absolute;
@@ -47,8 +53,10 @@ section {
       }
     }
   }
+
   .count {
     display: flex;
+
     // justify-content: center;
     // align-items: center;
     // padding: 24px 0;
@@ -58,16 +66,25 @@ section {
       font-weight: bold;
       cursor: pointer;
       transition: var(--main-transition);
+
       &:hover {
         background-color: #424649 !important;
       }
     }
+
     p {
       font-size: 23px;
       border-top: 1px solid #eee;
       border-bottom: 1px solid #eee;
     }
   }
+
+  carousel {
+    img {
+      object-fit: fill;
+    }
+  }
+
 }
 
 .active {
@@ -76,4 +93,11 @@ section {
 
 .active button::after {
   border: 2px solid #000;
+}
+
+rating {
+
+  .star {
+    font-size: 2.5rem;
+}
 }

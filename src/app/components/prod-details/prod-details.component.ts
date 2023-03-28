@@ -28,16 +28,15 @@ export class ProdDetailsComponent implements OnInit {
     desc: new FormControl('', Validators.required),
   });
 
-  rate!: number;
+  rate = 5;
 
-  addReview(){
+  addReview() {
     let model = {
       rate: this.rate,
       desc: this.reviewForm.controls.desc.value,
-    }
+    };
 
     console.log(model);
-
   }
 
   size = [
@@ -91,30 +90,30 @@ export class ProdDetailsComponent implements OnInit {
   }
 
   images: any = [
-    { path: '../../../assets/images/products/cake-birthday.jpg' },
-    { path: '../../../assets/images/products/cake-birthday1.jpg' },
-    { path: '../../../assets/images/products/cake-birthday2.jpg' },
-    { path: '../../../assets/images/products/cake-birthday3.jpg' },
-    { path: '../../../assets/images/products/cake-birthday.png' },
-    // { path: '../../../assets/images/soon.webp' },
+    { path: 'assets/images/products/cake-birthday.jpg' },
+    { path: 'assets/images/products/cake-birthday1.jpg' },
+    { path: 'assets/images/products/cake-birthday2.jpg' },
+    { path: 'assets/images/products/cake-birthday3.jpg' },
+    { path: 'assets/images/products/cake-birthday.png' },
+    // { path: 'assets/images/soon.webp' },
   ];
 
   rating: any = [
     {
       name: 'Mohamed Abdo',
-      image: '../../../assets/profile.jpeg',
+      image: 'assets/profile.jpeg',
       rate: 4.5,
       desc: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus, sit.',
     },
     {
       name: 'Mohamed Abdo',
-      image: '../../../assets/profile.jpg',
+      image: 'assets/profile.jpg',
       rate: 3.5,
       desc: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus, sit.',
     },
     {
       name: 'Mohamed Abdo',
-      image: '../../../assets/profile.png',
+      image: 'assets/profile.png',
       rate: 5,
       desc: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus, sit.',
     },
@@ -125,7 +124,7 @@ export class ProdDetailsComponent implements OnInit {
       id: 4,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/cake-birthday1.jpg',
+      image: 'assets/images/products/cake-birthday1.jpg',
       price: 100,
       fav: false,
       rating: 2,
@@ -134,7 +133,7 @@ export class ProdDetailsComponent implements OnInit {
       id: 5,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/cake-birthday2.jpg',
+      image: 'assets/images/products/cake-birthday2.jpg',
       price: 100,
       fav: true,
       rating: 3,
@@ -143,7 +142,7 @@ export class ProdDetailsComponent implements OnInit {
       id: 6,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/cake-birthday3.jpg',
+      image: 'assets/images/products/cake-birthday3.jpg',
       price: 100,
       fav: false,
       rating: 2,
@@ -180,29 +179,29 @@ export class ProdDetailsComponent implements OnInit {
 
     this.galleryImages = [
       {
-        small: '../../../assets/images/products/cake-birthday.jpg',
-        medium: '../../../assets/images/products/cake-birthday.jpg',
-        big: '../../../assets/images/products/cake-birthday.jpg',
+        small: 'assets/images/products/cake-birthday.jpg',
+        medium: 'assets/images/products/cake-birthday.jpg',
+        big: 'assets/images/products/cake-birthday.jpg',
       },
       {
-        small: '../../../assets/images/products/cake-birthday.png',
-        medium: '../../../assets/images/products/cake-birthday.png',
-        big: '../../../assets/images/products/cake-birthday.png',
+        small: 'assets/images/products/cake-birthday.png',
+        medium: 'assets/images/products/cake-birthday.png',
+        big: 'assets/images/products/cake-birthday.png',
       },
       {
-        small: '../../../assets/images/products/cake-birthday1.jpg',
-        medium: '../../../assets/images/products/cake-birthday1.jpg',
-        big: '../../../assets/images/products/cake-birthday1.jpg',
+        small: 'assets/images/products/cake-birthday1.jpg',
+        medium: 'assets/images/products/cake-birthday1.jpg',
+        big: 'assets/images/products/cake-birthday1.jpg',
       },
       {
-        small: '../../../assets/images/products/cake-birthday2.jpg',
-        medium: '../../../assets/images/products/cake-birthday2.jpg',
-        big: '../../../assets/images/products/cake-birthday2.jpg',
+        small: 'assets/images/products/cake-birthday2.jpg',
+        medium: 'assets/images/products/cake-birthday2.jpg',
+        big: 'assets/images/products/cake-birthday2.jpg',
       },
       {
-        small: '../../../assets/images/products/cake-birthday3.jpg',
-        medium: '../../../assets/images/products/cake-birthday3.jpg',
-        big: '../../../assets/images/products/cake-birthday3.jpg',
+        small: 'assets/images/products/cake-birthday3.jpg',
+        medium: 'assets/images/products/cake-birthday3.jpg',
+        big: 'assets/images/products/cake-birthday3.jpg',
       },
     ];
   }

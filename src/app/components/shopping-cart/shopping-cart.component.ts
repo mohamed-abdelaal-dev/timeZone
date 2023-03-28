@@ -14,7 +14,7 @@ export class ShoppingCartComponent implements OnInit {
     {
       id: 1,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/Sweets-PNG-Clipart.png',
+      imageUrl: 'assets/images/products/Sweets-PNG-Clipart.png',
       price: 100,
       count: 2,
       priceTotal: 200,
@@ -22,7 +22,7 @@ export class ShoppingCartComponent implements OnInit {
     {
       id: 2,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/cake-birthday.jpg',
+      imageUrl: 'assets/images/products/cake-birthday.jpg',
       price: 150,
       count: 1,
       priceTotal: 150,
@@ -30,7 +30,7 @@ export class ShoppingCartComponent implements OnInit {
     {
       id: 3,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/cake-birthday.png',
+      imageUrl: 'assets/images/products/cake-birthday.png',
       price: 200,
       count: 3,
       priceTotal: 600,

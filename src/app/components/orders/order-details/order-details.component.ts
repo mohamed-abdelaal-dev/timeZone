@@ -12,7 +12,7 @@ export class OrderDetailsComponent implements OnInit {
     {
       id: 1,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/Sweets-PNG-Clipart.png',
+      imageUrl: 'assets/images/products/Sweets-PNG-Clipart.png',
       price: 100,
       count: 2,
       priceTotal: 200,
@@ -20,7 +20,7 @@ export class OrderDetailsComponent implements OnInit {
     {
       id: 2,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/Sweets-PNG-Clipart.png',
+      imageUrl: 'assets/images/products/Sweets-PNG-Clipart.png',
       price: 100,
       count: 3,
       priceTotal: 300,
@@ -28,7 +28,7 @@ export class OrderDetailsComponent implements OnInit {
     {
       id: 3,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/Sweets-PNG-Clipart.png',
+      imageUrl: 'assets/images/products/Sweets-PNG-Clipart.png',
       price: 100,
       count: 5,
       priceTotal: 500,
@@ -36,7 +36,7 @@ export class OrderDetailsComponent implements OnInit {
     {
       id: 1,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/Sweets-PNG-Clipart.png',
+      imageUrl: 'assets/images/products/Sweets-PNG-Clipart.png',
       price: 100,
       count: 2,
       priceTotal: 200,
@@ -44,7 +44,7 @@ export class OrderDetailsComponent implements OnInit {
     {
       id: 2,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/Sweets-PNG-Clipart.png',
+      imageUrl: 'assets/images/products/Sweets-PNG-Clipart.png',
       price: 100,
       count: 3,
       priceTotal: 300,
@@ -52,7 +52,7 @@ export class OrderDetailsComponent implements OnInit {
     {
       id: 3,
       name: 'Cake',
-      imageUrl: '../../../assets/images/products/Sweets-PNG-Clipart.png',
+      imageUrl: 'assets/images/products/Sweets-PNG-Clipart.png',
       price: 100,
       count: 5,
       priceTotal: 500,

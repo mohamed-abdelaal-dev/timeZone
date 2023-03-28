@@ -19,7 +19,7 @@ export class HomeComponent implements OnInit {
   images: any = [
     'https://wallpapers.com/images/featured/bpyrqqxn43wgvser.jpg',
     'https://expertreviews.b-cdn.net/sites/expertreviews/files/styles/er_main_wide/public/2022/01/best_birthday_cake_-_lolas_cupcakes_gluten-free_choc_fudge.png?itok=P78JouU7',
-    '../../../assets/images/carousel.jpg',
+    'assets/images/carousel.jpg',
   ];
   config: SwiperOptions = {
     pagination: { el: '.swiper-pagination', clickable: true },
@@ -34,16 +34,16 @@ export class HomeComponent implements OnInit {
   // categories
   categories: any[] = [
     {
-      image: '../../../assets/images/categories/10.webp',
+      image: 'assets/images/categories/10.webp',
     },
     {
-      image: '../../../assets/images/categories/11.webp',
+      image: 'assets/images/categories/11.webp',
     },
     {
-      image: '../../../assets/images/categories/19.avif',
+      image: 'assets/images/categories/19.avif',
     },
     {
-      image: '../../../assets/images/categories/25_off_Sep_2022_540x.webp',
+      image: 'assets/images/categories/25_off_Sep_2022_540x.webp',
     },
   ];
 
@@ -52,7 +52,7 @@ export class HomeComponent implements OnInit {
       id: 1,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/Sweets-Transparent.png',
+      image: 'assets/images/products/Sweets-Transparent.png',
       price: 100,
       fav: true,
       rating: 4,
@@ -61,7 +61,7 @@ export class HomeComponent implements OnInit {
       id: 2,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/cake-birthday.jpg',
+      image: 'assets/images/products/cake-birthday.jpg',
       price: 100,
       fav: true,
       rating: 4,
@@ -70,7 +70,7 @@ export class HomeComponent implements OnInit {
       id: 3,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/cake-birthday.png',
+      image: 'assets/images/products/cake-birthday.png',
       price: 100,
       fav: false,
       rating: 3,
@@ -79,7 +79,7 @@ export class HomeComponent implements OnInit {
       id: 4,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/cake-birthday1.jpg',
+      image: 'assets/images/products/cake-birthday1.jpg',
       price: 100,
       fav: false,
       rating: 2,
@@ -88,7 +88,7 @@ export class HomeComponent implements OnInit {
       id: 5,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/cake-birthday2.jpg',
+      image: 'assets/images/products/cake-birthday2.jpg',
       price: 100,
       fav: false,
       rating: 3,
@@ -97,7 +97,7 @@ export class HomeComponent implements OnInit {
       id: 6,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
-      image: '../../../assets/images/products/cake-birthday3.jpg',
+      image: 'assets/images/products/cake-birthday3.jpg',
       price: 100,
       fav: false,
       rating: 2,
@@ -108,7 +108,7 @@ export class HomeComponent implements OnInit {
     @Inject(DOCUMENT) private document: Document,
     public translate: TranslateService,
     private cookie: CookieService,
-    private toastr:ToastrService,
+    private toastr: ToastrService,
     private fb: FormBuilder
   ) {}
 
@@ -118,13 +118,12 @@ export class HomeComponent implements OnInit {
       title: 'Product Added Successfully',
       text: name,
       // footer: '<a routerLink="shopping">Go A Shopping</a>'
-      timer:1500
-    })
+      timer: 1500,
+    });
     // this.toastr.success('Product Added Successfully',id);
   }
 
   ngOnInit() {
     console.log(this.images);
-
   }
 }

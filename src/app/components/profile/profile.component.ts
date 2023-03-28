@@ -19,7 +19,6 @@ export class ProfileComponent implements OnInit {
     public translate: TranslateService,
     private cookie: CookieService
   ) {
-
     if (localStorage.getItem('curentLang') == 'en') {
       this.btnLang = false;
     } else {
@@ -46,12 +45,12 @@ export class ProfileComponent implements OnInit {
   }
 
   profile = {
-    image:'../../../assets/profile.jpeg',
-    name:'Mohamed Abdo',
+    image: 'assets/profile.jpeg',
+    name: 'Mohamed Abdo',
     email: 'mohamed.abdo@mail.com',
     phone: '01012345678',
-    address: 'Lorem ipsum dolor sit amet consectetur adipisicing elit'
-  }
+    address: 'Lorem ipsum dolor sit amet consectetur adipisicing elit',
+  };
 
   imageUrl = this.profile.image;
   showPreview(e: any) {
@@ -72,7 +71,6 @@ export class ProfileComponent implements OnInit {
     phone: new FormControl('', Validators.required),
     address: new FormControl('', Validators.required),
   });
-
 
   updateProfile() {
     let model = {

@@ -62,7 +62,7 @@
   </div>
 </section>
 <!-- End Category -->
-<!-- Start Producst -->
+<!-- Start trending -->
 <section class="products my-5" data-aos="fade-down" data-aos-duration="1000">
   <div class="container">
 
@@ -80,4 +80,23 @@
     </div>
   </div>
 </section>
-<!-- End Products -->
+<!-- End trending -->
+<!-- Start offers -->
+<section class="products my-5" data-aos="fade-down" data-aos-duration="1000">
+  <div class="container">
+
+    <div class="row">
+      <div class="col-12 text-center" data-aos="fade-down" data-aos-duration="1000">
+        <big-title [title]="'home.offers' | translate"></big-title>
+      </div>
+
+    <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12"
+      data-aos="fade-down" data-aos-duration="1000"
+      *ngFor="let item of offers">
+      <product [product]="item"></product>
+    </div>
+
+    </div>
+  </div>
+</section>
+<!-- End offers -->

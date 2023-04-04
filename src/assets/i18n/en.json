@@ -123,7 +123,8 @@
   "home":
   {
     "egp": "EGP",
-    "trending": "TRENDING",
+    "trending": "Trending",
+    "offers": "Offers",
     "view": "View",
     "view-more": "View More",
     "buy-new": "Buy New"
@@ -140,7 +141,7 @@
   },
   "favorite": {
     "favorite": "Favorite",
-    "buy-new": "شراء الان"
+    "buy-new": "Buy New"
   },
   "search":
   {

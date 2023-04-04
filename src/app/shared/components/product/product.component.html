@@ -2,18 +2,25 @@
     <div class="product-img" routerLink="/product-details">
       <img [src]="product.image" class="h-100 w-100" />
     </div>
-    <!-- <div class="product-offers">
-    <h4>60%</h4>
-  </div> -->
+    <div class="offers rounded-circle shadow-sm" *ngIf="product.offers">
+    <p>{{product.offers}}%</p>
+  </div>
     <div class="product-details mt-3" routerLink="/product-details">
       <h2 class="text-black my-1 px-2">{{ product.name }}</h2>
       <div class="size px-3">
         <p>{{ product.desc }}</p>
       </div>
-      <div class="price">
-        <h3 class="text-black my-2">
+      <div class="price d-flex justify-content-center align-items-center my-2">
+        <h3 class="text-black" *ngIf="!product.priceOffers">
           {{ "home.egp" | translate }} {{ product.price }}
         </h3>
+        <h4 class="text-black text-decoration-line-through text-muted" *ngIf="product.priceOffers">
+          {{ "home.egp" | translate }}{{ product.price }}
+        </h4>
+        <span *ngIf="product.priceOffers" style="padding:0 2px ;"></span>
+        <h4 class="text-black" *ngIf="product.priceOffers">
+          {{ "home.egp" | translate }}{{ product.priceOffers }}
+        </h4>
       </div>
       <div class="count">
         <div class="stars">

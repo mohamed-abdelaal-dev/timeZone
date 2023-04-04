@@ -19,6 +19,8 @@ export class ProdDetailsComponent implements OnInit {
 
   count = 1;
   _sizeValue = 'S';
+  offers: any;
+  priceOffers: any;
   _priceValue = 100;
 
   constructor() {}
@@ -51,6 +53,8 @@ export class ProdDetailsComponent implements OnInit {
     {
       size: 'L',
       price: 200,
+      priceOffers: 100,
+      offers: 50,
     },
   ];
 
@@ -62,9 +66,11 @@ export class ProdDetailsComponent implements OnInit {
       'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptates ipsam minima inventore exercitationem vel ab obcaecati perspiciatis, iusto quaerat porro!',
   };
 
-  sizeValue(size: any, price: any) {
+  sizeValue(size: any, price: any, offers: any, priceOffers: any) {
     this._sizeValue = size;
     this._priceValue = price;
+    this.offers = offers;
+    this.priceOffers = priceOffers;
   }
 
   plus() {
@@ -81,12 +87,27 @@ export class ProdDetailsComponent implements OnInit {
   }
 
   addToCart() {
-    let modal = {
-      id: 1,
-      size: this._sizeValue,
-      count: this.count,
-    };
-    console.log(modal);
+    if (!this.offers) {
+      let modal = {
+        id: 1,
+        size: this._sizeValue,
+        count: this.count,
+      };
+      console.log('none',modal);
+    } else {
+      let modal = {
+        id: 1,
+        size: this._sizeValue,
+        count: this.count,
+        offers: this.offers,
+      };
+      console.log('offers',modal);
+    }
+    // let modal = {
+    //   id: 1,
+    //   size: this._sizeValue,
+    //   count: this.count,
+    // };
   }
 
   images: any = [
@@ -204,5 +225,8 @@ export class ProdDetailsComponent implements OnInit {
         big: 'assets/images/products/cake-birthday3.jpg',
       },
     ];
+
+    //Scroll to top:
+    window.scroll(0, 0);
   }
 }

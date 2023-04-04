@@ -75,14 +75,19 @@ export class HomeComponent implements OnInit {
       fav: false,
       rating: 3,
     },
+  ];
+
+  offers: any = [
     {
       id: 4,
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
       image: 'assets/images/products/cake-birthday1.jpg',
       price: 100,
+      priceOffers: 90,
       fav: false,
-      rating: 2,
+      rating: 4,
+      offers: 10
     },
     {
       id: 5,
@@ -90,8 +95,10 @@ export class HomeComponent implements OnInit {
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
       image: 'assets/images/products/cake-birthday2.jpg',
       price: 100,
+      priceOffers: 95,
       fav: false,
       rating: 3,
+      offers: 5
     },
     {
       id: 6,
@@ -99,8 +106,10 @@ export class HomeComponent implements OnInit {
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
       image: 'assets/images/products/cake-birthday3.jpg',
       price: 100,
+      priceOffers: 80,
       fav: false,
       rating: 2,
+      offers: 20
     },
   ];
 

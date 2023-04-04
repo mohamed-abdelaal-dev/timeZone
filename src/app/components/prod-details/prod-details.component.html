@@ -22,14 +22,21 @@
           <p>{{prodDetails.details}}</p>
         </div>
         <div class="price my-4">
-          <h3>{{'productDetails.price' | translate}}: <span>{{'productDetails.egp' | translate}} {{_priceValue}}</span>
+          <h3 *ngIf="!offers">{{'productDetails.price' | translate}}: <span>{{'productDetails.egp' | translate}} {{_priceValue}}</span> </h3>
+          <h3 class="offers" *ngIf="offers">{{'productDetails.price' | translate}}:
+            <span class="text-muted text-decoration-line-through">{{'productDetails.egp' | translate}}{{_priceValue}}</span>
+            <span style="padding: 0 2px;"></span>
+            <span class="offersPrice">{{'productDetails.egp' | translate}}{{priceOffers}}</span>
+            <span style="padding: 0 4px;"></span>
+            <span class="offersNum shadow-sm">40%</span>
           </h3>
+          <!-- <h3 *ngIf="offers">{{'productDetails.price' | translate}}: </h3> -->
         </div>
         <div class="size my-4">
           <h3>{{'productDetails.size' | translate}}: <span>{{_sizeValue}}</span></h3>
           <div class="sizeBtn d-flex">
             <button class="mx-2" *ngFor="let size of size" [value]="size.size"
-              (click)="sizeValue(size.size,size.price)">{{size.size}}</button>
+              (click)="sizeValue(size.size,size.price,size.offers,size.priceOffers)">{{size.size}}</button>
           </div>
         </div>
         <div class="counts">
@@ -50,7 +57,8 @@
 
       <div class="reviews mt-5" data-aos="fade-down" data-aos-duration="1000">
         <div class="d-flex justify-content-between">
-          <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#addReview">{{'productDetails.add-review' | translate}}</button>
+          <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#addReview">{{'productDetails.add-review'
+            | translate}}</button>
           <big-title [title]="'productDetails.reviews' | translate"></big-title>
           <button class="btn btn-dark" routerLink="/reviews">{{'productDetails.all-reviews' | translate}}</button>
         </div>
@@ -104,20 +112,23 @@
             <rating [action]="false" [currentRate]="rate"></rating>
           </div>
 
-          <div class="form-group text-center">
+          <!-- <div class="form-group text-center">
             <h1>{{rate}}</h1>
-          </div>
+          </div> -->
 
           <div class="form-floating">
-            <textarea class="form-control" [placeholder]="'productDetails.reviews' | translate" formControlName="desc" id="floatingTextarea"></textarea>
+            <textarea class="form-control" [placeholder]="'productDetails.reviews' | translate" formControlName="desc"
+              id="floatingTextarea"></textarea>
             <label for="floatingTextarea">{{'productDetails.review' | translate}}</label>
           </div>
 
         </form>
       </div>
       <div class="modal-footer justify-content-around">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{'productDetails.close' | translate}}</button>
-        <button type="button" class="btn btn-primary" (click)="addReview()" data-bs-dismiss="modal">{{'productDetails.add-review' | translate}}</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{'productDetails.close' |
+          translate}}</button>
+        <button type="button" class="btn btn-primary" (click)="addReview()"
+          data-bs-dismiss="modal">{{'productDetails.add-review' | translate}}</button>
       </div>
 
     </div>

@@ -1,0 +1,58 @@
+.contact {
+  padding: 30px 40px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+label {
+  margin: 0;
+}
+
+.input-group {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.text {
+  height: 500px;
+  overflow-y: auto;
+}
+
+.termsAndConditions h1 {
+  padding: 15px 0;
+  text-align: center;
+  font-size: 5vw;
+  text-transform: capitalize;
+}
+
+.terms {
+  position: relative;
+  border-radius: 0 0 0 30px;
+  transition: var(--main-transition);
+}
+
+.terms:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+  // color: #fff;
+  // box-shadow: var(--main-shadow);
+}
+
+.terms::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 5px;
+  height: 100%;
+  background-color: var(--main-color-alt);
+  transition: var(--main-transition);
+}
+
+.terms p {
+  width: 100%;
+  padding: 5px 10px;
+  font-size: 1.5vw;
+  line-height: 1.2;
+  text-transform: capitalize;
+  transition: var(--main-transition);
+}

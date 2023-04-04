@@ -37,13 +37,14 @@
           <i class='bx bx-log-in' ></i>
         </a>
 
-        <a class="nav-link" routerLink="profile" [routerLinkActive]="['active']" *ngIf="btnLogin">
-          <i class='bx bxs-user' ></i>
+        <a class="nav-link" routerLink="settings" [routerLinkActive]="['active']" *ngIf="btnLogin">
+          <i class='bx bx-cog' ></i>
+          <!-- <i class='bx bxs-user' ></i> -->
         </a>
 
-                <a class="nav-link" (click)="logout()" [routerLinkActive]="['active']" *ngIf="btnLogin">
-                  <i class='bx bx-log-out' ></i>
-                </a>
+        <a class="nav-link" (click)="logout()" [routerLinkActive]="['active']" *ngIf="btnLogin">
+          <i class='bx bx-log-out' ></i>
+        </a>
 
       </div>
     </div>

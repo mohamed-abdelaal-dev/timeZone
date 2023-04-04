@@ -1,0 +1,20 @@
+.about-us {
+  padding: 30px 40px;
+  overflow: hidden;
+  z-index: 1;
+  border-radius: 10px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+
+  .text {
+    max-height: 400px;
+    overflow-y: auto;
+
+    p {
+      padding: 5px 10px;
+      font-size: 22px;
+      line-height: 1.2;
+      text-transform: capitalize;
+      transition: var(--main-transition);
+    }
+  }
+}

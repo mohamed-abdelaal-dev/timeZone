@@ -1,0 +1,63 @@
+<section class="my-5">
+  <div class="container" data-aos="fade-down" data-aos-duration="1000">
+    <div class="row">
+      <div class="col-12 my-2 text-center">
+        <big-title [title]="'setting.settings' | translate"></big-title>
+      </div>
+
+      <!-- Conact us -->
+      <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12">
+        <div class="content" routerLink="/contact-us">
+          <button class="btn-sett">
+            {{ "setting.contact-us" | translate }}
+          </button>
+        </div>
+      </div>
+
+      <!-- About us -->
+      <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12">
+        <div class="content" routerLink="/about-us">
+          <button class="btn-sett">{{ "setting.about-us" | translate }}</button>
+        </div>
+      </div>
+
+      <!-- terms and condition -->
+      <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12">
+        <div class="content" routerLink="/termsAndConditions">
+          <button class="btn-sett">
+            {{ "setting.terms-and-conditions" | translate }}
+          </button>
+        </div>
+      </div>
+
+      <!-- Profile -->
+      <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12">
+        <div class="content" routerLink="/profile">
+          <button class="btn-sett">{{ "setting.profile" | translate }}</button>
+        </div>
+      </div>
+
+      <!-- language -->
+      <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12">
+        <div class="content">
+          <button class="btn-sett w-100" *ngIf="!btnLang" (click)="changeLanguage('ar')">{{'setting.language' | translate}}</button>
+          <button class="btn-sett w-100" *ngIf="btnLang" (click)="changeLanguage('en')">{{'setting.language' | translate}}</button>
+          <!-- <button class="btn-sett w-100" *ngIf="!btnLang" (click)="changeLanguage('ar')">{{'setting.language' | translate}}(AR)</button>
+          <button class="btn-sett w-100" *ngIf="btnLang" (click)="changeLanguage('en')">{{'setting.language' | translate}}(EN)</button> -->
+          <!-- <button class="btn-sett" *ngIf="!btnLang" (click)="changeLanguage('ar')">Ar</button>
+          <button class="btn-sett" *ngIf="btnLang" (click)="changeLanguage('en')">en</button> -->
+        </div>
+      </div>
+
+      <!-- Change Password -->
+      <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12">
+        <div class="content" routerLink="/change-pass">
+          <button class="btn-sett">
+            {{ "setting.change-password" | translate }}
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

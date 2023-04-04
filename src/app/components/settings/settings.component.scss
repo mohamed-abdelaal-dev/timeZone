@@ -1,0 +1,31 @@
+section {
+
+  .content {
+    margin: 15px 5px;
+    background-color: #21222b;
+    text-align: center;
+    border-radius: 0 20px;
+    cursor: pointer;
+    transition: var(--main-transition);
+
+    .btn-sett {
+      padding: 25px 5px;
+      font-size: 26px;
+      color: #fff;
+      background: none;
+      text-transform: capitalize;
+      border: none;
+    }
+
+    &:hover {
+      background-color: #fff;
+      letter-spacing: 1px;
+      box-shadow: var(--main-shadow);
+    }
+
+    &:hover .btn-sett {
+      color: #21222b;
+    }
+  }
+
+}

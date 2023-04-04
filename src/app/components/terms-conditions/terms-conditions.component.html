@@ -1,0 +1,24 @@
+<section class="my-5">
+  <div class="container">
+
+    <div class="terms-conditions" data-aos="fade-down" data-aos-duration="800">
+
+      <div class="col-12 text-center">
+        <big-title [title]="'terms.terms' | translate"></big-title>
+      </div>
+
+      <div class="text my-3">
+        <p class="m-0">
+          {{terms}}
+        </p>
+      </div>
+
+      <div class="text-center mt-4">
+        <button routerLink="/home" class="btn btn-secondary">
+          {{'terms.home' | translate}}
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>

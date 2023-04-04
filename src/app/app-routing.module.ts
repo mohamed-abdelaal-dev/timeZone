@@ -20,6 +20,10 @@ import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { ForgotPassComponent } from './components/auth/forgot-pass/forgot-pass.component';
 import { AuthGuard } from './components/auth/auth.guard';
+import { SettingsComponent } from './components/settings/settings.component';
+import { TermsConditionsComponent } from './components/terms-conditions/terms-conditions.component';
+import { AboutUsComponent } from './components/about-us/about-us.component';
+import { ContactUsComponent } from './components/contact-us/contact-us.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent },
@@ -27,6 +31,7 @@ const routes: Routes = [
   { path: 'reviews', canActivate: [AuthGuard], component: ReviewsComponent },
   { path: 'order-details', canActivate: [AuthGuard], component: OrderDetailsComponent },
   { path: 'profile', canActivate: [AuthGuard], component: ProfileComponent },
+  { path: 'settings', canActivate: [AuthGuard], component: SettingsComponent },
   { path: 'search', component: SearchComponent },
   { path: 'favorite', canActivate: [AuthGuard], component: FavoriteComponent },
   { path: 'shop', component: ShopComponent },
@@ -34,6 +39,9 @@ const routes: Routes = [
   { path: 'categories', component: CategoriesComponent },
   { path: 'product-details', canActivate: [AuthGuard], component: ProdDetailsComponent },
   { path: 'products', component: ProductsComponent },
+  { path: 'contact-us', component: ContactUsComponent },
+  { path: 'about-us', component: AboutUsComponent },
+  { path: 'termsAndConditions', component: TermsConditionsComponent },
   // Auth
   { path: 'login', component: LoginComponent },
   { path: 'register', component: RegisterComponent },

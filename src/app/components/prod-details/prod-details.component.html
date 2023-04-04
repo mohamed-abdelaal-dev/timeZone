@@ -23,12 +23,12 @@
         </div>
         <div class="price my-4">
           <h3 *ngIf="!offers">{{'productDetails.price' | translate}}: <span>{{'productDetails.egp' | translate}} {{_priceValue}}</span> </h3>
-          <h3 class="offers" *ngIf="offers">{{'productDetails.price' | translate}}:
+          <h3 class="offers d-flex" *ngIf="offers">{{'productDetails.price' | translate}}:
             <span class="text-muted text-decoration-line-through">{{'productDetails.egp' | translate}}{{_priceValue}}</span>
             <span style="padding: 0 2px;"></span>
             <span class="offersPrice">{{'productDetails.egp' | translate}}{{priceOffers}}</span>
             <span style="padding: 0 4px;"></span>
-            <span class="offersNum shadow-sm">{{offers}}%</span>
+            <p class="offersNum shadow-sm m-0">{{offers}}%</p>
           </h3>
         </div>
         <div class="size my-4">

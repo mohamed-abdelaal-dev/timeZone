@@ -93,7 +93,7 @@ export class ProdDetailsComponent implements OnInit {
         size: this._sizeValue,
         count: this.count,
       };
-      console.log('none',modal);
+      console.log(modal);
     } else {
       let modal = {
         id: 1,
@@ -101,13 +101,8 @@ export class ProdDetailsComponent implements OnInit {
         count: this.count,
         offers: this.offers,
       };
-      console.log('offers',modal);
+      console.log(modal);
     }
-    // let modal = {
-    //   id: 1,
-    //   size: this._sizeValue,
-    //   count: this.count,
-    // };
   }
 
   images: any = [

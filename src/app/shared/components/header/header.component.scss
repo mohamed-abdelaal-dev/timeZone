@@ -4,19 +4,24 @@ nav {
   font-size: 18px;
   font-weight: 500;
   box-shadow: var(--main-shadow);
+
   .navbar-brand {
     color: var(--main-color-mode);
     font-size: 26px;
     font-weight: 700;
+
     .logo {
       color: var(--main-color);
     }
   }
+
   .nav-link {
     padding: .5rem 1.5rem;
     transition: var(--main-transition);
     cursor: pointer;
-    &:hover, &:active {
+
+    &:hover,
+    &:active {
       color: var(--main-color-hover);
       transform: scale(1.1);
       // font-size: 20px;
@@ -24,7 +29,9 @@ nav {
 
 
   }
+
   form {
+
     // overflow: hidden;
     .input-search {
       width: 300px;
@@ -37,26 +44,34 @@ nav {
       border-radius: 30px;
       caret-color: var(--main-color-hover);
       transition: var(--main-transition);
+
       &:focus {
         padding: 5px 15px;
       }
     }
   }
+
   .icons {
     display: flex;
+
     .nav-link {
       padding: .5rem;
+      color: var(--main-i-mode);
+
       &:hover {
+        color: var(--main-color-hover) !important;
         transform: scale(1.2);
       }
     }
   }
 }
+
 .active {
-  color: var(--main-color-hover);
+  color: var(--main-color-hover) !important;
   transform: scale(1.1);
 }
-.active.nav-link {
-  color: var(--main-color-hover);
-  transform: scale(1.1);
-}
+
+// .active.nav-link {
+//   color: var(--main-color-hover) !important;
+//   transform: scale(1.1);
+// }

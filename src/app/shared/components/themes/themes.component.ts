@@ -15,12 +15,12 @@ export class ThemesComponent {
 
   themeCheck() {
     if(localStorage.getItem('theme') == 'light' && localStorage.getItem('theme')) {
-      console.log('light');
+      // console.log('light');
       this.darkMode = false;
       this.checkInput = false;
       document.documentElement.setAttribute('data-theme', this.darkMode ? 'dark' : 'light');
     } else if(localStorage.getItem('theme') == 'dark') {
-      console.log('dark');
+      // console.log('dark');
       this.checkInput = true;
       this.darkMode = true;
       document.documentElement.setAttribute('data-theme', this.darkMode ? 'dark' : 'light');
@@ -34,7 +34,7 @@ export class ThemesComponent {
       document.documentElement.setAttribute('data-theme', this.darkMode ? 'dark' : 'light');
     }else {
       this.darkMode = true;
-      console.log('dark');
+      // console.log('dark');
       localStorage.setItem('theme','dark');
       document.documentElement.setAttribute('data-theme', this.darkMode ? 'dark' : 'light');
     }

@@ -103,7 +103,7 @@
           <div class="col-xl-8 col-lg-8 col-md-8 col-sm-12 my-1">
             <form class="input-promo d-flex" [formGroup]="formPromo">
               <input type="text" class="input" formControlName="promo" [placeholder]="'cart.coupon-code' | translate">
-              <button class="btn btn-dark-mode w-25" (click)="addPromo()" [disabled]="formPromo.invalid">{{'cart.confirm' | translate}}</button>
+              <button class="btn btn-dark-mode w-25 rounded-0" (click)="addPromo()" [disabled]="formPromo.invalid">{{'cart.confirm' | translate}}</button>
             </form>
           </div>
 

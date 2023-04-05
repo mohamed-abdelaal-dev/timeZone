@@ -154,3 +154,31 @@ body {
   font-size: 18px;
   color: var(--main-color);
 }
+
+
+.bxl-facebook-circle {
+  transition: var(--main-transition);
+
+  &:hover {
+    color: #1877F2;
+    transform: scale(1.2);
+  }
+}
+
+.bxl-twitter {
+  transition: var(--main-transition);
+
+  &:hover {
+    color: #1DA1F2;
+    transform: scale(1.2);
+  }
+}
+
+.bxl-instagram {
+  transition: var(--main-transition);
+
+  &:hover {
+    color: #F7543E;
+    transform: scale(1.2);
+  }
+}

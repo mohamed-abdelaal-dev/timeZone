@@ -7,13 +7,15 @@ import { Component, OnInit } from '@angular/core';
 })
 export class SearchComponent implements OnInit {
   result = true;
+  textSearch!: string;
+  searchD: any;
 
   constructor() {}
 
   resultSearch = [
     {
       id: 1,
-      name: 'Cake',
+      name: 'Cakee',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
       image: 'assets/images/products/Sweets-Transparent.png',
       price: 100,
@@ -25,7 +27,7 @@ export class SearchComponent implements OnInit {
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
       image: 'assets/images/products/cake-birthday.jpg',
-      price: 100,
+      price: 200,
       fav: true,
       rating: 4,
     },
@@ -34,7 +36,7 @@ export class SearchComponent implements OnInit {
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
       image: 'assets/images/products/cake-birthday.png',
-      price: 100,
+      price: 300,
       fav: false,
       rating: 3,
     },
@@ -43,7 +45,7 @@ export class SearchComponent implements OnInit {
       name: 'Cake',
       desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
       image: 'assets/images/products/cake-birthday1.jpg',
-      price: 100,
+      price: 150,
       fav: false,
       rating: 2,
     },
@@ -68,7 +70,8 @@ export class SearchComponent implements OnInit {
   ];
 
   send(data: any) {
-    console.log(data);
+    this.searchD = data;
+    console.log(this.searchD);
   }
 
   ngOnInit(): void {}

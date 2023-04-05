@@ -15,10 +15,11 @@
         <h3 class="" *ngIf="!product.priceOffers">
           {{ "home.egp" | translate }} {{ product.price }}
         </h3>
-        <h4 class="text-decoration-line-through text-muted" *ngIf="product.priceOffers">
+        <h4 class="text-decoration-line-through" *ngIf="product.priceOffers"
+        style="color: var(--main-color);">
           {{ "home.egp" | translate }}{{ product.price }}
         </h4>
-        <span *ngIf="product.priceOffers" style="padding:0 2px ;"></span>
+        <span *ngIf="product.priceOffers" style="padding:0 5px ;"></span>
         <h4 *ngIf="product.priceOffers">
           {{ "home.egp" | translate }}{{ product.priceOffers }}
         </h4>

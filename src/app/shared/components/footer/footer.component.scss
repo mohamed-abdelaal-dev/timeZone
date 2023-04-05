@@ -1,0 +1,19 @@
+footer {
+
+  a {
+    text-decoration: none;
+  }
+
+  // .links {
+  // }
+}
+
+.text-reset {
+  color: var(--main-color-mode);
+  transition: var(--main-transition);
+
+  &:hover {
+    transform: translateY(-10px);
+    // transform: scale(1.5);
+  }
+}

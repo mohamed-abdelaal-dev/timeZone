@@ -76,5 +76,9 @@ export class ProductsComponent implements OnInit {
     },
   ];
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+
+    //Scroll to top:
+    window.scroll(0,0);
+  }
 }

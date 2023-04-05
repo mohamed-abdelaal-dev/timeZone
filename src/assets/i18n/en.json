@@ -1,26 +1,27 @@
 {
-  "header":
-  {
-      "saleDiscount": "Winter discount discount off",
-      "location": "Location",
-      "time": "time",
-      "zone": "Zone",
-      "home": "Home",
-      "categories": "Categories",
-      "shop": "shop",
-      "welcome": "Welcome to ElDomiaty Sweets",
-      "search": "Search",
-      "profile": "Profile",
-      "quick-view": "Quick View",
-      "shopping": "Shopping",
-      "egp":"EGP",
-      "logout": "LogOut",
-      "lang": "Lang",
-      "en": "English",
-      "ar": "Arabic"
+  "header": {
+    "saleDiscount": "Winter discount discount off",
+    "location": "Location",
+    "time": "time",
+    "zone": "Zone",
+    "home": "Home",
+    "categories": "Categories",
+    "favorite": "Favorite",
+    "search": "Search",
+    "orders": "Orders",
+    "shop": "shop",
+    "settings": "Settings",
+    "welcome": "Welcome to ElDomiaty Sweets",
+    "profile": "Profile",
+    "quick-view": "Quick View",
+    "shopping": "Shopping",
+    "egp": "EGP",
+    "logout": "LogOut",
+    "lang": "Lang",
+    "en": "English",
+    "ar": "Arabic"
   },
-  "profile":
-  {
+  "profile": {
     "profile": "Profile",
     "information": "Personal Information",
     "full-name": "Full Name",
@@ -38,18 +39,16 @@
     "close": "Close",
     "save": "Save"
   },
-  "setting":
-  {
+  "setting": {
     "settings": "Settings",
     "language": "Language",
-    "terms-and-conditions":"Terms And Conditions",
+    "terms-and-conditions": "Terms And Conditions",
     "about-us": "About Us",
     "contact-us": "Contact Us",
     "profile": "Profile",
     "change-password": "Change password"
   },
-  "order-details":
-  {
+  "order-details": {
     "order-details": "Order Details",
     "orderNum": "Order Num",
     "order-date": "Order Date",
@@ -64,8 +63,7 @@
     "delivery": "Delivery",
     "total": "Total"
   },
-  "myOrder":
-  {
+  "myOrder": {
     "my-order": "My Orders",
     "current": "CURRENT ORDERS",
     "previous": "PREVIOUS ORDERS",
@@ -76,8 +74,7 @@
     "details": "Details",
     "egp": "EGP"
   },
-  "cart":
-  {
+  "cart": {
     "shopping-cart": "Shopping Cart",
     "delete-cart": "Delete Cart",
     "details": "Product",
@@ -100,8 +97,7 @@
     "I-agree": "I agree with the terms and conditions.",
     "checkout": "Checkout"
   },
-  "productDetails":
-  {
+  "productDetails": {
     "product-details": "Product Details",
     "home": "Home",
     "productDetails": "ProductDetails",
@@ -120,8 +116,7 @@
   "products": {
     "products": "Products"
   },
-  "home":
-  {
+  "home": {
     "egp": "EGP",
     "trending": "Trending",
     "offers": "Offers",
@@ -129,13 +124,11 @@
     "view-more": "View More",
     "buy-new": "Buy New"
   },
-  "categories":
-  {
+  "categories": {
     "categories": "Categories",
     "view": "View"
   },
-  "shop":
-  {
+  "shop": {
     "shop": "Shop",
     "buy-new": "Buy New"
   },
@@ -143,14 +136,12 @@
     "favorite": "Favorite",
     "buy-new": "Buy New"
   },
-  "search":
-  {
+  "search": {
     "search": "Search",
     "no-result": "No search results found",
     "buy-new": "Buy New"
   },
-  "login":
-  {
+  "login": {
     "time": "time",
     "zone": "Zone",
     "login": "Login",
@@ -166,8 +157,7 @@
     "I-am-not-a-member": "I am not a member?",
     "create-account": "Create account"
   },
-  "change-pass":
-  {
+  "change-pass": {
     "change-pass": "Change Password",
     "old-password": "Old password",
     "new-password": "New Password",
@@ -180,8 +170,7 @@
     "forget-password": "Forget Password?",
     "sign-in-now": "Sign in now"
   },
-  "confirm-pass":
-  {
+  "confirm-pass": {
     "confirm-pass": "Confirm Password",
     "passwords-must": "Passwords must be at least six characters long, at least one letter (A-b-@)",
     "confirm-the": "Confirm the password is different from the password",
@@ -192,8 +181,7 @@
     "not-a-member": "Not a member?",
     "sign-in-now": "Sign in now"
   },
-  "forgot-pass":
-  {
+  "forgot-pass": {
     "forgot-pass": "Forgot Password",
     "send": "Send",
     "email": "Email",
@@ -204,8 +192,7 @@
     "i-a-member": "I`m a member",
     "sign-in-now": "Sign in now"
   },
-  "register":
-  {
+  "register": {
     "register": "Register New",
     "fullName": "Full Name",
     "fullName-required": "Full Name is required",
@@ -222,39 +209,50 @@
     "i-a-member": "I`m a member",
     "sign-in-now": "Sign in now"
   },
-  "verification":
-  {
+  "verification": {
     "verification": "Verification",
     "otp": "OTP",
     "otp-required": "OTP is Required",
     "please": "Please enter a valid verification code that was sent to your email",
     "resend": "Resend",
-    "send":"Check the verificationer code",
+    "send": "Check the verificationer code",
     "i-a-member": "I`m a member",
     "sign-in-now": "Sign in now"
   },
-  "terms":
-  {
-    "terms":"Terms And Conditions",
-    "home":"Back Home"
+  "terms": {
+    "terms": "Terms And Conditions",
+    "home": "Back Home"
   },
-  "policy":
-  {
-    "policy":"Privacy Policy",
-    "home":"Back Home"
+  "policy": {
+    "policy": "Privacy Policy",
+    "home": "Back Home"
   },
-  "about":
-  {
-    "about":"About us",
-    "home":"Back Home"
+  "about": {
+    "about": "About us",
+    "home": "Back Home"
   },
-  "contact":
-  {
-    "contact":"Contact Us",
-    "name":"Full Name",
-    "phone":"Phone Number",
-    "message":"Message",
-    "textarea":"Enter your message.....",
-    "send":"Send"
+  "contact": {
+    "contact": "Contact Us",
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "address": "Address",
+    "subject": "Subject",
+    "message": "Message",
+    "textarea": "Enter your message.....",
+    "send": "Send"
+  },
+  "footer": {
+    "time": "time",
+    "zone": "Zone",
+    "get": "Get connected with us on social networks",
+    "title": "Lorem ipsum, dolor sit amet consectetur adipisicing elit",
+    "products": "Products",
+    "links": "Useful Links",
+    "settings": "Settings",
+    "orders": "Orders",
+    "contact": "Contact",
+    "copyright": "Copyright"
+
   }
 }

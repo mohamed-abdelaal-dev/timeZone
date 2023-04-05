@@ -108,6 +108,7 @@ import { ReviewComponent } from './shared/components/review/review.component';
 
 // search
 import { Ng2SearchPipeModule } from 'ng2-search-filter';
+
 import { SettingsComponent } from './components/settings/settings.component';
 import { ContactUsComponent } from './components/contact-us/contact-us.component';
 import { TermsConditionsComponent } from './components/terms-conditions/terms-conditions.component';

@@ -9,12 +9,8 @@ import { FormControl, FormGroup, Validators } from '@angular/forms';
 export class ContactUsComponent {
   contactForm = new FormGroup({
     name: new FormControl('', [Validators.required, Validators.minLength(3)]),
-    phone: new FormControl('', [
-      Validators.required,
-      Validators.pattern('[0-9]+'),
-      Validators.minLength(10),
-      Validators.maxLength(11),
-    ]),
+    email: new FormControl('', [Validators.required, Validators.email]),
+    subject: new FormControl(''),
     message: new FormControl('', Validators.required),
   });
 
@@ -22,8 +18,12 @@ export class ContactUsComponent {
     return this.contactForm.get('name');
   }
 
-  get phone() {
-    return this.contactForm.get('phone');
+  get email() {
+    return this.contactForm.get('email');
+  }
+
+  get subject() {
+    return this.contactForm.get('subject');
   }
 
   get message() {
@@ -33,7 +33,8 @@ export class ContactUsComponent {
   sendMessage() {
     let model = {
       name: this.contactForm.controls.name.value,
-      phone: this.contactForm.controls.phone.value,
+      email: this.contactForm.controls.email.value,
+      subject: this.contactForm.controls.subject.value,
       message: this.contactForm.controls.message.value,
     };
 

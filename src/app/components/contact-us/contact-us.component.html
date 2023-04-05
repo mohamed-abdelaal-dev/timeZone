@@ -1,4 +1,94 @@
-<section class="my-5">
+<section class="ftco-section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-12">
+        <div class="wrapper">
+          <div class="row mb-5">
+            <div class="col-md-4">
+              <div class="dbox w-100 text-center shadow-sm">
+                <div class="icon d-flex align-items-center justify-content-center">
+                  <span class="fa fa-location-dot"></span>
+                </div>
+                <div class="text">
+                  <p style="color: var(--main-color);"><span style="color: var(--main-color-mode);">{{'contact.address' | translate}}:</span> 198 West 21th Street</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="dbox w-100 text-center">
+                <div class="icon d-flex align-items-center justify-content-center">
+                  <span class="fa fa-phone"></span>
+                </div>
+                <div class="text">
+                  <p><span>{{'contact.phone' | translate}}:</span> <a href="tel://1234567920" class="text-decoration-none">+ 1235 2355 98</a></p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="dbox w-100 text-center">
+                <div class="icon d-flex align-items-center justify-content-center">
+                  <span class="fa fa-paper-plane"></span>
+                </div>
+                <div class="text">
+                  <p><span>{{'contact.email' | translate}}:</span> <a href="mailto:info@yoursite.com" class="text-decoration-none">info@yoursite.com</a></p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="row no-gutters shadow-sm"
+          style="border: 1px solid var(--main-card-mode);">
+            <div class="col-md-7 p-0">
+              <div class="contact-wrap w-100 p-md-5 p-4">
+                <h3 class="text-center mb-4">{{'contact.contact' | translate}}</h3>
+                <form [formGroup]="contactForm" id="contactForm" name="contactForm" class="contactForm">
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label class="label" for="name">{{'contact.name' | translate}} <span class="required">*</span></label>
+                        <input type="text" class="form-control" formControlName="name" name="name" id="name" [placeholder]="'contact.name' | translate">
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label class="label" for="email">{{'contact.email' | translate}} <span class="required">*</span></label>
+                        <input type="email" class="form-control" formControlName="email" name="email" id="email" [placeholder]="'contact.email' | translate">
+                      </div>
+                    </div>
+                    <div class="col-md-12">
+                      <div class="form-group">
+                        <label class="label" for="subject">{{'contact.subject' | translate}}</label>
+                        <input type="text" class="form-control" formControlName="subject" name="subject" id="subject" [placeholder]="'contact.subject' | translate">
+                      </div>
+                    </div>
+                    <div class="col-md-12">
+                      <div class="form-group">
+                        <label class="label" for="#">{{'contact.message' | translate}} <span class="required">*</span></label>
+                        <textarea name="message" class="form-control" formControlName="message" id="message" cols="30" rows="4" [placeholder]="'contact.message' | translate"></textarea>
+                      </div>
+                    </div>
+                    <div class="col-md-12 mt-4">
+                      <div class="form-group text-center">
+                        <button class="btn btn-primary w-25" [disabled]="contactForm.invalid" (click)="sendMessage()">{{'contact.send' | translate}}</button>
+                      </div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <div class="col-md-5 d-flex align-items-stretch images">
+                <img src="https://colorlib.com/etc/cf/ContactFrom_v12/images/img-01.png" class="w-100" alt=""
+                height="470">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- <section class="my-5">
   <div class="container">
     <div class="row justify-content-center align-items-center">
       <div class="contact shadow col-xl-6 col-lg-6 col-md-12 col-sm-12" data-aos="fade-down" data-aos-duration="800">
@@ -33,4 +123,4 @@
       </div>
     </div>
   </div>
-</section>
+</section> -->

@@ -112,6 +112,7 @@ import { SettingsComponent } from './components/settings/settings.component';
 import { ContactUsComponent } from './components/contact-us/contact-us.component';
 import { TermsConditionsComponent } from './components/terms-conditions/terms-conditions.component';
 import { AboutUsComponent } from './components/about-us/about-us.component';
+import { ThemesComponent } from './shared/components/themes/themes.component';
 
 
 @NgModule({
@@ -146,7 +147,8 @@ import { AboutUsComponent } from './components/about-us/about-us.component';
     SettingsComponent,
     ContactUsComponent,
     TermsConditionsComponent,
-    AboutUsComponent
+    AboutUsComponent,
+    ThemesComponent
   ],
   imports: [
     BrowserModule,

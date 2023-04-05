@@ -8,7 +8,7 @@
     position: relative;
     max-width: 630px;
     width: 100%;
-    background-color: #fff;
+    background-color: var(--main-card-mode);
     border-radius: 10px;
     box-shadow: var(--main-shadow);
 
@@ -45,8 +45,10 @@
           border: none;
           outline: none;
           font-size: 16px;
+          background-color: var(--main-card-mode);
+          color: var(--main-color-mode);
           border-top: 2px solid transparent;
-          border-bottom: 2px solid #ccc;
+          border-bottom: 2px solid var(--main-border-mode);
           transition: var(--main-transition);
 
           &:is(:focus, :valid) {
@@ -101,6 +103,10 @@
             cursor: pointer;
             margin: 0 8px 0 5px;
           }
+
+          label {
+            color: var(--main-color-mode);
+          }
         }
       }
 
@@ -136,6 +142,10 @@
       .login-signup {
         margin-top: 30px;
         text-align: center;
+
+        span {
+          color: var(--main-color-mode);
+        }
       }
     }
   }

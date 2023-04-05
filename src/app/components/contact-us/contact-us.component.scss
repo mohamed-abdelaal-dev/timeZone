@@ -2,6 +2,7 @@
   padding: 30px 40px;
   overflow: hidden;
   border-radius: 10px;
+  background-color: var(--main-card-mode);
 }
 
 label {
@@ -11,6 +12,11 @@ label {
 .input-group {
   display: block;
   margin-bottom: 10px;
+
+  input,textarea {
+    background-color: var(--main-card-mode);
+    color: var(--main-color-mode);
+  }
 }
 
 .text {

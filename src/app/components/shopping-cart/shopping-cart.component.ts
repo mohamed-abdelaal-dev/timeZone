@@ -9,6 +9,7 @@ import { Component, OnInit } from '@angular/core';
 })
 export class ShoppingCartComponent implements OnInit {
   count = 2;
+  theme = 'dark';
 
   cartShopping = [
     {
@@ -99,7 +100,12 @@ export class ShoppingCartComponent implements OnInit {
     // })
   }
 
-  constructor() {}
+  constructor() {
 
-  ngOnInit(): void {}
+  }
+
+
+  ngOnInit(): void {
+
+  }
 }

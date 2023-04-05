@@ -1,5 +1,9 @@
 section {
+  color: var(--main-color-mode);
+  background-color: var(--main-bg-mode);
   table {
+    color: var(--main-color-mode);
+    // background-color: var(--main-bg-mode);
     tbody {
       tr {
         td {
@@ -17,5 +21,9 @@ section {
         }
       }
     }
+  }
+  .box {
+    background-color: var(--main-card-mode);
+
   }
 }

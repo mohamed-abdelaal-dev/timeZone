@@ -15,13 +15,14 @@ section {
 
   .price {
     font-size: 24px;
+
     .offersNum {
       background-color: var(--main-offers);
       color: #fff;
       // width: 45px;
       // height: 45px;
       border-radius: 50%;
-      font-size: 20px;
+      font-size: 13px;
       padding: 9px 4px;
 
     }
@@ -34,8 +35,8 @@ section {
       button {
         position: relative;
         // padding: 0 15px;
-        background: #000;
-        color: #fff;
+        color: var(--main-card-mode);
+        background-color: var(--main-color-mode);
         font-size: 25px;
         font-weight: 500;
         width: 50px;
@@ -44,12 +45,14 @@ section {
         margin: 0 5px;
         outline: none;
         border: none;
-        border: 1px solid #eee;
+        border: 1px solid var(--main-card-mode);
         cursor: pointer;
         transition: var(--main-transition);
 
+
         &:hover::after {
-          border: 2px solid #000;
+          // border: 2px solid var(--main-bg-mode);
+          border: 2px solid var(--main-color-mode);
         }
 
         &::after {
@@ -61,7 +64,7 @@ section {
           right: -5px;
           border-radius: 50%;
           transition: var(--main-transition);
-          border: 2px solid #eee;
+          border: 2px solid var(--main-card-mode);
         }
 
       }
@@ -71,9 +74,12 @@ section {
   .count {
     display: flex;
 
-    // justify-content: center;
-    // align-items: center;
-    // padding: 24px 0;
+    .plus,
+    .minus {
+      color: var(--main-color-mode);
+      background-color: var(--main-input-mode);
+    }
+
     span {
       border: 1px solid #eee;
       font-size: 23px;
@@ -93,12 +99,6 @@ section {
     }
   }
 
-  carousel {
-    img {
-      object-fit: fill;
-    }
-  }
-
 }
 
 .active {
@@ -109,9 +109,3 @@ section {
   border: 2px solid #000;
 }
 
-rating {
-
-  .star {
-    font-size: 2.5rem;
-  }
-}

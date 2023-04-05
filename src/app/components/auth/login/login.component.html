@@ -13,7 +13,7 @@
           <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
             <input type="text" formControlName="email" class="ltr" id="" [placeholder]="'login.email' | translate" required />
             <i class='bx bx-envelope icon'></i>
-            <span class="text-danger ml-2 mt-1" *ngIf="email && email.invalid && email.touched">
+            <span class="ml-2 mt-1" *ngIf="email && email.invalid && email.touched">
               *{{ "login.email-is-required" | translate }}</span>
           </div>
           <div class="form-group" data-aos="fade-down" data-aos-duration="1100">
@@ -23,14 +23,14 @@
             <i class='bx bx-meh-alt showHidePw' (click)="showPassword = false" *ngIf="showPassword === true"></i>
             <i class='bx bx-lock-alt icon' ></i>
             <!-- <i class="fa-solid fa-lock i icon"></i> -->
-            <span class="text-danger ml-2 mt-1" *ngIf="password && password.invalid && password.touched">* {{
+            <span class="ml-2 mt-1" *ngIf="password && password.invalid && password.touched">* {{
               "login.password-is-required" | translate }}</span>
           </div>
           <div class="checkbox-text">
             <div class="checkbox-content" data-aos="fade-down" data-aos-duration="1200">
               <input type="checkbox" formControlName="checkbox" id="logCheck" />
               <label for="logCheck" class="text">{{ "login.remember-me" | translate }}</label>
-              <div class="text-danger ml-2 mt-1" *ngIf="checkbox && checkbox.invalid && checkbox.touched">
+              <div class="ml-2 mt-1" *ngIf="checkbox && checkbox.invalid && checkbox.touched">
                 * {{ "login.remember-is-required" | translate }}
               </div>
             </div>

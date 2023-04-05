@@ -8,7 +8,7 @@
     position: relative;
     max-width: 630px;
     width: 100%;
-    background-color: #fff;
+    background-color: var(--main-card-mode);
     border-radius: 10px;
     box-shadow: var(--main-shadow);
 
@@ -36,7 +36,9 @@
           outline: none;
           font-size: 16px;
           border-top: 2px solid transparent;
-          border-bottom: 2px solid #ccc;
+          border-bottom: 2px solid var(--main-border-mode);
+          background-color: var(--main-card-mode);
+          color: var(--main-color-mode);
           transition: var(--main-transition);
 
           &:is(:focus, :valid) {

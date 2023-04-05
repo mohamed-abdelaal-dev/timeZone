@@ -4,17 +4,36 @@ section {
   span {
     color: var(--main-color);
   }
+
+  .details-profile {
+    background-color: var(--main-card-mode);
+  }
 }
 
 
 .modal {
-  .modal-body {
-    form {
-      .form-group {
-        .image {
-          span {
-            top: 8px;
-            left: 8px;
+  .modal-content {
+    background-color: var(--main-card-mode);
+
+    .btn-close {
+      color: var(--main-color-mode) !important;
+    }
+
+    .modal-body {
+      form {
+        .form-group {
+
+          input,
+          .input-group-text {
+            background-color: var(--main-card-mode);
+            color: var(--main-color-mode);
+          }
+
+          .image {
+            span {
+              top: 8px;
+              left: 8px;
+            }
           }
         }
       }

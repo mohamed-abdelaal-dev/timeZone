@@ -1,5 +1,9 @@
 section {
+  // color: var(--main-color-mode);
+  // background-color: var(--main-card-mode);
   table {
+    color: var(--main-color-mode);
+    background-color: var(--main-bg-mode);
     tbody {
       tr {
         td {
@@ -20,6 +24,12 @@ section {
         justify-content: center;
         align-items: center;
         padding: 24px 0;
+
+        .plus, .minus {
+          color: var(--main-color-mode);
+          background-color: var(--main-input-mode);
+        }
+
         span {
           padding: .25rem 1rem;
           border: 1px solid #eee;
@@ -71,7 +81,9 @@ section {
       width: 60%;
       padding: 10px;
       outline: none;
-      border: 1px solid #ccc;
+      background: var(--main-card-mode);
+      color: var(--main-color-mode);
+      border: 1px solid hwb(0 92% 7%);
     }
   }
 
@@ -81,6 +93,8 @@ section {
     }
     .gift {
       cursor: pointer;
+      color: var(--main-color-mode);
+      background-color: var(--main-card-mode);
       &:hover {
         background-color: #424649 !important;
       }

@@ -1,25 +1,22 @@
 .product {
   // height: 500px;
   position: relative;
-  color: #fff;
-  background-color: #fff;
+  color: var(--main-color-mode);
+  background-color: var(--main-card-mode);
   margin: 20px 0;
   border-radius: 10px;
   overflow: hidden;
   text-align: center;
-  // border: 3px solid #fff;
   transition: var(--main-transition);
   cursor: pointer;
-  box-shadow: 1px 1px 5px #e3e3e3;
-
-  &:hover {
-    box-shadow: var(--main-shadow);
-  }
+  box-shadow: var(--main-shadow);
 
   .product-img {
+    position: relative;
     max-height: 250px;
     min-height: 250px;
     overflow: hidden;
+    background-color: #fff;
 
     img {
       max-height: 250px;
@@ -28,7 +25,7 @@
   }
 
   .size {
-    color: #000;
+    // color: #000;
     margin: 0;
     max-height: 50px;
     overflow: hidden;

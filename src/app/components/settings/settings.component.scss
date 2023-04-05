@@ -2,7 +2,8 @@ section {
 
   .content {
     margin: 15px 5px;
-    background-color: #21222b;
+    background-color: var(--main-color-mode);
+    // background-color: #21222b;
     text-align: center;
     border-radius: 0 20px;
     cursor: pointer;
@@ -11,20 +12,22 @@ section {
     .btn-sett {
       padding: 25px 5px;
       font-size: 26px;
-      color: #fff;
+      color: var(--main-card-mode);
       background: none;
       text-transform: capitalize;
       border: none;
     }
 
     &:hover {
-      background-color: #fff;
+      background-color: var(--main-card-mode);
+      // background-color: #fff;
       letter-spacing: 1px;
       box-shadow: var(--main-shadow);
     }
 
     &:hover .btn-sett {
-      color: #21222b;
+      color: var(--main-color-mode);
+      // color: #21222b;
     }
   }
 

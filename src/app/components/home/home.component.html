@@ -13,7 +13,8 @@
 
     <swiper [config]="config">
       <div class="swiper-wrapper">
-        <div class="swiper-slide" *ngFor="let image of images">
+        <div class="swiper-slide position-relative" *ngFor="let image of images">
+          <div class="over"></div>
           <img
             [src]="image"
             alt=""
@@ -41,6 +42,7 @@
         data-aos="fade-down" data-aos-duration="1000"
         *ngFor="let item of categories">
         <div class="card my-2">
+          <div class="overlay"></div>
           <img [src]="item.image" alt="" class="" style="max-height: 500px" />
           <div class="body-card">
             <button class="btn-category" routerLink="products">{{ 'home.view' | translate }}</button>

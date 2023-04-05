@@ -10,7 +10,7 @@
       <!-- Start Table -->
       <div class="col-12" style="min-height: 290px; max-height: 480px; overflow: auto;"
         data-aos="fade-down" data-aos-duration="1000">
-        <table class="table table-hover text-center mb-3">
+        <table class="table text-center mb-3">
           <thead  data-aos="fade-down" data-aos-duration="600">
             <tr>
               <th rowspan="3" scope="col">{{'cart.details' | translate}}</th>
@@ -26,16 +26,16 @@
               <td>
                 <a routerLink="/product-details"
                 class="d-flex align-items-center text-decoration-none"
-                style="color: var(--main-color);">
+                style="color: var(--main-color-mode);">
                   <img [src]="product.imageUrl" class="rounded m-2" alt="" style="height: 80px;max-height: 80px" />
                   <h5 class="title">{{product.name}}</h5>
                 </a>
               </td>
               <td>
                 <div class="count">
-                  <span class="plus bg-dark text-white" (click)="plus(product.count,product.id)">+</span>
+                  <span class="plus" (click)="plus(product.count,product.id)">+</span>
                   <p class="m-0">{{count}}</p>
-                  <span class="minus bg-dark text-white" (click)="minus(product.count)">-</span>
+                  <span class="minus" (click)="minus(product.count)">-</span>
                 </div>
               </td>
               <td><h5>{{'cart.egp' | translate}} {{product.price}}</h5></td>
@@ -98,21 +98,23 @@
         <div class="row">
 
           <div class="col-12 mt-2">
-            <p class="text-muted px-2">{{'cart.if' | translate}}</p>
+            <p class="if px-2">{{'cart.if' | translate}}</p>
           </div>
           <div class="col-xl-8 col-lg-8 col-md-8 col-sm-12 my-1">
             <form class="input-promo d-flex" [formGroup]="formPromo">
-              <input type="text" formControlName="promo" [placeholder]="'cart.coupon-code' | translate">
-              <button class="btn btn-dark w-25" (click)="addPromo()" [disabled]="formPromo.invalid">{{'cart.confirm' | translate}}</button>
+              <input type="text" class="input" formControlName="promo" [placeholder]="'cart.coupon-code' | translate">
+              <button class="btn btn-dark-mode w-25" (click)="addPromo()" [disabled]="formPromo.invalid">{{'cart.confirm' | translate}}</button>
             </form>
           </div>
 
           <div class="col-xl-4 col-lg-4 col-md-4 col-sm-12 my-1">
             <div class="checkout d-flex justify-content-end">
-              <button class="btn btn-dark w-25">{{'cart.checkout' | translate}}</button>
-              <a class="gift mx-1 text-white bg-dark rounded">
+              <button class="btn btn-dark-mode w-25">{{'cart.checkout' | translate}}</button>
+              <button class="btn btn-dark-mode mx-2" style="width: 12%;">
                 <i class='bx bx-gift'></i>
-              </a>
+              </button>
+              <!-- <a class="gift mx-1 rounded">
+              </a> -->
             </div>
           </div>
 

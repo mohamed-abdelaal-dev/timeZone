@@ -3,7 +3,8 @@
   overflow: hidden;
   z-index: 1;
   border-radius: 10px;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  background-color: var(--main-card-mode);
+  box-shadow: var(--main-shadow);
 
   .text {
     max-height: 400px;

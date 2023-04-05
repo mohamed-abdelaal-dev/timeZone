@@ -11,8 +11,8 @@ export class ContactUsComponent {
     name: new FormControl('', [Validators.required, Validators.minLength(3)]),
     phone: new FormControl('', [
       Validators.required,
-      Validators.pattern(/^-?(0|[1-9]\d*)?$/),
-      Validators.minLength(11),
+      Validators.pattern('[0-9]+'),
+      Validators.minLength(10),
       Validators.maxLength(11),
     ]),
     message: new FormControl('', Validators.required),

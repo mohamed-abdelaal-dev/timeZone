@@ -22,8 +22,12 @@ export class ProdDetailsComponent implements OnInit {
   offers: any;
   priceOffers: any;
   _priceValue = 100;
+  theme = 'dark';
 
-  constructor() {}
+  constructor() {
+
+  }
+
 
   reviewForm = new FormGroup({
     // rate: new FormControl('', Validators.required),

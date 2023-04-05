@@ -1,5 +1,23 @@
 /* You can add global styles to this file, and also import other style files */
 :root {
+  --main-bg-mode: #fcfcfc !important;
+  --main-color-mode: #000 !important;
+  --main-card-mode: #fff;
+  --main-input-mode: #eee;
+  --main-border-mode: #eee;
+  // btn dark
+  --btn-color: #fff;
+  --btn-bg: #212529;
+  --btn-border-color: #212529;
+  --btn-hover-color: #fff;
+  --btn-hover-bg: #424649;
+  // :disabled
+  --btn-disabled-color: #fff;
+  --btn-disabled-bg: #6c757d;
+  --btn-disabled-border-color: #6c757d;
+  --btn-disabled-opacity: .65;
+
+  --main-overlay: rgb(0 0 0 / 5%);
   --main-color: #FE2122;
   --main-color-hover: #ff2020;
   --main-icon: #198754;
@@ -12,11 +30,54 @@
   --main-color-rating: #fdcc0d;
   --section-background: #ececec;
   --main-color-border: #7bbde5;
-  --main-shadow: 1px 1px 5px 5px #eee;
+  // --main-shadow: 1px 1px 5px 5px #eee;
+  --main-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+}
+
+[data-theme="dark"] {
+  // --main-bg-mode: #292929 !important;
+  --main-bg-mode: #171C2A !important;
+  --main-card-mode: #2b2d3d;
+  --main-input-mode: #2b2d3d;
+  --main-border-mode: #171C2A;
+  --main-color-mode: #fff !important;
+  // btn dark
+  --btn-color: #000;
+  --btn-bg: #f8f9fa;
+  --btn-border-color: #f8f9fa;
+  --btn-hover-color: #000;
+  --btn-hover-bg: #d3d4d5;
+  // :disabled
+  --btn-disabled-color: #000;
+  --btn-disabled-bg: #f8f9fa;
+  --btn-disabled-border-color: #f8f9fa;
+  --btn-disabled-opacity: .65;
+
+  --main-overlay: rgb(0 0 0 / 15%);
+  --main-color: #FE2122;
+  --main-color-hover: #ff2020;
+  --main-icon: #198754;
+  --main-success: #198754;
+  --main-color-offers: #ff003c;
+  --main-offers: #F63E00;
+  --main-transition: all 0.4s ease;
+  --main-padding-top: 50px;
+  --main-padding-bottom: 50px;
+  --main-color-rating: #fdcc0d;
+  --section-background: #ececec;
+  --main-color-border: #7bbde5;
+  // --main-shadow: 1px 1px 5px 5px #eee;
+  --main-shadow: 0 0.125rem 0.25rem #4a4a4a !important;
+
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--main-bg-mode);
+  color: var(--main-color-mode);
 }
 
 /* width */
@@ -45,4 +106,44 @@ html {
 
 .ltr {
   direction: ltr;
+}
+
+
+.btn-dark-mode {
+  background: var(--btn-bg);
+  color: var(--btn-color);
+  border: var(--btn-border-color);
+
+  &:hover {
+    color: var(--btn-hover-color);
+    background: var(--btn-hover-bg);
+  }
+
+  &:disabled {
+    color: var(--btn-disabled-color);
+    pointer-events: none;
+    background-color: var(--btn-disabled-bg);
+    border-color: var(--btn-disabled-border-color);
+    opacity: var(--btn-disabled-opacity);
+  }
+}
+
+.btn-dark-outline-mode {
+  background: transparent;
+  color: var(--btn-bg);
+  border: 1px solid var(--btn-bg);
+
+  &:hover {
+    color: var(--btn-hover-color);
+    background: var(--btn-bg);
+  }
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--main-overlay);
 }

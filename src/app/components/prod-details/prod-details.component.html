@@ -18,12 +18,13 @@
             <span>({{prodDetails.reviews}})</span>
           </h4>
         </div>
-        <div class="details my-4 text-muted">
+        <div class="details my-4">
           <p>{{prodDetails.details}}</p>
         </div>
         <div class="price my-4">
           <h3 *ngIf="!offers">{{'productDetails.price' | translate}}: <span>{{'productDetails.egp' | translate}} {{_priceValue}}</span> </h3>
           <h3 class="offers d-flex" *ngIf="offers">{{'productDetails.price' | translate}}:
+            <span style="padding: 0 2px;"></span>
             <span class="text-muted text-decoration-line-through">{{'productDetails.egp' | translate}}{{_priceValue}}</span>
             <span style="padding: 0 2px;"></span>
             <span class="offersPrice">{{'productDetails.egp' | translate}}{{priceOffers}}</span>
@@ -40,26 +41,27 @@
         </div>
         <div class="counts">
           <div class="count my-4">
-            <span class="plus bg-dark text-white px-3 py-1" (click)="plus()">+</span>
+            <span class="plus px-3 py-1" (click)="plus()">+</span>
             <p class="m-0 px-3 py-1">{{count}}</p>
-            <span class="minus bg-dark text-white px-3 py-1" (click)="minus()">-</span>
+            <span class="minus px-3 py-1" (click)="minus()">-</span>
           </div>
         </div>
         <div class="btns d-flex justify-content-between my-4 py-2">
-          <button class="btn btn-outline-dark w-25" (click)="addToCart()">{{'productDetails.add-to-cart' |
-            translate}}</button>
-          <button class="btn btn-outline-dark w-25" routerLink="/shopping">{{'productDetails.shopping-cart' |
-            translate}}</button>
+          <button class="btn btn-dark-outline-mode w-25" (click)="addToCart()">
+          {{'productDetails.add-to-cart' | translate}}</button>
+          <button class="btn btn-dark-outline-mode w-25" routerLink="/shopping">
+          {{'productDetails.shopping-cart' | translate}}</button>
         </div>
 
       </div>
 
       <div class="reviews mt-5" data-aos="fade-down" data-aos-duration="1000">
         <div class="d-flex justify-content-between">
-          <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#addReview">{{'productDetails.add-review'
+          <button class="btn btn-dark-mode" data-bs-toggle="modal" data-bs-target="#addReview">
+          {{'productDetails.add-review'
             | translate}}</button>
           <big-title [title]="'productDetails.reviews' | translate"></big-title>
-          <button class="btn btn-dark" routerLink="/reviews">{{'productDetails.all-reviews' | translate}}</button>
+          <button class="btn btn-dark-mode" routerLink="/reviews">{{'productDetails.all-reviews' | translate}}</button>
         </div>
 
         <div class="reviews-boxs">

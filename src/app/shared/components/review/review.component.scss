@@ -1,7 +1,8 @@
 .reviews-box {
   border-radius: 0 30px;
   box-shadow: var(--main-shadow);
-  background-color: #ffffff;
+  color: var(--main-color-mode);
+  background-color: var(--main-review-mode);
   padding: 20px;
   margin: 15px;
   cursor: pointer;
@@ -35,7 +36,7 @@
       flex-direction: column;
 
       strong {
-        color: #3d3d3d;
+        // color: #3d3d3d;
         font-size: 1.1rem;
         letter-spacing: 0.5px;
       }

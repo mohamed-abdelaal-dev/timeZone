@@ -1,7 +1,11 @@
 nav {
+  background-color: var(--main-bg-mode);
+  color: var(--main-color-mode);
   font-size: 18px;
   font-weight: 500;
+  box-shadow: var(--main-shadow);
   .navbar-brand {
+    color: var(--main-color-mode);
     font-size: 26px;
     font-weight: 700;
     .logo {
@@ -27,7 +31,8 @@ nav {
       // height: 40px;
       outline: none;
       border: none;
-      background: #eee;
+      background: var(--main-input-mode);
+      color: var(--main-color-mode);
       padding: 5px 10px;
       border-radius: 30px;
       caret-color: var(--main-color-hover);

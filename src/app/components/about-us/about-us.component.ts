@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { SwiperOptions } from 'swiper';
 
 @Component({
   selector: 'app-about-us',
@@ -6,7 +7,50 @@ import { Component } from '@angular/core';
   styleUrls: ['./about-us.component.scss'],
 })
 export class AboutUsComponent {
-  about = 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt, alias quaerat explicabo voluptatem reiciendis sequi repudiandae labore ipsam, dolorum soluta quod fugit aliquid natus harum. Distinctio magni qui culpa voluptas deserunt suscipit doloribus aspernatur atque eveniet commodi dolores assumenda, dolor iste doloremque accusamus, necessitatibus mollitia consectetur rem voluptates eum! Odio quidem, ex, omnis deserunt explicabo tenetur fugiat nisi dignissimos ratione aliquid facere odit impedit. At quas pariatur ipsam nobis, accusantium sit delectus nesciunt! Possimus sapiente nihil dignissimos, voluptatum, rerum debitis odio facere, repudiandae animi harum molestias hic quis. Ipsum quos aperiam doloremque deserunt vel quam quas autem maxime quisquam et nobis adipisci ratione voluptatum dolores consequatur eum, laborum reiciendis. In, unde consequuntur! Qui ratione ipsa debitis veniam sint laboriosam optio ducimus blanditiis sapiente deserunt minima ullam saepe maiores rem, voluptate recusandae quis pariatur cupiditate officiis aspernatur? Cumque, rerum aliquam perspiciatis sit dolores atque culpa provident distinctio praesentium quaerat maxime beatae ducimus iste cum, perferendis suscipit? Quam, sunt! Molestiae, quibusdam, accusantium quaerat quod impedit, deleniti dicta sint ratione veritatis vel nesciunt asperiores. Quae mollitia adipisci fugiat sint provident temporibus eius ullam voluptas dolore nostrum aperiam tempore eaque velit corporis ad iusto consectetur, voluptatem esse debitis ut quisquam, molestias facilis rerum cum? Suscipit quas temporibus commodi nihil dignissimos quis iusto, impedit sed minima magnam consequuntur ratione odio dolore provident numquam dolorem reiciendis quidem labore in id. Voluptates hic minima nemo mollitia repellendus aperiam, eum aspernatur assumenda necessitatibus nihil quam at impedit, atque corrupti, autem quasi neque rerum voluptas tenetur cumque doloribus? Commodi, distinctio eius obcaecati quibusdam culpa odit placeat, pariatur molestiae nulla officia sit autem soluta vel esse quo, accusantium totam? Praesentium earum eligendi rerum! Assumenda, nobis? Voluptas dolore rerum ducimus nam fugit necessitatibus. Laborum dolorum cupiditate amet. Non deleniti ducimus eum quia facere praesentium deserunt tenetur sunt modi id? Quidem, numquam.';
 
+    // Carousel
+  images: any = [
+    'https://img.freepik.com/free-vector/abstract-colorful-floral-shape-with-logo_1035-8982.jpg',
+    'https://img.freepik.com/free-vector/bird-colorful-logo-gradient-vector_343694-1365.jpg',
+    'https://img.freepik.com/free-vector/abstract-colorful-floral-shape-with-logo_1035-8982.jpg',
+    'https://img.freepik.com/free-vector/bird-colorful-logo-gradient-vector_343694-1365.jpg',
+    'https://img.freepik.com/free-vector/abstract-colorful-floral-shape-with-logo_1035-8982.jpg',
+    'https://img.freepik.com/free-vector/bird-colorful-logo-gradient-vector_343694-1365.jpg',
+    'https://img.freepik.com/free-vector/abstract-colorful-floral-shape-with-logo_1035-8982.jpg',
+    'https://img.freepik.com/free-vector/bird-colorful-logo-gradient-vector_343694-1365.jpg',
+  ];
+  config: SwiperOptions = {
+    pagination: { el: '.swiper-pagination', clickable: true },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    spaceBetween: 30,
+    autoplay: true,
+    breakpoints: {
+      // when window width is >= 320px
+      320: {
+        slidesPerView: 2,
+        spaceBetween: 20
+      },
+      // when window width is >= 480px
+      480: {
+        slidesPerView: 3,
+        spaceBetween: 30
+      },
+      // when window width is >= 640px
+      640: {
+        slidesPerView: 4,
+        spaceBetween: 40
+      },
+      // when window width is >= 760px
+      760: {
+        slidesPerView: 5,
+        spaceBetween: 50
+      }
+    },
+    speed: 1000,
+  };
+  constructor() { }
 
 }

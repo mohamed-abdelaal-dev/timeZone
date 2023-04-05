@@ -26,7 +26,7 @@ export class VerificationComponent implements OnInit {
 
   verificationCode() {
     // this.PostOtp();
-    this.router.navigate(['login']);
+    this.router.navigate(['/login']);
   }
 
   PostOtp() {

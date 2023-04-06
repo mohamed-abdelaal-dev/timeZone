@@ -92,7 +92,7 @@
     "another-phone": "Another phone",
     "another-address": "Another address",
     "if": "if you have promotion code, please enter it here:",
-    "coupon-code": "Please enter promo code",
+    "coupon-code": "Please enter coupon code",
     "confirm": "Confirm",
     "I-agree": "I agree with the terms and conditions.",
     "checkout": "Checkout"
@@ -123,6 +123,10 @@
     "credit-card": "Credit card",
     "paypal": "Paypal",
     "your-cart": "Your cart",
+    "coupon": "Coupon code",
+    "confirm": "Confirm",
+    "egp": "EGP",
+    "total": "Total",
     "continue": "Continue to checkout"
 
   },

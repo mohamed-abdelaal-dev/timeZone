@@ -13,46 +13,43 @@
             <span>{{'checkout.your-cart' | translate}}</span>
             <span class="badge bg-secondary">3</span>
           </h4>
-          <ul class="list-group mb-3">
+          <ul class="list-group mb-3 p-0">
             <li class="list-group-item d-flex justify-content-between lh-condensed">
               <div>
                 <h6 class="my-0">Product name</h6>
-                <small class="muted-mode">Brief description</small>
               </div>
-              <span class="muted-mode">$12</span>
+              <span class="muted-mode">{{'checkout.egp' | translate}} 12</span>
             </li>
             <li class="list-group-item d-flex justify-content-between lh-condensed">
               <div>
                 <h6 class="my-0">Second product</h6>
-                <small class="muted-mode">Brief description</small>
               </div>
-              <span class="muted-mode">$8</span>
+              <span class="muted-mode">{{'checkout.egp' | translate}} 8</span>
             </li>
             <li class="list-group-item d-flex justify-content-between lh-condensed">
               <div>
                 <h6 class="my-0">Third item</h6>
-                <small class="muted-mode">Brief description</small>
               </div>
-              <span class="muted-mode">$5</span>
+              <span class="muted-mode">{{'checkout.egp' | translate}} 5</span>
             </li>
             <li class="list-group-item d-flex justify-content-between">
               <div class="text-success">
-                <h6 class="my-0">Promo code</h6>
-                <small>EXAMPLECODE</small>
+                <h6 class="my-0">{{'checkout.coupon' | translate}}</h6>
+                <small>{{textCoupon}}</small>
               </div>
-              <span class="text-success">-$5</span>
+              <span class="text-success">{{'checkout.egp' | translate}} -5</span>
             </li>
             <li class="list-group-item d-flex justify-content-between">
-              <span>Total (USD)</span>
-              <strong>$20</strong>
+              <span>{{'checkout.total' | translate}} ({{'checkout.egp' | translate}})</span>
+              <strong>{{'checkout.egp' | translate}} 20</strong>
             </li>
           </ul>
 
-          <form class="card p-2 card-mode">
+          <form class="card p-2 card-mode" [formGroup]="couponForm" (ngSubmit)="checkCoupon()">
             <div class="input-group">
-              <input type="text" class="form-control input-mode" placeholder="Promo code">
+              <input type="text" class="form-control input-mode" formControlName="coupon" [placeholder]="'checkout.coupon' | translate">
               <div class="input-group-append">
-                <button type="submit" class="btn btn-dark-mode">Redeem</button>
+                <button type="button" class="btn btn-dark-mode rounded-0 h-100" (click)="checkCoupon()" [disabled]="couponForm.invalid">{{'checkout.confirm' | translate}}</button>
               </div>
             </div>
           </form>
@@ -64,18 +61,18 @@
         <div class="box">
           <h4 class="mb-3">{{'checkout.order-address' | translate}}</h4>
 
-          <form >
+          <form [formGroup]="checkoutForm">
             <div class="row">
               <div class="col-md-6 mb-3">
                 <label class="form-label" for="firstName">{{'checkout.first-name' | translate}}</label>
-                <input type="text" class="form-control input-mode" id="firstName" [placeholder]="'checkout.first-name' | translate">
+                <input type="text" class="form-control input-mode" formControlName="firstName" id="firstName" [placeholder]="'checkout.first-name' | translate">
                 <div class="invalid-feedback">
                   {{'checkout.first-required' | translate}}
                 </div>
               </div>
               <div class="col-md-6 mb-3">
                 <label class="form-label" for="lastName">{{'checkout.last-name' | translate}}</label>
-                <input type="text" class="form-control input-mode" id="lastName" [placeholder]="'checkout.last-name' | translate">
+                <input type="text" class="form-control input-mode" formControlName="lastName" id="lastName" [placeholder]="'checkout.last-name' | translate">
                 <div class="invalid-feedback">
                   {{'checkout.last-required' | translate}}
                 </div>
@@ -84,7 +81,7 @@
 
             <div class="mb-3">
               <label class="form-label" for="phone">{{'checkout.phone' | translate}}</label>
-              <input type="tel" class="form-control input-mode" id="phone" [placeholder]="'checkout.phone' | translate">
+              <input type="tel" class="form-control input-mode" formControlName="phone" id="phone" [placeholder]="'checkout.phone' | translate">
               <div class="invalid-feedback">
                 {{'checkout.phone-required' | translate}}
               </div>
@@ -92,7 +89,7 @@
 
             <div class="mb-3">
               <label class="form-label" for="email">{{'checkout.email' | translate}} <span class="muted-mode">{{'checkout.optional' | translate}}</span></label>
-              <input type="email" class="form-control input-mode" id="email" [placeholder]="'checkout.email' | translate">
+              <input type="email" class="form-control input-mode" formControlName="email" id="email" [placeholder]="'checkout.email' | translate">
               <div class="invalid-feedback">
                 {{'checkout.email-required' | translate}}
               </div>
@@ -100,7 +97,7 @@
 
             <div class="mb-3">
               <label class="form-label" for="address">{{'checkout.address' | translate}}</label>
-              <input type="text" class="form-control input-mode" id="address" placeholder="1234 Main St">
+              <input type="text" class="form-control input-mode" formControlName="address" id="address" placeholder="1234 Main St">
               <div class="invalid-feedback">
                 {{'checkout.address-required' | translate}}
               </div>
@@ -108,33 +105,33 @@
 
             <div class="mb-3">
               <label class="form-label" for="address2">{{'checkout.address' | translate}} 2 <span class="muted-mode">{{'checkout.optional' | translate}}</span></label>
-              <input type="text" class="form-control input-mode" id="address2" placeholder="Apartment or suite">
+              <input type="text" class="form-control input-mode" formControlName="address2" id="address2" placeholder="Apartment or suite">
             </div>
 
             <div class="row">
-              <div class="col-md-5 mb-3">
+              <!-- <div class="col-md-5 mb-3">
                 <label class="form-label" for="country">{{'checkout.country' | translate}}</label>
-                <select class="form-select select-mode d-block w-100" id="country">
-                  <option value="">Choose...</option>
-                  <option>United States</option>
+                <select class="form-select select-mode d-block w-100" formControlName="country" id="country">
+                  <option value="0" selected>Country</option>
+                  <option [value]="" >Egypt</option>
                 </select>
                 <div class="invalid-feedback">
                   {{'checkout.country-required' | translate}}
                 </div>
-              </div>
-              <div class="col-md-4 mb-3">
+              </div> -->
+              <div class="col-md-6 mb-3">
                 <label class="form-label" for="city">{{'checkout.city' | translate}}</label>
-                <select class="form-select select-mode d-block w-100" id="city">
-                  <option value="">Choose...</option>
-                  <option>California</option>
+                <select class="form-select select-mode d-block w-100" formControlName="city" (change)="cityValue($event)" id="city">
+                  <option value="0" selected>City</option>
+                  <option [value]="item.city" *ngFor="let item of cityList">{{item.city}}</option>
                 </select>
                 <div class="invalid-feedback">
                   {{'checkout.city-required' | translate}}
                 </div>
               </div>
-              <div class="col-md-3 mb-3">
+              <div class="col-md-6 mb-3">
                 <label class="form-label" for="zip">{{'checkout.zip' | translate}}</label>
-                <input type="text" class="form-control input-mode" id="zip" [placeholder]="'checkout.zip' | translate">
+                <input type="text" class="form-control input-mode" formControlName="zip" id="zip" [placeholder]="'checkout.zip' | translate">
                 <div class="invalid-feedback">
                   {{'checkout.zip-required' | translate}}
                 </div>
@@ -169,7 +166,7 @@
             </div>
 
             <hr class="mb-4">
-            <button class="btn btn-success btn-lg btn-block" type="submit">{{'checkout.continue' | translate}}</button>
+            <button type="button" class="btn btn-success btn-lg btn-block" [disabled]="checkoutForm.invalid" (click)="checkout()">{{'checkout.continue' | translate}}</button>
           </form>
 
         </div>

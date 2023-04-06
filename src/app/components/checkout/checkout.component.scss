@@ -8,5 +8,17 @@ section {
       color: var(--main-color-mode);
       background: var(--main-card-mode);
     }
+    input {
+
+      &.ng-invalid.ng-touched {
+        border: 2px solid var(--main-color) !important;
+      }
+    }
+    select {
+
+      &.ng-invalid.ng-touched {
+        border: 2px solid var(--main-color) !important;
+      }
+    }
   }
 }

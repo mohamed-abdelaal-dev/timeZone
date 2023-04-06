@@ -3,7 +3,7 @@
     <div class="row">
 
       <div class="col-12 my-5" data-aos="fade-down" data-aos-duration="1000">
-          <big-title [title]="'checkout.checkout' | translate"></big-title>
+        <big-title [title]="'checkout.checkout' | translate"></big-title>
       </div>
 
       <div class="col-md-4 order-md-2 mb-4" data-aos="fade-down" data-aos-duration="1000">
@@ -47,9 +47,11 @@
 
           <form class="card p-2 card-mode" [formGroup]="couponForm" (ngSubmit)="checkCoupon()">
             <div class="input-group">
-              <input type="text" class="form-control input-mode" formControlName="coupon" [placeholder]="'checkout.coupon' | translate">
+              <input type="text" class="form-control input-mode" formControlName="coupon"
+                [placeholder]="'checkout.coupon' | translate">
               <div class="input-group-append">
-                <button type="button" class="btn btn-dark-mode rounded-0 h-100" (click)="checkCoupon()" [disabled]="couponForm.invalid">{{'checkout.confirm' | translate}}</button>
+                <button type="button" class="btn btn-dark-mode rounded-0 h-100" (click)="checkCoupon()"
+                  [disabled]="couponForm.invalid">{{'checkout.confirm' | translate}}</button>
               </div>
             </div>
           </form>
@@ -64,48 +66,54 @@
           <form [formGroup]="checkoutForm">
             <div class="row">
               <div class="col-md-6 mb-3">
-                <label class="form-label" for="firstName">{{'checkout.first-name' | translate}}</label>
-                <input type="text" class="form-control input-mode" formControlName="firstName" id="firstName" [placeholder]="'checkout.first-name' | translate">
-                <div class="invalid-feedback">
+                <label class="form-label" for="firstName">{{'checkout.first-name' | translate}}<span class="required">*</span></label>
+                <input type="text" class="form-control input-mode" formControlName="firstName" id="firstName"
+                  [placeholder]="'checkout.first-name' | translate" required>
+                <span class="input-required" *ngIf="firstName && firstName.invalid && firstName.touched">
                   {{'checkout.first-required' | translate}}
-                </div>
+                </span>
               </div>
               <div class="col-md-6 mb-3">
-                <label class="form-label" for="lastName">{{'checkout.last-name' | translate}}</label>
-                <input type="text" class="form-control input-mode" formControlName="lastName" id="lastName" [placeholder]="'checkout.last-name' | translate">
-                <div class="invalid-feedback">
+                <label class="form-label" for="lastName">{{'checkout.last-name' | translate}}<span class="required">*</span></label>
+                <input type="text" class="form-control input-mode" formControlName="lastName" id="lastName"
+                  [placeholder]="'checkout.last-name' | translate">
+                <span class="input-required" *ngIf="lastName && lastName.invalid && lastName.touched">
                   {{'checkout.last-required' | translate}}
-                </div>
+                </span>
               </div>
             </div>
 
             <div class="mb-3">
-              <label class="form-label" for="phone">{{'checkout.phone' | translate}}</label>
-              <input type="tel" class="form-control input-mode" formControlName="phone" id="phone" [placeholder]="'checkout.phone' | translate">
-              <div class="invalid-feedback">
+              <label class="form-label" for="phone">{{'checkout.phone' | translate}}<span class="required">*</span></label>
+              <input type="tel" class="form-control input-mode" formControlName="phone" id="phone"
+                [placeholder]="'checkout.phone' | translate">
+              <span class="input-required" *ngIf="phone && phone.invalid && phone.touched">
                 {{'checkout.phone-required' | translate}}
-              </div>
+              </span>
             </div>
 
             <div class="mb-3">
-              <label class="form-label" for="email">{{'checkout.email' | translate}} <span class="muted-mode">{{'checkout.optional' | translate}}</span></label>
-              <input type="email" class="form-control input-mode" formControlName="email" id="email" [placeholder]="'checkout.email' | translate">
-              <div class="invalid-feedback">
+              <label class="form-label" for="email">{{'checkout.email' | translate}}</label>
+              <input type="email" class="form-control input-mode" formControlName="email" id="email"
+                [placeholder]="'checkout.email' | translate">
+              <span class="input-required" *ngIf="email && email.invalid && email.touched">
                 {{'checkout.email-required' | translate}}
-              </div>
+              </span>
             </div>
 
             <div class="mb-3">
-              <label class="form-label" for="address">{{'checkout.address' | translate}}</label>
-              <input type="text" class="form-control input-mode" formControlName="address" id="address" placeholder="1234 Main St">
-              <div class="invalid-feedback">
+              <label class="form-label" for="address">{{'checkout.address' | translate}}<span class="required">*</span></label>
+              <input type="text" class="form-control input-mode" formControlName="address" id="address"
+                placeholder="1234 Main St">
+              <span class="input-required" *ngIf="address && address.invalid && address.touched">
                 {{'checkout.address-required' | translate}}
-              </div>
+              </span>
             </div>
 
             <div class="mb-3">
-              <label class="form-label" for="address2">{{'checkout.address' | translate}} 2 <span class="muted-mode">{{'checkout.optional' | translate}}</span></label>
-              <input type="text" class="form-control input-mode" formControlName="address2" id="address2" placeholder="Apartment or suite">
+              <label class="form-label" for="address2">{{'checkout.address' | translate}} 2</label>
+              <input type="text" class="form-control input-mode" formControlName="address2" id="address2"
+                placeholder="Apartment or suite">
             </div>
 
             <div class="row">
@@ -115,26 +123,28 @@
                   <option value="0" selected>Country</option>
                   <option [value]="" >Egypt</option>
                 </select>
-                <div class="invalid-feedback">
+                <span class="input-required" *ngIf="checkbox && checkbox.invalid && checkbox.touched">
                   {{'checkout.country-required' | translate}}
-                </div>
+                </span>
               </div> -->
               <div class="col-md-6 mb-3">
-                <label class="form-label" for="city">{{'checkout.city' | translate}}</label>
-                <select class="form-select select-mode d-block w-100" formControlName="city" (change)="cityValue($event)" id="city">
-                  <option value="0" selected>City</option>
-                  <option [value]="item.city" *ngFor="let item of cityList">{{item.city}}</option>
+                <label class="form-label" for="city">{{'checkout.city' | translate}}<span class="required">*</span></label>
+                <select class="form-select select-mode d-block w-100" formControlName="city"
+                  (change)="cityValue($event)" id="city">
+                  <!-- <option value="0">City</option> -->
+                  <option [value]="item.city" [selected]="item.city[0]" *ngFor="let item of cityList">{{item.city}}</option>
                 </select>
-                <div class="invalid-feedback">
+                <span class="input-required" *ngIf="city && city.invalid && city.touched">
                   {{'checkout.city-required' | translate}}
-                </div>
+                </span>
               </div>
               <div class="col-md-6 mb-3">
                 <label class="form-label" for="zip">{{'checkout.zip' | translate}}</label>
-                <input type="text" class="form-control input-mode" formControlName="zip" id="zip" [placeholder]="'checkout.zip' | translate">
-                <div class="invalid-feedback">
+                <input type="text" class="form-control input-mode" formControlName="zip" id="zip"
+                  [placeholder]="'checkout.zip' | translate">
+                <span class="input-required" *ngIf="zip && zip.invalid && zip.touched">
                   {{'checkout.zip-required' | translate}}
-                </div>
+                </span>
               </div>
             </div>
             <!-- <hr class="mb-4">
@@ -157,16 +167,19 @@
               </div>
               <div class="form-check">
                 <input id="credit" name="paymentMethod" type="radio" class="form-check-input" disabled>
-                <label class="form-label" class="form-check-label" for="credit">{{'checkout.credit-card' | translate}}</label>
+                <label class="form-label" class="form-check-label" for="credit">{{'checkout.credit-card' |
+                  translate}}</label>
               </div>
               <div class="form-check">
                 <input id="paypal" name="paymentMethod" type="radio" class="form-check-input" disabled>
-                <label class="form-label" class="form-check-label" for="paypal">{{'checkout.paypal' | translate}}</label>
+                <label class="form-label" class="form-check-label" for="paypal">{{'checkout.paypal' |
+                  translate}}</label>
               </div>
             </div>
 
             <hr class="mb-4">
-            <button type="button" class="btn btn-success btn-lg btn-block" [disabled]="checkoutForm.invalid" (click)="checkout()">{{'checkout.continue' | translate}}</button>
+            <button type="button" class="btn btn-success btn-lg btn-block" [disabled]="checkoutForm.invalid"
+              (click)="checkout()">{{'checkout.continue' | translate}}</button>
           </form>
 
         </div>

@@ -21,8 +21,8 @@ export class CheckoutComponent {
   }
 
   checkoutForm = new FormGroup({
-    firstName: new FormControl('', Validators.required),
-    lastName: new FormControl('', Validators.required),
+    firstName: new FormControl('', [Validators.required, Validators.minLength(3)]),
+    lastName: new FormControl('', [Validators.required, Validators.minLength(3)]),
     phone: new FormControl('', [
       Validators.required,
       Validators.pattern('[0-9]+'),

@@ -24,6 +24,7 @@ import { SettingsComponent } from './components/settings/settings.component';
 import { TermsConditionsComponent } from './components/terms-conditions/terms-conditions.component';
 import { AboutUsComponent } from './components/about-us/about-us.component';
 import { ContactUsComponent } from './components/contact-us/contact-us.component';
+import { CheckoutComponent } from './components/checkout/checkout.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent },
@@ -34,8 +35,9 @@ const routes: Routes = [
   { path: 'settings', canActivate: [AuthGuard], component: SettingsComponent },
   { path: 'search', component: SearchComponent },
   { path: 'favorite', canActivate: [AuthGuard], component: FavoriteComponent },
-  { path: 'shop', component: ShopComponent },
+  // { path: 'shop', component: ShopComponent },
   { path: 'shopping', canActivate: [AuthGuard], component: ShoppingCartComponent },
+  { path: 'checkout', canActivate: [AuthGuard], component: CheckoutComponent },
   { path: 'categories', component: CategoriesComponent },
   { path: 'product-details', component: ProdDetailsComponent },
   { path: 'products', component: ProductsComponent },

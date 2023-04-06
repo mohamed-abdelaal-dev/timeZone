@@ -8,13 +8,13 @@
         </div>
         <form action="#" [formGroup]="registerForm" (ngSubmit)="addUser()">
           <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
-            <input type="text" formControlName="fullName" class="ltr" id="" [placeholder]="'register.fullName' | translate" required />
+            <input type="text" formControlName="fullName" class="ltr" id="name" [placeholder]="'register.fullName' | translate" required />
             <i class='bx bx-user icon'></i>
             <span class="text-danger ml-2 mt-1" *ngIf="fullName && fullName.invalid && fullName.touched">
               *{{ "register.fullName-required" | translate }}</span>
           </div>
           <div class="form-group" data-aos="fade-down" data-aos-duration="1000">
-            <input type="text" formControlName="email" class="ltr" id="" [placeholder]="'register.email' | translate" required />
+            <input type="text" formControlName="email" class="ltr" id="email" [placeholder]="'register.email' | translate" required />
             <i class='bx bx-envelope icon'></i>
             <span class="text-danger ml-2 mt-1" *ngIf="email && email.invalid && email.touched">
               *{{ "register.email-required" | translate }}</span>

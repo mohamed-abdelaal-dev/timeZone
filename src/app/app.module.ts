@@ -114,6 +114,7 @@ import { ContactUsComponent } from './components/contact-us/contact-us.component
 import { TermsConditionsComponent } from './components/terms-conditions/terms-conditions.component';
 import { AboutUsComponent } from './components/about-us/about-us.component';
 import { ThemesComponent } from './shared/components/themes/themes.component';
+import { CheckoutComponent } from './components/checkout/checkout.component';
 
 
 @NgModule({
@@ -149,7 +150,8 @@ import { ThemesComponent } from './shared/components/themes/themes.component';
     ContactUsComponent,
     TermsConditionsComponent,
     AboutUsComponent,
-    ThemesComponent
+    ThemesComponent,
+    CheckoutComponent
   ],
   imports: [
     BrowserModule,

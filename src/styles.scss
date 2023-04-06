@@ -141,6 +141,46 @@ body {
   }
 }
 
+.card-mode {
+  background-color: var(--main-card-mode);
+  color: var(--main-color-mode);
+}
+
+.input-mode {
+  background: var(--main-card-mode);
+  color: var(--main-color-mode);
+  border: 1px solid var(--main-border-mode);
+}
+
+.select-mode {
+  position: relative;
+  background: var(--main-card-mode);
+  color: var(--main-color-mode);
+  border: 1px solid var(--main-border-mode);
+
+  // &:after {
+  //   position: absolute;
+  //   content: "";
+  //   top: 14px;
+  //   right: 10px;
+  //   width: 0;
+  //   height: 0;
+  //   // border: 6px solid transparent;
+  //   border-width: 6px;
+  //   border-style: solid;
+  //   border-color: var(--main-input-mode) transparent transparent transparent;
+  // }
+
+  // .select-selected.select-arrow-active:after {
+  //   border-color: transparent transparent #000 transparent;
+  //   top: 7px;
+  // }
+}
+
+.muted-mode {
+  color: var(--main-i-mode);
+}
+
 .overlay {
   position: absolute;
   top: 0;

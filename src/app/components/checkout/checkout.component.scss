@@ -1,0 +1,12 @@
+section {
+
+  .box {
+    // background: var(--main-card-mode);
+    color: var(--main-color-mode);
+
+    .list-group-item {
+      color: var(--main-color-mode);
+      background: var(--main-card-mode);
+    }
+  }
+}

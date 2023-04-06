@@ -86,7 +86,7 @@ export class CheckoutComponent {
       icon: 'success',
       title: 'Product Sent Successfully',
       // showConfirmButton: false,
-      timer: 1500
+      timer: 3000
     })
 
     setTimeout(() => {
@@ -111,7 +111,7 @@ export class CheckoutComponent {
       icon: 'success',
       title: 'Coupon Sent Successfully',
       // showConfirmButton: false,
-      timer: 1000
+      timer: 1500
     })
 
 

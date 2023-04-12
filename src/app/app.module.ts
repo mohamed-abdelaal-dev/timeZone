@@ -115,6 +115,7 @@ import { TermsConditionsComponent } from './components/terms-conditions/terms-co
 import { AboutUsComponent } from './components/about-us/about-us.component';
 import { ThemesComponent } from './shared/components/themes/themes.component';
 import { CheckoutComponent } from './components/checkout/checkout.component';
+import { SummaryPipe } from './shared/pipes/summary.pipe';
 
 
 @NgModule({
@@ -151,7 +152,8 @@ import { CheckoutComponent } from './components/checkout/checkout.component';
     TermsConditionsComponent,
     AboutUsComponent,
     ThemesComponent,
-    CheckoutComponent
+    CheckoutComponent,
+    SummaryPipe
   ],
   imports: [
     BrowserModule,

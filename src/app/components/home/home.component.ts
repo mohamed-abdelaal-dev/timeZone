@@ -51,7 +51,7 @@ export class HomeComponent implements OnInit {
     {
       id: 1,
       name: 'Cake',
-      desc: 'details Lorem ipsum dolor sit amet consectetur adipisicing elit.',
+      desc: 'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non tempora doloremque soluta ab, accusamus veniam quasi. Debitis, provident voluptatem possimus consequuntur explicabo, nulla odio, unde deleniti blanditiis exercitationem nihil eos harum voluptatibus dolore neque quidem animi iure veritatis natus doloremque optio earum numquam doloribus ipsum! Dolore voluptate quisquam quas omnis facere consequuntur hic minima aperiam dolor cum similique sunt nisi ut quia eum delectus, magni repellat veritatis adipisci earum vitae officia! Tempore, earum quia est velit temporibus, esse deleniti incidunt sed maxime officiis non ut enim iste, tenetur qui sint quis? Consequatur quisquam velit, aut ab beatae ad asperiores architecto est obcaecati tempore aliquid quam. Mollitia veniam ea labore dolorem aliquid ullam sed architecto reiciendis, ipsam soluta obcaecati dolore unde minima incidunt. Voluptates explicabo sunt accusamus perspiciatis aliquid reiciendis qui, veritatis optio laborum corporis? Repudiandae perspiciatis ad odio. Minus sint, qui ut recusandae odio culpa. Voluptates magni itaque officiis laboriosam!',
       image: 'assets/images/products/Sweets-Transparent.png',
       price: 100,
       fav: true,

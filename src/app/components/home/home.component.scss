@@ -37,10 +37,15 @@ h2 {
   .card {
     position: relative;
 
+    .overlay {
+      z-index: 1 !important;
+    }
+
     .body-card {
       position: absolute;
       left: 50%;
       bottom: 10%;
+      z-index: 3;
       transform: translateX(-50%);
 
       .btn-category {

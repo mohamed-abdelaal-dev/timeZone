@@ -1,0 +1,325 @@
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="#">
+    <!-- <img src="https://cdn0.iconfinder.com/data/icons/basic-8/97/60-512.png" class="" alt="logo" style="width: 37px;"> -->
+      {{'header.time' | translate}}<span class="logo">{{'header.zone' | translate}}</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <!-- <li class="nav-item">
+          <div class="search-box text-center">
+            <form class="position-relative w-25">
+              <input type="text" class="input-search" #search (keyup)="send(search.value)" [placeholder]="'search.search' | translate">
+            </form>
+          </div>
+        </li> -->
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['favorite']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.favorite' | translate}}</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['shopping']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.shop' | translate}}</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['orders']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.orders' | translate}}</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['search']" [routerLinkActive]="['active']">{{'header.search' | translate}}</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['settings']" [routerLinkActive]="['active']">{{'header.settings' | translate}}</a>
+        </li>
+
+      </ul>
+      <div class="icons">
+
+        <!-- <a class="nav-link" [routerLink]="['search']" [routerLinkActive]="['active']">
+          <i class='bx bx-search-alt' ></i>
+        </a> -->
+
+        <!-- <a class="nav-link" [routerLink]="['favorite']" [routerLinkActive]="['active']" *ngIf="btnLogin">
+          <i class='bx bxs-heart' ></i>
+        </a>
+
+        <a class="nav-link" [routerLink]="['shopping']" [routerLinkActive]="['active']" *ngIf="btnLogin">
+          <i class='bx bx-cart-alt'></i>
+        </a>
+
+        <a class="nav-link" [routerLink]="['orders']" [routerLinkActive]="['active']" *ngIf="btnLogin">
+          <i class='bx bxs-shopping-bags' ></i>
+        </a> -->
+
+
+        <a class="nav-icon" href="">
+          <i class='bx bxl-facebook-circle' ></i>
+        </a>
+
+        <a class="nav-icon" href="">
+          <i class='bx bxl-twitter' ></i>
+        </a>
+
+        <a class="nav-icon" href="">
+          <i class='bx bxl-instagram' ></i>
+        </a>
+
+        <!-- <a class="nav-link" href="">
+          <i class='bx bxl-linkedin' ></i>
+        </a> -->
+
+        <a class="nav-link" [routerLink]="['login']" [routerLinkActive]="['active']" *ngIf="!btnLogin">
+          <i class='bx bx-log-in' ></i>
+        </a>
+
+        <a class="nav-link" (click)="logout()" [routerLinkActive]="['active']" *ngIf="btnLogin">
+          <i class='bx bx-log-out' ></i>
+        </a>
+
+        <a class="" style="padding: .5rem;">
+          <themes></themes>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+<section>
+  <nav class="navbar navbar-expand-lg px-5">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+
+          <li class="nav-item">
+            <a class="nav-link fw-normal" [routerLink]="['blog']" [routerLinkActive]="['active']" *ngIf="btnLogin">Blog</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link fw-normal" [routerLink]="['products']" [routerLinkActive]="['active']" *ngIf="btnLogin">Populer Products</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link fw-normal" [routerLink]="['favorite']" [routerLinkActive]="['active']" *ngIf="btnLogin">Wishlist</a>
+          </li>
+
+        </ul>
+        <div class="mx-auto"></div>
+        <ul class="navbar-nav mb-2 mb-lg-0">
+
+          <li class="nav-item">
+            <a class="nav-link fw-normal" [routerLink]="['/login']" [routerLinkActive]="['active']" *ngIf="!btnLogin">Sign in</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link fw-normal" [routerLink]="['profile']" [routerLinkActive]="['active']" *ngIf="btnLogin">My Account</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link fw-normal" [routerLink]="['orders']" [routerLinkActive]="['active']" *ngIf="btnLogin">Orders</a>
+          </li>
+
+
+          <a class="" style="padding: .5rem;">
+            <themes></themes>
+          </a>
+
+          <!-- <li class="nav-item">
+            <div class="btn-group">
+              <div class="dropdown">
+                <button type="button" class="btn btn btn-light dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
+
+                  <span class="visually">Lang </span>
+                </button>
+
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </div>
+            </div>
+          </li> -->
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <nav class="navbar navbar-expand-lg px-5">
+    <div class="container-fluid">
+      <a class="navbar-brand" routerLink="#">
+        {{'header.time' | translate}}<span class="logo">{{'header.zone' | translate}}</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['favorite']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.favorite' | translate}}</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['shopping']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.shop' | translate}}</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['orders']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.orders' | translate}}</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['search']" [routerLinkActive]="['active']">{{'header.search' | translate}}</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" [routerLink]="['settings']" [routerLinkActive]="['active']">{{'header.settings' | translate}}</a>
+          </li>
+
+        </ul>
+        <div class="icons">
+
+          <a class="nav-icon position-relative mx-2" routerLink="/favorite">
+            <span class="position-absolute translate-middle badge rounded-pill bg-danger">
+              6
+              <span class="visually-hidden">unread messages</span>
+            </span>
+            <i class='bx bx-heart' ></i>
+          </a>
+
+          <a class="nav-icon position-relative" routerLink="/shopping">
+            <span class="position-absolute translate-middle badge rounded-pill bg-danger">
+              6
+              <span class="visually-hidden">unread messages</span>
+            </span>
+            <i class='bx bx-cart'></i>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </nav>
+  <nav class="navbar navbar-expand-lg px-5 bg">
+    <div class="container-fluid">
+      <!-- <a class="navbar-brand" routerLink="#">
+        {{'header.time' | translate}}<span class="logo">{{'header.zone' | translate}}</span>
+      </a> -->
+      <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button> -->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+          <li class="nav-item">
+            <form [formGroup]="searchForm" class="d-flex position-relative">
+              <input type="text" formControlName="search" class="input-search" placeholder="{{'header.search' | translate}}">
+              <button class="position-absolute" (click)="search()">
+                {{'header.search' | translate}}
+                <!-- <i class="bx bx-search-alt"></i> -->
+              </button>
+            </form>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="#">
+      {{'header.time' | translate}}<span class="logo">{{'header.zone' | translate}}</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['favorite']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.favorite' | translate}}</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['shopping']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.shop' | translate}}</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['orders']" [routerLinkActive]="['active']" *ngIf="btnLogin">{{'header.orders' | translate}}</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['search']" [routerLinkActive]="['active']">{{'header.search' | translate}}</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['settings']" [routerLinkActive]="['active']">{{'header.settings' | translate}}</a>
+        </li>
+
+      </ul>
+      <div class="icons">
+
+        <a class="nav-icon" href="">
+          <i class='bx bxl-facebook-circle' ></i>
+        </a>
+
+        <a class="nav-icon" href="">
+          <i class='bx bxl-twitter' ></i>
+        </a>
+
+        <a class="nav-icon" href="">
+          <i class='bx bxl-instagram' ></i>
+        </a>
+
+        <a class="nav-link" [routerLink]="['login']" [routerLinkActive]="['active']" *ngIf="!btnLogin">
+          <i class='bx bx-log-in' ></i>
+        </a>
+
+        <a class="nav-link" (click)="logout()" [routerLinkActive]="['active']" *ngIf="btnLogin">
+          <i class='bx bx-log-out' ></i>
+        </a>
+
+        <a class="" style="padding: .5rem;">
+          <themes></themes>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</nav> -->
+

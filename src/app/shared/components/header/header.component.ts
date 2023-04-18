@@ -3,6 +3,7 @@ import { CookieService } from 'ngx-cookie-service';
 import { DOCUMENT } from '@angular/common';
 import { Component, OnInit, ViewChild, ElementRef, Inject, HostListener } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
+import { FormControl, FormGroup } from '@angular/forms';
 
 
 @Component({
@@ -14,6 +15,14 @@ export class HeaderComponent implements OnInit {
   btnLogin = false;
   btnLang = false;
   isSticky: boolean = false;
+
+  searchForm = new FormGroup({
+    search: new FormControl('')
+  })
+
+  search() {
+    console.log(this.searchForm.controls.search.value);
+  }
 
   constructor(@Inject(DOCUMENT) private document: Document, public translate: TranslateService, private cookie:CookieService,private router:Router) {
     // translate.addLangs(['en', 'ar']);

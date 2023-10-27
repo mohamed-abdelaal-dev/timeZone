@@ -17,12 +17,12 @@ export class AuthGuard implements CanActivate {
 
   canActivate(){
     // logic
-    return false;
-    // if(this.AuthService.isUserLogin()) {
-    //   return true;
-    // }else {
-    //   return false;
-    // }
+    // return false;
+    if(this.AuthService.isUserLogin()) {
+      return true;
+    }else {
+      return false;
+    }
 
   }
 

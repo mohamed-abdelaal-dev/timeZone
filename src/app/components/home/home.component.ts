@@ -18,7 +18,6 @@ export class HomeComponent implements OnInit {
   // Carousel
   images: any = [
     'https://wallpapers.com/images/featured/bpyrqqxn43wgvser.jpg',
-    'https://expertreviews.b-cdn.net/sites/expertreviews/files/styles/er_main_wide/public/2022/01/best_birthday_cake_-_lolas_cupcakes_gluten-free_choc_fudge.png?itok=P78JouU7',
     'assets/images/carousel.jpg',
   ];
   config: SwiperOptions = {

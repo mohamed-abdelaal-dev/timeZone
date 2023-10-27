@@ -6,7 +6,7 @@
       data-aos="fade-down" data-aos-duration="1000">
         <div class="profile-image w-100 rounded-3"
         style="height: 100%;max-height: 305px; overflow: hidden;">
-          <img [src]="profile.image" alt="profile" class="w-100">
+          <img loading="lazy" [src]="profile.image" alt="profile" class="w-100">
         </div>
       </div>
 
@@ -63,7 +63,7 @@
               <span for="image" class="position-absolute translate-middle bg-dark text-white py-1 px-2 rounded-circle">
                 <i class='bx bx-edit-alt' ></i>
               </span>
-              <img  [src]="imageUrl" alt="" class="w-100 h-100 rounded-4">
+              <img loading="lazy"  [src]="imageUrl" alt="" class="w-100 h-100 rounded-4">
               <label for="image" class="position-absolute top-0 start-0 w-100 h-100"></label>
               <input type="file" class="d-none" formControlName="image" (change)="showPreview($event)"  accept="image/*" id="image">
             </div>

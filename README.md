@@ -1,27 +1,84 @@
-# Web
+# 🌍 Timezone – E-Commerce Web Application
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.1.4.
+A modern **Angular-based e-commerce application** built to demonstrate real-world frontend architecture, UI/UX best practices, and scalable component design.
 
-## Development server
+🔗 **Live Demo:** https://web-time-zone.vercel.app/
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## ✨ Overview
+**Timezone** is a fully responsive e-commerce platform that includes product browsing, cart management, authentication flows, and user-friendly shopping features.  
+The project was built as a **hands-on practical application after completing Angular learning**, focusing on clean structure, reusability, and real production-like behavior.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## 🚀 Key Features
+- 🛍️ Product listing with categories
+- 🔍 Product search functionality
+- 🛒 Shopping cart management
+- 🧾 Order flow simulation
+- 🌙 Dark / Light mode
+- 🌐 Multilingual support (Arabic & English)
+- 📱 Fully responsive UI
+- ♻️ Reusable and scalable Angular components
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+---
 
-## Running unit tests
+## 🧱 Technical Highlights
+- Modular Angular architecture
+- Clear separation of concerns (components, services, models)
+- Reactive patterns using **RxJS**
+- Centralized state handling through services
+- Clean and maintainable folder structure
+- Focus on UX, accessibility, and responsiveness
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+---
 
-## Running end-to-end tests
+## 🛠️ Tech Stack
+- **Framework:** Angular
+- **Language:** TypeScript
+- **Styling:** Bootstrap
+- **Reactive Programming:** RxJS
+- **State Handling:** Angular Services
+- **Version Control:** Git & GitHub
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+---
 
-## Further help
+## 📐 UI & UX
+- Mobile-first responsive layout
+- Clean product cards and intuitive navigation
+- Smooth user interactions
+- Accessible color contrast and layout spacing
+- Theme switching (Dark / Light)
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+---
+
+## 📂 Project Purpose
+This project was created to:
+- Apply Angular concepts in a real-world scenario
+- Practice scalable frontend architecture
+- Demonstrate UI/UX thinking beyond tutorials
+- Serve as a **public portfolio project** on GitHub
+
+---
+
+## ⚠️ Notes
+- This project is frontend-focused
+- Backend behavior is simulated where applicable
+- Designed for demonstration and portfolio purposes
+
+---
+
+## 👨‍💻 Author
+**Mohamed Abdelaal**  
+Frontend Developer | Angular Specialist  
+
+- GitHub: https://github.com/muhammadabdelaalr  
+- Portfolio: https://portfolio-tan-omega-88.vercel.app  
+- LinkedIn: https://www.linkedin.com/in/mohamed-abdelaal-4b1b7930b  
+
+---
+
+<p align="center">
+  <i>Built with Angular • Clean architecture • Portfolio-ready project</i>
+</p>

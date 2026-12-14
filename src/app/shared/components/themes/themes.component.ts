@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'themes',
   templateUrl: './themes.component.html',
   styleUrls: ['./themes.component.scss']

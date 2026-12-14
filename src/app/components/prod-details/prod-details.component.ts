@@ -9,6 +9,7 @@ import {
 import { RatingModule } from 'ngx-rating';
 
 @Component({
+  standalone: false,
   selector: 'app-prod-details',
   templateUrl: './prod-details.component.html',
   styleUrls: ['./prod-details.component.scss'],

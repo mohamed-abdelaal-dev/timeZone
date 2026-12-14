@@ -4,12 +4,13 @@ import { CookieService } from 'ngx-cookie-service';
 import { Component, OnInit, Inject } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { ToastrService } from 'ngx-toastr';
-import { SwiperOptions } from 'swiper';
+import { SwiperOptions } from 'swiper/types';
 import Swal from 'sweetalert2';
 
 /* aos animation */
 // import * as AOS from 'aos';
 @Component({
+  standalone: false,
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss'],

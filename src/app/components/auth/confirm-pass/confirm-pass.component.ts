@@ -2,6 +2,7 @@ import { FormGroup, FormControl, Validators } from '@angular/forms';
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-confirm-pass',
   templateUrl: './confirm-pass.component.html',
   styleUrls: ['./confirm-pass.component.scss']

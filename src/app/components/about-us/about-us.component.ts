@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
-import { SwiperOptions } from 'swiper';
+import { SwiperOptions } from 'swiper/types';
 
 @Component({
+  standalone: false,
   selector: 'app-about-us',
   templateUrl: './about-us.component.html',
   styleUrls: ['./about-us.component.scss'],

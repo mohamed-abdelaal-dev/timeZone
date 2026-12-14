@@ -4,6 +4,7 @@ import { FormControl, FormGroup, Validators } from '@angular/forms';
 import { HttpHeaders } from '@angular/common/http';
 
 @Component({
+  standalone: false,
   selector: 'app-verification',
   templateUrl: './verification.component.html',
   styleUrls: ['./verification.component.scss'],

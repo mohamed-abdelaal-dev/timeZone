@@ -1,3 +1,5 @@
+import { SwiperComponent } from './shared/swiper.component';
+import { FilterPipe } from './shared/filter.pipe';
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
@@ -64,10 +66,8 @@ import { MatSortModule } from '@angular/material/sort';
 import { MatTableModule } from '@angular/material/table';
 
 // Carousel Home
-import {IvyCarouselModule} from 'angular-responsive-carousel';
 
 // Carousel Home
-import { NgxUsefulSwiperModule } from 'ngx-useful-swiper';
 
 // star rating
 import { NgxStarRatingModule } from 'ngx-star-rating';
@@ -107,7 +107,6 @@ import { ReviewsComponent } from './components/reviews/reviews.component';
 import { ReviewComponent } from './shared/components/review/review.component';
 
 // search
-import { Ng2SearchPipeModule } from 'ng2-search-filter';
 
 import { SettingsComponent } from './components/settings/settings.component';
 import { ContactUsComponent } from './components/contact-us/contact-us.component';
@@ -120,6 +119,8 @@ import { SummaryPipe } from './shared/pipes/summary.pipe';
 
 @NgModule({
   declarations: [
+    SwiperComponent,
+    FilterPipe,
     AppComponent,
     HomeComponent,
     HeaderComponent,
@@ -162,18 +163,11 @@ import { SummaryPipe } from './shared/pipes/summary.pipe';
     ReactiveFormsModule,
     FormsModule,
 
-    NgxGalleryModule,
-    IvyCarouselModule,
-    NgxUsefulSwiperModule,
-    NgxStarRatingModule,
+    NgxGalleryModule,    NgxStarRatingModule,
     NgbModule,
 
     ToastrModule.forRoot(),
-    SweetAlert2Module.forRoot(),
-
-    Ng2SearchPipeModule,
-
-    MatAutocompleteModule,
+    SweetAlert2Module.forRoot(),    MatAutocompleteModule,
     MatCheckboxModule,
     MatDatepickerModule,
     MatFormFieldModule,

@@ -7,6 +7,7 @@ import { FormControl, FormGroup } from '@angular/forms';
 
 
 @Component({
+  standalone: false,
   selector: 'app-header',
   templateUrl: './header.component.html',
   styleUrls: ['./header.component.scss']

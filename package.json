@@ -43,7 +43,7 @@
     "zone.js": "~0.15.1"
   },
   "devDependencies": {
-    "@angular/build": "^21.2",
+    "@angular/build": "^22.3",
     "@angular/cli": "^21.2",
     "@angular/compiler-cli": "^21.2",
     "@types/jasmine": "~4.3.0",
